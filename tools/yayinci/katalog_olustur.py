@@ -83,7 +83,7 @@ KONU = {
     "kaslarimiz-nasil-calisir": (["kas", "kaslar", "hareket", "vücudumuz"], "💪"),
     "kutup-ayilari-nasil-isinir": (["kutup ayısı", "kutuplar", "hayvanlar", "doğa"], "🐻‍❄️"),
     "kuyruklu-yildizlar-neden-kuyruklu": (["kuyruklu yıldız", "uzay", "astronomi", "meteor"], "☄️"),
-    "magaralar-nasil-olusur": (["mağara", "sarkıt", "dikit", "yer bilimi"], "🦇"),
+    "magaralar-nasil-olusur": (["mağara", "sarkıt", "dikit", "yer bilimi"], "⛰️"),
     "tsunami-nasil-olusur": (["tsunami", "dalga", "deprem güvenliği", "okyanus"], "🌊"),
     "yarasalar-karanlikta-nasil-yol-bulur": (["yarasa", "yarasalar", "ekolokasyon", "hayvanlar"], "🦇"),
 }

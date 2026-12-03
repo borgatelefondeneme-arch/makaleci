@@ -1,0 +1,10 @@
+# Yayıncı bağımlılıkları (Python 3.10 ve üstü)
+flask>=3.0
+requests>=2.31
+google-api-python-client>=2.120
+google-auth>=2.28
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+httplib2>=0.22
+# Windows'ta saat dilimi (Europe/Istanbul) verisi için gerekli
+tzdata>=2024.1

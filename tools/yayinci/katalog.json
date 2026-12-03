@@ -1,0 +1,6408 @@
+{
+ "olusturuldu": "2026-12-03T15:57:23Z",
+ "kanal": "MuMa Library",
+ "bolumler": [
+  {
+   "slug": "gokyuzu-neden-mavi",
+   "klasor": "2026-11-10-gokyuzu-neden-mavi",
+   "tarih": "2026-11-10",
+   "bolumNo": 1,
+   "soru": "Gökyüzü neden mavi?",
+   "aciklama": "Gökyüzü neden yeşil ya da mor değil de mavi? Ufka doğru rengi neden açılıyor, gün batımı neden kızıl? Robot arkadaşımızla Güneş ışığının içindeki renkleri, ışığın dalgalarını ve havanın ışığı nasıl saçtığını keşfediyoruz. Sonunda küçük bir gökyüzü dedektifi görevi de var!",
+   "ogrendiklerimiz": [
+    "Güneş ışığının içinde bütün renkler var",
+    "Hava en çok mavi ışığı saçar",
+    "Gün batımında kırmızı ve sarı bize ulaşır"
+   ],
+   "sozluk": [],
+   "sarkiAdi": null,
+   "tema": null,
+   "sureSn": 303.97,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:05",
+     "saniye": 5,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:19",
+     "saniye": 19,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:58",
+     "saniye": 58,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:48",
+     "saniye": 108,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:12",
+     "saniye": 192,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:40",
+     "saniye": 220,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:23",
+     "saniye": 263,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA Space Place",
+     "baslik": "Gökyüzü neden mavi? (Why Is the Sky Blue?)",
+     "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+    },
+    {
+     "kurum": "NASA Science",
+     "baslik": "Güneş hakkında bilgiler (Sun: Facts)",
+     "url": "https://science.nasa.gov/sun/facts/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "gökyüzü",
+    "ışık",
+    "renkler"
+   ],
+   "emoji": "🌤️",
+   "yayinla": false,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 99315163,
+     "sha256": "1b6cd4c226df7f897389566455034bedd5f6d0cb0a2c6b0e781060cfabca4c23"
+    }
+   },
+   "shorts": {},
+   "yayinlamaNedeni": "Taslak (Piper) sesle üretildi; ticari yayına uygun değil."
+  },
+  {
+   "slug": "neden-uyuruz",
+   "klasor": "2026-11-11-neden-uyuruz",
+   "tarih": "2026-11-11",
+   "bolumNo": 2,
+   "soru": "Neden uyuruz?",
+   "aciklama": "Uyurken beynimiz kapanmaz; planlı bir program yürütür. Bu bölümde beynimizdeki ana saati (SCN), sirkadiyen ritmi, melatonini ve adenozini; uykunun evrelerini, derin uykuyu ve REM uykusunu keşfediyoruz. Kaç saat uyumalıyız, ekran ışığı neden uykuyu kaçırır? Sonunda bir haftalık uyku günlüğü deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Ana saat (SCN) ve melatonin uyku vaktini ayarlar",
+    "Uyku, evrelerden oluşan döngülerle ilerler",
+    "Derin uyku onarır; REM hafızaya ve öğrenmeye yardım eder"
+   ],
+   "sozluk": [
+    {
+     "terim": "Sirkadiyen ritim",
+     "anlam": "Vücudumuzdaki değişikliklerin yaklaşık bir günlük döngüyle tekrarlanması."
+    },
+    {
+     "terim": "Suprakiazmatik çekirdek (SCN)",
+     "anlam": "Beyindeki ana saat; vücudun günlük ritimlerini yöneten sinir hücresi grubu."
+    },
+    {
+     "terim": "Hipotalamus",
+     "anlam": "Beynin alt kısmında, SCN'nin de bulunduğu küçük bölge."
+    },
+    {
+     "terim": "Melatonin",
+     "anlam": "Karanlıkta beynin ürettiği ve uykuyu getiren hormon."
+    },
+    {
+     "terim": "Hormon",
+     "anlam": "Vücudun bir yerinden başka bir yerine haber taşıyan madde."
+    },
+    {
+     "terim": "Adenozin",
+     "anlam": "Uyanık kaldıkça beyinde biriken ve uyku ihtiyacını artıran madde."
+    },
+    {
+     "terim": "REM",
+     "anlam": "Hızlı göz hareketi; en canlı rüyaların görüldüğü uyku evresi."
+    },
+    {
+     "terim": "Atoni",
+     "anlam": "REM uykusunda kasların geçici olarak hareket edememesi."
+    }
+   ],
+   "sarkiAdi": "Uykunun Bilimi",
+   "tema": null,
+   "sureSn": 411.83,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:49",
+     "saniye": 49,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "2:23",
+     "saniye": 143,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:40",
+     "saniye": 220,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:56",
+     "saniye": 296,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:28",
+     "saniye": 388,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "CDC",
+     "baslik": "About Sleep",
+     "url": "https://www.cdc.gov/sleep/about/index.html"
+    },
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Kids and Sleep",
+     "url": "https://kidshealth.org/en/kids/not-tired.html"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Why Is Sleep Important?",
+     "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Your Sleep/Wake Cycle",
+     "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Circadian Rhythms",
+     "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+    },
+    {
+     "kurum": "Sleep Foundation",
+     "baslik": "What Is Circadian Rhythm?",
+     "url": "https://www.sleepfoundation.org/circadian-rhythm"
+    },
+    {
+     "kurum": "Sleep Foundation",
+     "baslik": "Stages of Sleep",
+     "url": "https://www.sleepfoundation.org/stages-of-sleep"
+    },
+    {
+     "kurum": "Sleep Foundation",
+     "baslik": "Adenosine and Sleep",
+     "url": "https://www.sleepfoundation.org/how-sleep-works/adenosine-and-sleep"
+    },
+    {
+     "kurum": "Sleep Foundation",
+     "baslik": "Why Is Sleep Important?",
+     "url": "https://www.sleepfoundation.org/how-sleep-works/why-do-we-need-sleep"
+    },
+    {
+     "kurum": "Wikipedia",
+     "baslik": "Suprachiasmatic nucleus",
+     "url": "https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus"
+    }
+   ],
+   "anahtarKelimeler": [
+    "uyku",
+    "beyin",
+    "biyolojik saat",
+    "sağlıklı yaşam"
+   ],
+   "emoji": "😴",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 165545442,
+     "sha256": "9e0bf4fd3dfb51b67a11c9d8f16be65dc09c1509cec709d24b25833ffd1393fe"
+    },
+    "short-1": {
+     "boyut": 5059422,
+     "sha256": "290b1cb1b0ea2f918c390ae7554f3ef1a4d6311fc1ca2e8100e99fb5a8339bf5",
+     "sureSn": 18.7
+    },
+    "short-2": {
+     "boyut": 4445474,
+     "sha256": "569ce6e5082960050fcb99093d3b32a542bcb39b711ad885f5c0ad313d0a37a8",
+     "sureSn": 16.47
+    },
+    "sarki": {
+     "boyut": 20566128,
+     "sha256": "9e32db75cb14477d8443a8692c119e66f7403a58c48f3faa1d8ef73d3a4b63c3",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Uyurken beynin ne yapıyor?"
+    },
+    "short-2": {
+     "baslik": "Beyindeki ana saatin adı ne?"
+    },
+    "sarki": {
+     "baslik": "🎵 Uykunun Bilimi"
+    }
+   }
+  },
+  {
+   "slug": "fosil-nedir",
+   "klasor": "2026-11-11-fosil-nedir",
+   "tarih": "2026-11-11",
+   "bolumNo": 3,
+   "soru": "Fosil nedir?",
+   "aciklama": "Bir canlı nasıl taşa dönüşür? Bu bölümde fosilin ne olduğunu, vücut fosili ile iz fosili arasındaki farkı, koproliti, fosilleşmenin adımlarını (gömülme, tortul kaya, permineralizasyon), kalıp ve dökümü, kehribarı keşfediyoruz. Fosilleşme neden nadirdir, fosiller neden en çok deniz hayvanlarına aittir, paleontologlar taşlardan ne öğrenir? Sonunda oyun hamuruyla kalıp deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Fosil: çok eski canlıların korunmuş kalıntısı ya da izi",
+    "Gömülme ve mineraller kemiği yavaş yavaş taşa çevirir",
+    "Fosilleşme nadirdir; fosiller Dünya'nın geçmişini anlatır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Fosil",
+     "anlam": "Çok eski zamanlarda yaşamış bir canlıdan korunarak kalmış kalıntı ya da iz."
+    },
+    {
+     "terim": "İz fosili",
+     "anlam": "Canlının bedeni değil, yaşarken bıraktığı iz: ayak izi, yuva tüneli, koprolit."
+    },
+    {
+     "terim": "Koprolit",
+     "anlam": "Fosilleşmiş hayvan dışkısı."
+    },
+    {
+     "terim": "Tortu",
+     "anlam": "Suyun, rüzgârın taşıyıp biriktirdiği çamur, kum, silt gibi ince malzeme."
+    },
+    {
+     "terim": "Silt",
+     "anlam": "Kumdan ince, kilden iri taneli tortu."
+    },
+    {
+     "terim": "Tortul kaya",
+     "anlam": "Üst üste biriken tortu katmanlarının zamanla dönüştüğü kaya."
+    },
+    {
+     "terim": "Mineral",
+     "anlam": "Doğada kendiliğinden oluşan, kayaları meydana getiren katı madde."
+    },
+    {
+     "terim": "Permineralizasyon",
+     "anlam": "Kemik gibi kalıntıların minik gözeneklerinin mineralle dolması."
+    },
+    {
+     "terim": "Kehribar",
+     "anlam": "Fosilleşmiş ağaç reçinesi."
+    },
+    {
+     "terim": "Paleontolog",
+     "anlam": "Fosilleri inceleyen bilim insanı."
+    }
+   ],
+   "sarkiAdi": "Taşa Yazılan Hikâye",
+   "tema": null,
+   "sureSn": 457.9,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:47",
+     "saniye": 47,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "2:16",
+     "saniye": 136,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:46",
+     "saniye": 226,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:42",
+     "saniye": 342,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "7:13",
+     "saniye": 433,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Ulusal Park Servisi",
+     "baslik": "What is a Fossil?",
+     "url": "https://www.nps.gov/subjects/fossils/what-is-a-fossil.htm"
+    },
+    {
+     "kurum": "Ulusal Park Servisi",
+     "baslik": "How Fossils Form",
+     "url": "https://www.nps.gov/subjects/fossils/how-fossils-form.htm"
+    },
+    {
+     "kurum": "Ulusal Park Servisi",
+     "baslik": "Visit Park Fossils",
+     "url": "https://www.nps.gov/subjects/fossils/fossil-parks.htm"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "Fossils",
+     "url": "https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/fossils/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Fossil",
+     "url": "https://education.nationalgeographic.org/resource/fossil/"
+    },
+    {
+     "kurum": "Doğa Tarihi Müzesi",
+     "baslik": "How are dinosaur fossils formed?",
+     "url": "https://www.nhm.ac.uk/discover/how-are-fossils-formed.html"
+    },
+    {
+     "kurum": "Doğa Tarihi Müzesi",
+     "baslik": "What is a fossil?",
+     "url": "https://www.nhm.ac.uk/discover/what-is-a-fossil.html"
+    },
+    {
+     "kurum": "Doğa Tarihi Müzesi",
+     "baslik": "What is a coprolite?",
+     "url": "https://www.nhm.ac.uk/discover/what-is-a-coprolite.html"
+    },
+    {
+     "kurum": "Doğa Tarihi Müzesi",
+     "baslik": "Fossil hunting: How to find fossils on the beach",
+     "url": "https://www.nhm.ac.uk/discover/how-to-find-fossils-on-the-beach.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "fosil",
+    "dinozor",
+    "paleontoloji",
+    "taşlar"
+   ],
+   "emoji": "🦴",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 190006006,
+     "sha256": "2df6b8001e3a0ae529404de1ab2bbd0fdc1ac54b1f9ca95649b4c35efbfc1269"
+    },
+    "short-1": {
+     "boyut": 3609732,
+     "sha256": "d49f120d7f4a979ebae0eb88db63dd991e22ca8a6723078553a39a494764636f",
+     "sureSn": 17.0
+    },
+    "short-2": {
+     "boyut": 3681972,
+     "sha256": "e4e55375c56dfc7562fa5bcc12b372cfc3e2965539641f5ac89949bf7164d10d",
+     "sureSn": 17.5
+    },
+    "sarki": {
+     "boyut": 22729218,
+     "sha256": "d69731de0be6022d18cbb606c2fde978fcb4a4922a5c2cc1f1c5674fc80c4cce",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Canlılar nasıl taşa dönüşür?"
+    },
+    "short-2": {
+     "baslik": "Ayak izi de fosil olur mu?"
+    },
+    "sarki": {
+     "baslik": "🎵 Taşa Yazılan Hikâye"
+    }
+   }
+  },
+  {
+   "slug": "gokkusagi-nasil-olusur",
+   "klasor": "2026-11-11-gokkusagi-nasil-olusur",
+   "tarih": "2026-11-11",
+   "bolumNo": 4,
+   "soru": "Gökkuşağı nasıl oluşur?",
+   "aciklama": "Gökkuşağının renkleri nereden gelir? Bu bölümde beyaz ışığın içindeki renkleri, Newton'ın prizma deneyini, kırılmayı ve yansımayı; bir yağmur damlasının içinde ışığın izlediği yolu keşfediyoruz. Gökkuşağı neden yay biçimindedir, neden aslında tam bir çemberdir, çift gökkuşağında renkler neden ters dizilir? Sonunda bahçe hortumuyla gökkuşağı deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Beyaz ışık bütün renklerin karışımıdır",
+    "Damlada kırılma, yansıma ve yine kırılma renkleri ayırır",
+    "Gökkuşağı aslında bir çemberdir; herkes kendininkini görür"
+   ],
+   "sozluk": [
+    {
+     "terim": "Prizma",
+     "anlam": "Işığı büküp renklerine ayıran, saydam ve köşeli cisim."
+    },
+    {
+     "terim": "Dalga boyu",
+     "anlam": "Işık dalgasının art arda gelen iki tepesi arasındaki uzaklık; her rengin dalga boyu farklıdır."
+    },
+    {
+     "terim": "Kırılma",
+     "anlam": "Işığın bir ortamdan başka bir ortama geçerken yön değiştirmesi."
+    },
+    {
+     "terim": "Yansıma",
+     "anlam": "Işığın bir yüzeye çarpıp geri dönmesi."
+    },
+    {
+     "terim": "Antisolar nokta",
+     "anlam": "Gözlemciye göre Güneş'in tam karşısında kalan hayali nokta."
+    },
+    {
+     "terim": "Ufuk",
+     "anlam": "Gökyüzü ile yerin birleşiyormuş gibi göründüğü çizgi."
+    },
+    {
+     "terim": "Optik yanılsama",
+     "anlam": "Gördüğümüz şeyin, orada gerçekten duran bir nesne olmaması."
+    },
+    {
+     "terim": "Çivit mavisi",
+     "anlam": "Mavi ile mor arasındaki koyu mavi ton."
+    }
+   ],
+   "sarkiAdi": "Damladaki Renkler",
+   "tema": null,
+   "sureSn": 403.77,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:44",
+     "saniye": 44,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:49",
+     "saniye": 109,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:00",
+     "saniye": 180,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:43",
+     "saniye": 283,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:20",
+     "saniye": 380,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Rainbow",
+     "url": "https://education.nationalgeographic.org/resource/rainbow/"
+    },
+    {
+     "kurum": "Kraliyet Meteoroloji Derneği",
+     "baslik": "How Are Rainbows Formed?",
+     "url": "https://www.rmets.org/metmatters/how-are-rainbows-formed"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Visible Light",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "gökkuşağı",
+    "ışık",
+    "renkler",
+    "prizma"
+   ],
+   "emoji": "🌈",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 169754144,
+     "sha256": "1bcca9999ac0bd63760f5518770e43f03742ce1e542eb1ffedbe6c08d20064ad"
+    },
+    "short-1": {
+     "boyut": 3649437,
+     "sha256": "1d2ed85f0bb75dcdd3c4b868bc244a1e2c1ce0f37e83208acdb66fcf0fda1e9a",
+     "sureSn": 15.6
+    },
+    "short-2": {
+     "boyut": 4600033,
+     "sha256": "7fbbfabe77aa268aa79b8033d7f2ba1328450e8d981e24c3c2daa8d700fb999e",
+     "sureSn": 19.63
+    },
+    "sarki": {
+     "boyut": 22301881,
+     "sha256": "eb49df4de0f82462f44b43e502d08a99dc85fbc81b17816a154a30238df57c71",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Gökkuşağının renkleri nereden gelir?"
+    },
+    "short-2": {
+     "baslik": "Güneş önünde mi, arkanda mı?"
+    },
+    "sarki": {
+     "baslik": "🎵 Damladaki Renkler"
+    }
+   }
+  },
+  {
+   "slug": "volkanlar-nasil-patlar",
+   "klasor": "2026-11-11-volkanlar-nasil-patlar",
+   "tarih": "2026-11-11",
+   "bolumNo": 5,
+   "soru": "Volkanlar nasıl patlar?",
+   "aciklama": "Bir volkanı patlatan nedir? Bu bölümde magma ile lav arasındaki farkı, magmanın neden yükseldiğini, tektonik levhaları ve sıcak noktaları; gazın ve viskozitenin püskürmeyi nasıl belirlediğini keşfediyoruz. Kalkan volkan ile stratovolkan arasındaki fark nedir, piroklastik akış nedir, volkanologlar püskürmeyi önceden nasıl anlar? Sonunda şişedeki gaz deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Magma katı kayadan daha az yoğundur, bu yüzden yükselir",
+    "Püskürmeyi magmadaki gaz ve viskozite belirler",
+    "Volkanologlar depremleri, yer hareketini ve gazları izler"
+   ],
+   "sozluk": [
+    {
+     "terim": "Magma",
+     "anlam": "Yerin altındaki erimiş kaya. Yüzeye çıkınca lav adını alır."
+    },
+    {
+     "terim": "Magma odası",
+     "anlam": "Volkanın içinde magmanın toplandığı boşluk."
+    },
+    {
+     "terim": "Tektonik levha",
+     "anlam": "Yer kabuğunu oluşturan, yavaşça hareket eden dev parçalardan her biri."
+    },
+    {
+     "terim": "Viskozite",
+     "anlam": "Bir sıvının akmaya karşı direnci; bal yüksek, su düşük viskozitelidir."
+    },
+    {
+     "terim": "Efüzif püskürme",
+     "anlam": "Lavın patlamadan, sakince aktığı püskürme."
+    },
+    {
+     "terim": "Stratovolkan",
+     "anlam": "Dik yamaçlı, katmanlı volkan."
+    },
+    {
+     "terim": "Piroklastik akış",
+     "anlam": "Yamaçtan hızla inen, sıcak kaya parçaları ve gaz karışımı."
+    },
+    {
+     "terim": "Volkanolog",
+     "anlam": "Volkanları inceleyen bilim insanı."
+    }
+   ],
+   "sarkiAdi": "Dağın İçindeki Ateş",
+   "tema": null,
+   "sureSn": 437.73,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:47",
+     "saniye": 47,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "2:12",
+     "saniye": 132,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:56",
+     "saniye": 236,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:16",
+     "saniye": 316,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:53",
+     "saniye": 413,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "Volcanoes",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "Types of volcano",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/how-volcanoes-form/"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "Eruption styles",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/eruption-styles/"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "Volcanic hazards",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/volcanic-hazards/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Volcanoes",
+     "url": "https://education.nationalgeographic.org/resource/volcanoes/"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "About Volcanoes",
+     "url": "https://www.usgs.gov/programs/VHP/about-volcanoes"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "Comprehensive monitoring provides timely warnings of volcano reawakening",
+     "url": "https://www.usgs.gov/programs/VHP/comprehensive-monitoring-provides-timely-warnings-volcano-reawakening"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What Is a Volcano?",
+     "url": "https://spaceplace.nasa.gov/volcanoes2/en/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "volkan",
+    "yanardağ",
+    "magma",
+    "yer bilimi"
+   ],
+   "emoji": "🌋",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 187595359,
+     "sha256": "ae3ef2ae27dec1a8aa6577e86837c85e8fca5f295205fc8ac9c6ad47aadf7967"
+    },
+    "short-1": {
+     "boyut": 3968138,
+     "sha256": "df840df5b3792859254373c175cf67fe3537c96e39b9acd3d469a1001f842157",
+     "sureSn": 16.57
+    },
+    "short-2": {
+     "boyut": 4688337,
+     "sha256": "04b069105cb9aa5143723bc86d3563801e8b7162e58a92e20acd6ea10212526f",
+     "sureSn": 19.13
+    },
+    "sarki": {
+     "boyut": 16604100,
+     "sha256": "bf0659f535042d22db90ae458141f58ea7d5298cad793fe20b47d9fd0f23ed81",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Bir volkanı patlatan ne?"
+    },
+    "short-2": {
+     "baslik": "Magma mı, lav mı?"
+    },
+    "sarki": {
+     "baslik": "🎵 Dağın İçindeki Ateş"
+    }
+   }
+  },
+  {
+   "slug": "simsek-nasil-olusur",
+   "klasor": "2026-11-11-simsek-nasil-olusur",
+   "tarih": "2026-11-11",
+   "bolumNo": 6,
+   "soru": "Şimşek nasıl oluşur?",
+   "aciklama": "Şimşek nasıl çakar, gök gürültüsü neden sonradan gelir? Bu bölümde fırtına bulutunun nasıl elektriklendiğini, graupel ve buz kristallerini, basamaklı öncüyü ve dönüş darbesini; şimşeğin sıcaklığını ve gerilimini keşfediyoruz. Saniyeleri sayarak fırtınanın uzaklığı nasıl bulunur, yıldırımdan nasıl korunulur? Sonunda fırtına ölçer etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Bulutta çarpışan buz taneleri elektrik yükü biriktirir",
+    "Havanın yalıtımı çökünce şimşek çakar; ısınan hava gürler",
+    "Gök gürültüsünü duyunca güvenli bir yere girilir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Statik elektrik",
+     "anlam": "Bir cisimde biriken elektrik yükü; kapı koluna dokununca hissedilen küçük çarpma."
+    },
+    {
+     "terim": "Graupel",
+     "anlam": "Fırtına bulutundaki küçük dolu taneleri."
+    },
+    {
+     "terim": "Elektrik yükü",
+     "anlam": "Maddenin artı ya da eksi olabilen elektriksel özelliği; zıt yükler birbirini çeker."
+    },
+    {
+     "terim": "Yalıtkan",
+     "anlam": "Elektriği kolay geçirmeyen madde."
+    },
+    {
+     "terim": "Yıldırım",
+     "anlam": "Buluttan yere inen şimşek."
+    },
+    {
+     "terim": "Basamaklı öncü",
+     "anlam": "Buluttan aşağı zikzak çizerek inen, eksi yüklü ilk kanal."
+    },
+    {
+     "terim": "Dönüş darbesi",
+     "anlam": "Öncü ile yerden çıkan kanal buluşunca göğe doğru akan parlak akım."
+    },
+    {
+     "terim": "Şok dalgası",
+     "anlam": "Havanın aniden genleşmesiyle oluşan güçlü basınç dalgası."
+    }
+   ],
+   "sarkiAdi": "Bulutun Kıvılcımı",
+   "tema": null,
+   "sureSn": 408.77,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:43",
+     "saniye": 43,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:55",
+     "saniye": 115,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:17",
+     "saniye": 197,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:50",
+     "saniye": 290,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:23",
+     "saniye": 383,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NSSL",
+     "baslik": "Severe Weather 101: Lightning Basics",
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+    },
+    {
+     "kurum": "NSSL",
+     "baslik": "Severe Weather 101: Lightning FAQ",
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+    },
+    {
+     "kurum": "NSSL",
+     "baslik": "Severe Weather 101: Lightning Types",
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/types/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Lightning",
+     "url": "https://education.nationalgeographic.org/resource/lightning/"
+    },
+    {
+     "kurum": "Ulusal Hava Servisi",
+     "baslik": "Understanding Lightning Science",
+     "url": "https://www.weather.gov/safety/lightning-science-overview"
+    },
+    {
+     "kurum": "Ulusal Hava Servisi",
+     "baslik": "Lightning Indoors",
+     "url": "https://www.weather.gov/safety/lightning-indoors"
+    }
+   ],
+   "anahtarKelimeler": [
+    "şimşek",
+    "yıldırım",
+    "elektrik",
+    "fırtına"
+   ],
+   "emoji": "⚡",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 178134393,
+     "sha256": "28bcf4701df45cfa2d9568fe7d97a1bbc2f34f35d44784d2a29a3c66d8823354"
+    },
+    "short-1": {
+     "boyut": 3435421,
+     "sha256": "66784a0e3d34bb03748ba35e9106a2328a02ff43beab73ed05010ffdb40ba5e9",
+     "sureSn": 16.23
+    },
+    "short-2": {
+     "boyut": 3821409,
+     "sha256": "6d2b2797ebd15f2b4ed3e12c16c674c1b753997531131020d136521c28be9d33",
+     "sureSn": 16.73
+    },
+    "sarki": {
+     "boyut": 18737399,
+     "sha256": "76e6e06c657044f9489357af0f4e42b4b3dd8cd18fab13bf68b82c93972ab8e3",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Gök gürültüsü neden sonra gelir?"
+    },
+    "short-2": {
+     "baslik": "Işık mı daha hızlı, ses mi?"
+    },
+    "sarki": {
+     "baslik": "🎵 Bulutun Kıvılcımı"
+    }
+   }
+  },
+  {
+   "slug": "deprem-nasil-olur",
+   "klasor": "2026-11-11-deprem-nasil-olur",
+   "tarih": "2026-11-11",
+   "bolumNo": 7,
+   "soru": "Deprem nasıl olur?",
+   "aciklama": "Yer neden sarsılır? Bu bölümde Dünya'nın katmanlarını, tektonik levhaları ve fayları; gerilimin nasıl biriktiğini ve aniden nasıl boşaldığını; odak ile merkez üssü arasındaki farkı, P ve S dalgalarını, sismometreyi, büyüklük ile şiddet arasındaki farkı keşfediyoruz. Deprem önceden bilinebilir mi, deprem anında ne yapmalıyız? Sonunda aile tatbikatı, avuç deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Faylarda biriken gerilim aniden boşalınca deprem olur",
+    "Enerji P ve S dalgalarıyla yayılır; sismometre ölçer",
+    "Deprem önceden bilinemez: Çök, Kapan, Tutun!"
+   ],
+   "sozluk": [
+    {
+     "terim": "Tektonik levha",
+     "anlam": "Dünya'nın en dış katmanını oluşturan, yavaşça hareket eden büyük parçalardan her biri."
+    },
+    {
+     "terim": "Fay",
+     "anlam": "Kaya bloklarının birbirine göre kaydığı kırık."
+    },
+    {
+     "terim": "Gerilim",
+     "anlam": "Kayaların üzerinde biriken, onları bükmeye ve kırmaya zorlayan kuvvet."
+    },
+    {
+     "terim": "Hiposantr",
+     "anlam": "Depremin yerin içinde başladığı nokta; odak da denir."
+    },
+    {
+     "terim": "Merkez üssü",
+     "anlam": "Odağın tam üstündeki yeryüzü noktası."
+    },
+    {
+     "terim": "Sismik dalga",
+     "anlam": "Depremin enerjisini yerin içinde ve yüzeyinde taşıyan dalga."
+    },
+    {
+     "terim": "Sismometre",
+     "anlam": "Yer sarsıntısını ölçen alet."
+    },
+    {
+     "terim": "Genlik",
+     "anlam": "Bir dalganın yüksekliği."
+    },
+    {
+     "terim": "Artçı sarsıntı",
+     "anlam": "Büyük bir depremden sonra aynı bölgede görülen depremler."
+    }
+   ],
+   "sarkiAdi": "Yerin Altındaki Güç",
+   "tema": null,
+   "sureSn": 436.57,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:44",
+     "saniye": 44,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:48",
+     "saniye": 108,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:17",
+     "saniye": 197,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:18",
+     "saniye": 318,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:52",
+     "saniye": 412,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "Earthquakes",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "What causes earthquakes?",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/what-causes-earthquakes/"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "How are earthquakes detected, located and measured?",
+     "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/earthquakes/how-are-earthquakes-detected/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Earthquakes",
+     "url": "https://education.nationalgeographic.org/resource/earthquakes/"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "The Science of Earthquakes",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "Can you predict earthquakes?",
+     "url": "https://www.usgs.gov/faqs/can-you-predict-earthquakes"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What Is an Earthquake?",
+     "url": "https://spaceplace.nasa.gov/earthquakes/en/"
+    },
+    {
+     "kurum": "Ready.gov",
+     "baslik": "Earthquakes",
+     "url": "https://www.ready.gov/kids/disaster-facts/earthquakes"
+    }
+   ],
+   "anahtarKelimeler": [
+    "deprem",
+    "yer bilimi",
+    "fay hattı",
+    "deprem güvenliği"
+   ],
+   "emoji": "🌍",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 191834674,
+     "sha256": "9e303c0bf9d839a14183de7e2acbfb70401171b0c26d1a1350fb082f075989ff"
+    },
+    "short-1": {
+     "boyut": 4484542,
+     "sha256": "15a6263445dd2afbd8b5ff0c46225ae222464f50caaeec1576870a90ec193d10",
+     "sureSn": 17.0
+    },
+    "short-2": {
+     "boyut": 5130686,
+     "sha256": "78724129f509d397c33158fa7eb4aaf01dba8320557fa0a6e9343a974a04a09d",
+     "sureSn": 19.4
+    },
+    "sarki": {
+     "boyut": 25473799,
+     "sha256": "bf0c191d7a48423054eb8a375394fd66a7281aaf47956e869cb3ee0748a1b8ea",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Yer neden aniden sarsılır?"
+    },
+    "short-2": {
+     "baslik": "Hangi deprem dalgası daha hızlı?"
+    },
+    "sarki": {
+     "baslik": "🎵 Yerin Altındaki Güç"
+    }
+   }
+  },
+  {
+   "slug": "ay-neden-sekil-degistirir",
+   "klasor": "2026-11-11-ay-neden-sekil-degistirir",
+   "tarih": "2026-11-11",
+   "bolumNo": 8,
+   "soru": "Ay neden şekil değiştirir?",
+   "aciklama": "Ay gerçekten biçim mi değiştiriyor? Bu bölümde Ay'ın nasıl parladığını, yörüngesini ve sekiz evresini; yeni aydan dolunaya neler olduğunu, bir evre döngüsünün neden 29,5 gün sürdüğünü keşfediyoruz. Ay bize neden hep aynı yüzünü gösterir, Ay tutulması nasıl olur, gelgitlerle Ay'ın ilgisi nedir? Sonunda lamba ve topla Ay evreleri deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Ay kendi ışığını üretmez; Güneş ışığını yansıtır",
+    "Evreler, aydınlık yarının ne kadarını gördüğümüze bağlıdır",
+    "Ay bize hep aynı yüzünü gösterir; uzak yüz karanlık değildir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Yörünge",
+     "anlam": "Bir gök cisminin başka bir gök cisminin çevresinde izlediği yol."
+    },
+    {
+     "terim": "Evre",
+     "anlam": "Ay'ın Dünya'dan görünen aydınlık kısmının aldığı biçimlerden her biri."
+    },
+    {
+     "terim": "Hilal",
+     "anlam": "Ay'ın ince, yay biçiminde göründüğü evre."
+    },
+    {
+     "terim": "Dördün",
+     "anlam": "Ay'ın yarım daire biçiminde göründüğü evre."
+    },
+    {
+     "terim": "Şişkin ay",
+     "anlam": "Yarım ay ile dolunay arasındaki evre."
+    },
+    {
+     "terim": "Ay tutulması",
+     "anlam": "Dünya'nın gölgesinin Ay'ın üstüne düşmesi."
+    },
+    {
+     "terim": "Kütle çekimi",
+     "anlam": "Kütlesi olan cisimlerin birbirini çekmesi."
+    },
+    {
+     "terim": "Gelgit",
+     "anlam": "Deniz seviyesinin gün içinde düzenli olarak yükselip alçalması."
+    }
+   ],
+   "sarkiAdi": "Ay'ın Sekiz Yüzü",
+   "tema": null,
+   "sureSn": 390.07,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:46",
+     "saniye": 46,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:43",
+     "saniye": 103,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:52",
+     "saniye": 172,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:35",
+     "saniye": 275,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:04",
+     "saniye": 364,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Moon Phases",
+     "url": "https://science.nasa.gov/moon/moon-phases/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What Are the Moon's Phases?",
+     "url": "https://spaceplace.nasa.gov/moon-phases/en/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Moon Facts",
+     "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Tidal Locking",
+     "url": "https://science.nasa.gov/moon/tidal-locking/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "The Moon & Eclipses",
+     "url": "https://science.nasa.gov/moon/eclipses/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Tides",
+     "url": "https://science.nasa.gov/moon/tides/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "ay",
+    "ayın evreleri",
+    "astronomi",
+    "uzay"
+   ],
+   "emoji": "🌙",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 165860343,
+     "sha256": "950b4f5fbcbcf035f9ffe87f30ec07e7594f839b03ff28eed157082cdbf8603d"
+    },
+    "short-1": {
+     "boyut": 4162186,
+     "sha256": "7fcdd3ee896c6e802968a8d2ca8432951557fc7bd2ca90cc17d933b1d79ff551",
+     "sureSn": 18.63
+    },
+    "short-2": {
+     "boyut": 4950314,
+     "sha256": "89453ded1baff3878448a4a1af7ee25759653901ecd17540e09f71fe9ec9ee46",
+     "sureSn": 22.87
+    },
+    "sarki": {
+     "boyut": 22220787,
+     "sha256": "d221fbe36d0e6efd3938c706c854ce48f9d886a54f940dfce400fc0f8f2dfd63",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Ay gerçekten şekil mi değiştiriyor?"
+    },
+    "short-2": {
+     "baslik": "Ay kendi ışığını üretir mi?"
+    },
+    "sarki": {
+     "baslik": "🎵 Ay'ın Sekiz Yüzü"
+    }
+   }
+  },
+  {
+   "slug": "kalbimiz-nasil-calisir",
+   "klasor": "2026-11-12-kalbimiz-nasil-calisir",
+   "tarih": "2026-11-12",
+   "bolumNo": 9,
+   "soru": "Kalbimiz nasıl çalışır?",
+   "aciklama": "Yumruk kadar bir kas, kanı bütün vücuda nasıl ulaştırır? Bu bölümde kalbin dört odacığını, kapakçıkları, küçük ve büyük dolaşımı; atardamar, toplardamar ve kılcal damarları; lub-dub sesinin nereden geldiğini ve kalbin doğal pili olan sinüs düğümünü keşfediyoruz. Koşunca kalbimiz neden hızlanır, kalbimizi nasıl koruruz? Sonunda nabız ölçme deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kalp dört odacıklı bir kas pompasıdır",
+    "Sağ taraf kanı akciğerlere, sol taraf bütün vücuda pompalar",
+    "Sinüs düğümünün elektrik sinyali kalbi attırır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kulakçık",
+     "anlam": "Kalbin üstteki iki odacığından her biri; kalbe gelen kanı alır."
+    },
+    {
+     "terim": "Karıncık",
+     "anlam": "Kalbin alttaki iki odacığından her biri; kanı kalpten dışarı pompalar."
+    },
+    {
+     "terim": "Septum",
+     "anlam": "Kalbin sağ ve sol tarafını ayıran kas duvar."
+    },
+    {
+     "terim": "Kapakçık",
+     "anlam": "Kalpte her atışta açılıp kapanan, kapı gibi çalışan yapı."
+    },
+    {
+     "terim": "Aort",
+     "anlam": "Kalpten çıkan, vücudun en büyük atardamarı."
+    },
+    {
+     "terim": "Atardamar",
+     "anlam": "Kanı kalpten uzağa taşıyan damar."
+    },
+    {
+     "terim": "Toplardamar",
+     "anlam": "Kanı kalbe geri getiren damar."
+    },
+    {
+     "terim": "Kılcal damar",
+     "anlam": "En küçük atardamarları en küçük toplardamarlara bağlayan çok ince damar."
+    },
+    {
+     "terim": "Sinüs düğümü",
+     "anlam": "Sağ kulakçığın duvarında, kalbi attıran elektrik sinyalini başlatan doku."
+    }
+   ],
+   "sarkiAdi": "Göğsümdeki Pompa",
+   "tema": null,
+   "sureSn": 396.73,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:45",
+     "saniye": 45,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:50",
+     "saniye": 110,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:08",
+     "saniye": 188,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:33",
+     "saniye": 273,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:11",
+     "saniye": 371,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Heart & Circulatory System",
+     "url": "https://kidshealth.org/en/kids/heart.html"
+    },
+    {
+     "kurum": "Britanya Kalp Vakfı",
+     "baslik": "How your heart works",
+     "url": "https://www.bhf.org.uk/informationsupport/how-a-healthy-heart-works"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "How the Heart Works",
+     "url": "https://www.nhlbi.nih.gov/health/heart"
+    },
+    {
+     "kurum": "Cleveland Clinic",
+     "baslik": "Heart: Anatomy & Function",
+     "url": "https://my.clevelandclinic.org/health/body/21704-heart"
+    },
+    {
+     "kurum": "CDC",
+     "baslik": "Child Activity: An Overview",
+     "url": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kalp",
+    "dolaşım",
+    "kan",
+    "vücudumuz"
+   ],
+   "emoji": "❤️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 168130839,
+     "sha256": "1820f2bc4688aa313ac77b7b5196d2fcca3a0e9e59610870400defe784feb1db"
+    },
+    "short-1": {
+     "boyut": 3250760,
+     "sha256": "e06d76896f640e1aba0203cc64b33db9e94140d9f41d493f70f947803dd8574b",
+     "sureSn": 14.83
+    },
+    "short-2": {
+     "boyut": 5004267,
+     "sha256": "59a9e7df7e9c6015a2d8e732cfe437bc86208c4dd4e471e261cb63dd2cc20586",
+     "sureSn": 21.8
+    },
+    "sarki": {
+     "boyut": 16501916,
+     "sha256": "b61bb0bf3ab726a719f8eeb480e699e96da7455a5a901864b49fc3d7eade14cd",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Kalbin hiç durmadan nasıl çalışır?"
+    },
+    "short-2": {
+     "baslik": "Kanı akciğere hangi odacık pompalar?"
+    },
+    "sarki": {
+     "baslik": "🎵 Göğsümdeki Pompa"
+    }
+   }
+  },
+  {
+   "slug": "kara-delik-nedir",
+   "klasor": "2026-11-12-kara-delik-nedir",
+   "tarih": "2026-11-12",
+   "bolumNo": 10,
+   "soru": "Kara delik nedir?",
+   "aciklama": "Işığın bile kaçamadığı yer neresi? Bu bölümde kara deliğin ne olduğunu, dev yıldızların çöküşünü ve süpernovayı; olay ufkunu, tekilliği, birikim diskini ve jetleri; yıldız kütleli ve süper kütleli kara delikleri keşfediyoruz. Görünmeyen bir şey nasıl bulunur, spagettileşme nedir, kara delikler her şeyi yutar mı? Sonunda kumaş modeli etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kara delik delik değildir: çok küçük alana sıkışmış maddedir",
+    "Olay ufkunu geçen hiçbir şey, ışık bile, geri dönemez",
+    "Kara delikler çevrelerindeki yıldız, gaz ve ışınlardan bulunur"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kütle çekimi",
+     "anlam": "Kütlesi olan cisimlerin birbirini çekmesi."
+    },
+    {
+     "terim": "Süpernova",
+     "anlam": "Büyük kütleli bir yıldızın dev patlaması."
+    },
+    {
+     "terim": "Olay ufku",
+     "anlam": "Kara deliğin çevresindeki sınır; onu geçen hiçbir şey geri dönemez."
+    },
+    {
+     "terim": "Tekillik",
+     "anlam": "Kara deliğin merkezinde maddenin sonsuz yoğunluğa ezildiği nokta."
+    },
+    {
+     "terim": "Birikim diski",
+     "anlam": "Kara deliğin çevresinde dönen, çok ısınmış gazdan oluşan yapı."
+    },
+    {
+     "terim": "X ışınları",
+     "anlam": "Gözle görülmeyen, yüksek enerjili bir ışık türü."
+    },
+    {
+     "terim": "Gökada",
+     "anlam": "Milyarlarca yıldızdan oluşan dev topluluk; bizimkinin adı Samanyolu."
+    },
+    {
+     "terim": "Işık yılı",
+     "anlam": "Işığın bir yılda aldığı yol; uzaydaki uzaklıkları ölçmek için kullanılır."
+    },
+    {
+     "terim": "Spagettileşme",
+     "anlam": "Kara deliğe çok yaklaşan maddenin uzayıp incelmesi."
+    }
+   ],
+   "sarkiAdi": "Işığın Kaçamadığı Yer",
+   "tema": null,
+   "sureSn": 425.83,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:43",
+     "saniye": 43,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:39",
+     "saniye": 99,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:14",
+     "saniye": 194,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:05",
+     "saniye": 305,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:39",
+     "saniye": 399,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Black Holes",
+     "url": "https://science.nasa.gov/universe/black-holes/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Black Hole Anatomy",
+     "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Black Hole Types",
+     "url": "https://science.nasa.gov/universe/black-holes/types/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What Is a Black Hole? (Grades 5-8)",
+     "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-5-8/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "First Image of a Black Hole",
+     "url": "https://science.nasa.gov/resource/first-image-of-a-black-hole/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kara delik",
+    "uzay",
+    "astronomi",
+    "yıldızlar"
+   ],
+   "emoji": "🕳️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 182979135,
+     "sha256": "934ba5e4ac1e07c1dc030cec9ac1fba93cd00ec7db548d7de91b820f9cf89696"
+    },
+    "short-1": {
+     "boyut": 4210362,
+     "sha256": "7260660faa06b633dffab8a83c3fb8c01794d0436ddc1c3089073bd9648b8c8c",
+     "sureSn": 17.0
+    },
+    "short-2": {
+     "boyut": 4352600,
+     "sha256": "8620c51ed96d146b3d40c74b157606b4faf5eb85850d89961313101657509551",
+     "sureSn": 16.97
+    },
+    "sarki": {
+     "boyut": 19846817,
+     "sha256": "e79ddeb7657a292a06bdfc33e3ab40f24f3ed074bbf24fb4f86d6b3d8365ccc1",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Işığın bile kaçamadığı yer!"
+    },
+    "short-2": {
+     "baslik": "Güneş kara deliğe dönüşür mü?"
+    },
+    "sarki": {
+     "baslik": "🎵 Işığın Kaçamadığı Yer"
+    }
+   }
+  },
+  {
+   "slug": "bitkiler-besinini-nasil-uretir",
+   "klasor": "2026-11-12-bitkiler-besinini-nasil-uretir",
+   "tarih": "2026-11-12",
+   "bolumNo": 11,
+   "soru": "Bitkiler besinini nasıl üretir?",
+   "aciklama": "Bir ağaç acıkınca ne yapar? Bu bölümde fotosentezi; bitkilerin ışık, su ve karbondioksitten nasıl glikoz ve oksijen ürettiğini; kloroplastı, klorofili ve yaprakların neden yeşil göründüğünü; ışığa bağımlı tepkimeleri, ATP ile NADPH'yi ve Calvin döngüsünü keşfediyoruz. Fotosentez bizim için neden hayati, sonbaharda yapraklar neden renk değiştirir? Sonunda iki saksıyla ışık deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Bitkiler ışık, su ve karbondioksitten glikoz ve oksijen üretir",
+    "Klorofil ışığı soğurur; fotosentez iki aşamada gerçekleşir",
+    "Besin ağları ve soluduğumuz oksijen fotosenteze bağlıdır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Fotosentez",
+     "anlam": "Bitkilerin ışık, su ve karbondioksit kullanarak oksijen ve şeker üretmesi."
+    },
+    {
+     "terim": "Karbondioksit",
+     "anlam": "Havada bulunan, bitkilerin fotosentezde kullandığı gaz."
+    },
+    {
+     "terim": "Glikoz",
+     "anlam": "Enerjiyi depolayan bir şeker."
+    },
+    {
+     "terim": "Kloroplast",
+     "anlam": "Bitki hücresinde fotosentezin gerçekleştiği minik organel."
+    },
+    {
+     "terim": "Klorofil",
+     "anlam": "Işığın enerjisini soğuran ve bitkilere yeşil rengini veren pigment."
+    },
+    {
+     "terim": "Pigment",
+     "anlam": "Renk veren madde."
+    },
+    {
+     "terim": "ATP",
+     "anlam": "Hücrede enerji taşıyan molekül."
+    },
+    {
+     "terim": "Calvin döngüsü",
+     "anlam": "Fotosentezin, karbondioksitten glikoz kurulan ikinci aşaması."
+    },
+    {
+     "terim": "Ekosistem",
+     "anlam": "Bir bölgedeki canlıların ve çevrelerinin oluşturduğu bütün."
+    }
+   ],
+   "sarkiAdi": "Işıktan Şeker",
+   "tema": null,
+   "sureSn": 375.67,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:38",
+     "saniye": 38,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:46",
+     "saniye": 106,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:00",
+     "saniye": 180,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:22",
+     "saniye": 262,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:49",
+     "saniye": 349,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Photosynthesis",
+     "url": "https://education.nationalgeographic.org/resource/photosynthesis/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Chlorophyll",
+     "url": "https://education.nationalgeographic.org/resource/chlorophyll/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Earth Observatory",
+     "url": "https://science.nasa.gov/earth/earth-observatory/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "bitkiler",
+    "fotosentez",
+    "yaprak",
+    "doğa"
+   ],
+   "emoji": "🌱",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 146228042,
+     "sha256": "c0f6000c27b30903474c52b459222760eded9f33da181b5149646235a82868f3"
+    },
+    "short-1": {
+     "boyut": 3311467,
+     "sha256": "656242c23c698564db2b8c67898d501c8fc3b0d7d72771179d6d9761d6cf3e1a",
+     "sureSn": 15.2
+    },
+    "short-2": {
+     "boyut": 4975292,
+     "sha256": "fa55e6b52734ba5a054aced1910ed0e06d6d8d1e69bfaa850781f93e1f751628",
+     "sureSn": 20.9
+    },
+    "sarki": {
+     "boyut": 22305429,
+     "sha256": "32b22b6198ce7cbd426b59556ad3043c7d60559ad9c99745eac6f84913ff302f",
+     "sureSn": 59.57
+    }
+   },
+   "shorts": {
+    "short-1": {
+     "baslik": "Bir ağaç acıkınca ne yapar?"
+    },
+    "short-2": {
+     "baslik": "Yaprağı yeşil yapan ne?"
+    },
+    "sarki": {
+     "baslik": "🎵 Işıktan Şeker"
+    }
+   }
+  },
+  {
+   "slug": "dinozorlar-neden-yok-oldu",
+   "klasor": "2026-11-12-dinozorlar-neden-yok-oldu",
+   "tarih": "2026-11-12",
+   "bolumNo": 12,
+   "soru": "Dinozorlar neden yok oldu?",
+   "aciklama": "Dinozorları ne yok etti ve bunu nereden biliyoruz? Bu bölümde 66 milyon yıl önceki asteroit çarpışmasını, Chicxulub kraterini, kurumun ışığı nasıl azalttığını ve besin zincirinin domino gibi nasıl çöktüğünü; iridyumlu kil tabakasını ve Alvarez kuramını; volkanların ve iklim değişikliğinin rolünü keşfediyoruz. Kimler yok oldu, kimler kurtuldu, kuşlar neden yaşayan dinozorlardır? Sonunda domino besin zinciri deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Dev bir asteroit çarptı; kurum ışığı azalttı, besin zinciri çöktü",
+    "İridyumlu kil tabakası ve Chicxulub krateri bunun kanıtıdır",
+    "Dinozorlar kuşlar olarak hâlâ yaşıyor"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kitlesel yok oluş",
+     "anlam": "Çok sayıda canlı türünün aynı dönemde yok olması."
+    },
+    {
+     "terim": "Asteroit",
+     "anlam": "Güneş'in çevresinde dolanan kayalık gök cismi."
+    },
+    {
+     "terim": "Krater",
+     "anlam": "Bir gök cisminin çarpmasıyla oluşan büyük çukur."
+    },
+    {
+     "terim": "İridyum",
+     "anlam": "Dünya'da çok nadir bulunan bir metal."
+    },
+    {
+     "terim": "Besin zinciri",
+     "anlam": "Canlıların birbirini besin olarak izlediği sıra: bitki, otçul, etçil."
+    },
+    {
+     "terim": "Ekosistem",
+     "anlam": "Bir bölgedeki canlıların ve çevrelerinin oluşturduğu bütün."
+    },
+    {
+     "terim": "Pterozor",
+     "anlam": "Dinozorlarla aynı dönemde yaşamış uçan sürüngen."
+    },
+    {
+     "terim": "Ammonit",
+     "anlam": "Sarmal kabuklu, soyu tükenmiş deniz canlısı."
+    },
+    {
+     "terim": "Teropod",
+     "anlam": "Kuşların da evrildiği, etçil dinozor grubu."
+    }
+   ],
+   "sarkiAdi": "Dinozorların Son Günü",
+   "tema": null,
+   "sureSn": 420.13,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:40",
+     "saniye": 40,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:49",
+     "saniye": 109,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:11",
+     "saniye": 191,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:08",
+     "saniye": 308,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:36",
+     "saniye": 396,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Doğa Tarihi Müzesi",
+     "baslik": "How an asteroid ended the age of the dinosaurs",
+     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+    },
+    {
+     "kurum": "Doğa Tarihi Müzesi",
+     "baslik": "Why are birds the only surviving dinosaurs?",
+     "url": "https://www.nhm.ac.uk/discover/why-are-birds-the-only-surviving-dinosaurs.html"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Extinction",
+     "url": "https://education.nationalgeographic.org/resource/extinction/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Asteroids",
+     "url": "https://science.nasa.gov/solar-system/asteroids/"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "When did dinosaurs become extinct?",
+     "url": "https://www.usgs.gov/faqs/when-did-dinosaurs-become-extinct"
+    }
+   ],
+   "anahtarKelimeler": [
+    "dinozor",
+    "dinozorlar",
+    "asteroit",
+    "tarih öncesi"
+   ],
+   "emoji": "🦖",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 199401904,
+     "sha256": "dbac5a05918e6ec33593b03fc81d62126dfc9383e1afc90adcc3465dd0ae4030"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "yildizlar-neden-parlar",
+   "klasor": "2026-11-12-yildizlar-neden-parlar",
+   "tarih": "2026-11-12",
+   "bolumNo": 13,
+   "soru": "Yıldızlar neden parlar?",
+   "aciklama": "Yıldızlar neden parlar? Bu bölümde yıldızın ne olduğunu, plazmayı, çekirdekteki füzyonu ve yıldızı dengede tutan çekişmeyi; yıldızların moleküler bulutlardan nasıl doğduğunu, Güneş'in bir ana kol yıldızı olduğunu keşfediyoruz. Güneş'in sonu ne olacak, süpernova nedir, bendeki demir neden yıldız yapımı? Sonunda yıldız avı etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Yıldız, çekirdeğinde füzyon yapan dev bir gaz topudur",
+    "Kütle çekimi ile füzyon basıncı yıldızı dengede tutar",
+    "Yıldızlar doğar, ölür ve ağır elementleri üretir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Hidrojen",
+     "anlam": "Evrendeki en hafif element; yıldızların ana yakıtı."
+    },
+    {
+     "terim": "Plazma",
+     "anlam": "Çok sıcak, elektrik yüklü gaz."
+    },
+    {
+     "terim": "Füzyon",
+     "anlam": "Atom çekirdeklerinin birleşerek daha ağır bir çekirdek oluşturması ve enerji açığa çıkarması."
+    },
+    {
+     "terim": "Moleküler bulut",
+     "anlam": "Yıldızların doğduğu dev gaz ve toz bulutu."
+    },
+    {
+     "terim": "Önyıldız",
+     "anlam": "Henüz oluşmakta olan bebek yıldız."
+    },
+    {
+     "terim": "Ana kol yıldızı",
+     "anlam": "Çekirdeğinde hidrojeni helyuma dönüştüren yıldız."
+    },
+    {
+     "terim": "Kırmızı dev",
+     "anlam": "Ömrünün sonuna doğru şişip büyümüş yıldız."
+    },
+    {
+     "terim": "Süpernova",
+     "anlam": "Büyük kütleli bir yıldızın dev patlaması."
+    },
+    {
+     "terim": "Işık yılı",
+     "anlam": "Işığın bir yılda aldığı yol."
+    }
+   ],
+   "sarkiAdi": "Yıldızın Kalbi",
+   "tema": "space",
+   "sureSn": 431.27,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "2:00",
+     "saniye": 120,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:30",
+     "saniye": 210,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:18",
+     "saniye": 318,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:47",
+     "saniye": 407,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Stars",
+     "url": "https://science.nasa.gov/universe/stars/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Star Types",
+     "url": "https://science.nasa.gov/universe/stars/types/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "How Does Our Sun Compare With Other Stars?",
+     "url": "https://spaceplace.nasa.gov/sun-compare/en/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "yıldız",
+    "yıldızlar",
+    "uzay",
+    "astronomi"
+   ],
+   "emoji": "⭐",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 157581719,
+     "sha256": "825528eacf124ab9c5cf1877d95348d54a6bf6a812048be4e650fed45734ea9f"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "arilar-neden-bu-kadar-onemli",
+   "klasor": "2026-11-12-arilar-neden-bu-kadar-onemli",
+   "tarih": "2026-11-12",
+   "bolumNo": 14,
+   "soru": "Arılar neden bu kadar önemli?",
+   "aciklama": "Küçük bir arı sofralarımızı nasıl etkiler? Bu bölümde arı kolonisini, kraliçeyi, işçi ve erkek arıları; arıların nektar ve polenle beslenmesini, morötesi ışığı algılamalarını ve tozlaşmayı keşfediyoruz. Tarım bitkileri neden tozlaştırıcılara bağlıdır, arılar neden azalıyor, onlara nasıl yardım edebiliriz? Sonunda arı gözlemi etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kolonide kraliçe yumurtlar, işçiler çalışır",
+    "Arılar beslenirken poleni taşır: tozlaşma",
+    "Tarım bitkilerinin çoğu tozlaştırıcılara bağlıdır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Koloni",
+     "anlam": "Birlikte yaşayan ve iş bölümü yapan büyük arı topluluğu."
+    },
+    {
+     "terim": "Kraliçe",
+     "anlam": "Kolonide yumurtlayan arı."
+    },
+    {
+     "terim": "İşçi arı",
+     "anlam": "Besin toplayan, kovanı yapan ve koruyan dişi arı."
+    },
+    {
+     "terim": "Nektar",
+     "anlam": "Çiçeklerin ürettiği şekerli sıvı."
+    },
+    {
+     "terim": "Polen",
+     "anlam": "Çiçek tozu."
+    },
+    {
+     "terim": "Tozlaşma",
+     "anlam": "Polenin bir çiçekten ötekine taşınması."
+    },
+    {
+     "terim": "Morötesi ışık",
+     "anlam": "İnsan gözünün göremediği, arıların algılayabildiği bir ışık türü."
+    },
+    {
+     "terim": "Ekosistem",
+     "anlam": "Bir bölgedeki canlıların ve çevrelerinin oluşturduğu bütün."
+    }
+   ],
+   "sarkiAdi": "Çiçekten Çiçeğe",
+   "tema": "meadow",
+   "sureSn": 387.23,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:37",
+     "saniye": 37,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:41",
+     "saniye": 101,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:57",
+     "saniye": 177,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:31",
+     "saniye": 271,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:01",
+     "saniye": 361,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Honeybee",
+     "url": "https://kids.nationalgeographic.com/animals/invertebrates/facts/honeybee"
+    },
+    {
+     "kurum": "FAO",
+     "baslik": "Global Action on Pollination Services",
+     "url": "https://www.fao.org/pollination/en/"
+    },
+    {
+     "kurum": "Orman Servisi",
+     "baslik": "Bee Pollination",
+     "url": "https://www.fs.usda.gov/wildflowers/pollinators/animals/bees.shtml"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "What is the role of native bees in the United States?",
+     "url": "https://www.usgs.gov/faqs/what-role-native-bees-united-states"
+    }
+   ],
+   "anahtarKelimeler": [
+    "arı",
+    "arılar",
+    "tozlaşma",
+    "doğa"
+   ],
+   "emoji": "🐝",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 177655092,
+     "sha256": "156e967e0509c31d5bbb313f16b37916470da835b7ee492c60b034be63244487"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "okyanusun-derinlerinde-ne-var",
+   "klasor": "2026-11-12-okyanusun-derinlerinde-ne-var",
+   "tarih": "2026-11-12",
+   "bolumNo": 15,
+   "soru": "Okyanusun derinlerinde ne var?",
+   "aciklama": "Güneş ışığının ulaşmadığı derinlerde kimler yaşar? Bu bölümde okyanusun derinliğini, güneşli, alacakaranlık ve karanlık bölgeleri; derinlikle artan basıncı; biyolüminesansı, lusiferini, fener balığını ve vampir kalamarı; hidrotermal bacaları keşfediyoruz. Deniz tabanının ne kadarını tanıyoruz, derinler nasıl inceleniyor? Sonunda derin deniz posteri etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Derine indikçe ışık azalır, basınç artar",
+    "Karanlıkta birçok canlı kendi ışığını üretir: biyolüminesans",
+    "Deniz tabanının çoğunun haritası henüz çıkarılmadı"
+   ],
+   "sozluk": [
+    {
+     "terim": "Fotosentez",
+     "anlam": "Bitkilerin ve alglerin ışıkla besin üretmesi."
+    },
+    {
+     "terim": "Basınç",
+     "anlam": "Bir yüzeye uygulanan itme kuvveti; suyun altında üstteki suyun ağırlığından doğar."
+    },
+    {
+     "terim": "Atmosfer",
+     "anlam": "Burada bir basınç birimi: deniz kıyısında havanın yaptığı basınç kadar."
+    },
+    {
+     "terim": "Biyolüminesans",
+     "anlam": "Bir canlının kimyasal tepkimeyle kendi ışığını üretmesi."
+    },
+    {
+     "terim": "Lusiferin",
+     "anlam": "Biyolüminesansta ışığı üreten madde."
+    },
+    {
+     "terim": "Hidrotermal baca",
+     "anlam": "Deniz tabanında, suyun magmayla karşılaşıp ısındığı yerlerde oluşan sıcak su çıkışı."
+    },
+    {
+     "terim": "Magma",
+     "anlam": "Yerin altındaki erimiş kaya."
+    },
+    {
+     "terim": "Sonar",
+     "anlam": "Ses dalgalarıyla deniz tabanını ölçen cihaz."
+    }
+   ],
+   "sarkiAdi": "Derinlerin Işığı",
+   "tema": "ocean",
+   "sureSn": 395.17,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:42",
+     "saniye": 42,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:45",
+     "saniye": 105,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:04",
+     "saniye": 184,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:41",
+     "saniye": 281,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:10",
+     "saniye": 370,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NOAA",
+     "baslik": "How far does light travel in the ocean?",
+     "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "How deep is the ocean?",
+     "url": "https://oceanexplorer.noaa.gov/facts/ocean-depth.html"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "How much of the ocean has been explored?",
+     "url": "https://oceanexplorer.noaa.gov/facts/explored.html"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "What is bioluminescence?",
+     "url": "https://oceanexplorer.noaa.gov/facts/bioluminescence.html"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "What is a hydrothermal vent?",
+     "url": "https://oceanservice.noaa.gov/facts/vents.html"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "How does pressure change with ocean depth?",
+     "url": "https://oceanservice.noaa.gov/facts/pressure.html"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Bioluminescence",
+     "url": "https://education.nationalgeographic.org/resource/bioluminescence/"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "How much water is in the ocean?",
+     "url": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "okyanus",
+    "deniz canlıları",
+    "derin deniz",
+    "doğa"
+   ],
+   "emoji": "🐙",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 197780725,
+     "sha256": "00ccaed7b0e66da27c39895cf82b24bc7e8e3d12d5a62c82545231d7cd4422d0"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "yagmur-nasil-yagar",
+   "klasor": "2026-11-12-yagmur-nasil-yagar",
+   "tarih": "2026-11-12",
+   "bolumNo": 16,
+   "soru": "Yağmur nasıl yağar?",
+   "aciklama": "Su gökyüzüne nasıl çıkar, bulut düşmezken yağmur neden düşer? Bu bölümde su döngüsünü; buharlaşmayı, terlemeyi, süblimleşmeyi ve yoğuşmayı; bulutların nasıl oluştuğunu, damlacıkların nasıl yağmur damlasına dönüştüğünü ve damlanın gerçek biçimini keşfediyoruz. Yere düşen su nereye gider, Dünya'daki suyun ne kadarı tatlı sudur? Sonunda kâsede su döngüsü deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Su buharlaşır, yoğuşur ve yağış olarak geri döner",
+    "Milyonlarca damlacık birleşince yağmur damlası düşer",
+    "Dünya'daki suyun çok azı tatlı sudur"
+   ],
+   "sozluk": [
+    {
+     "terim": "Su döngüsü",
+     "anlam": "Suyun yeryüzü, gökyüzü ve yer altı arasındaki bitmeyen yolculuğu."
+    },
+    {
+     "terim": "Buharlaşma",
+     "anlam": "Sıvı suyun gaz hâline, yani su buharına dönüşmesi."
+    },
+    {
+     "terim": "Terleme",
+     "anlam": "Suyun bitkilerin yapraklarından buharlaşması."
+    },
+    {
+     "terim": "Süblimleşme",
+     "anlam": "Buzun ya da karın sıvılaşmadan doğrudan buhara dönüşmesi."
+    },
+    {
+     "terim": "Yoğuşma",
+     "anlam": "Su buharının soğuyup minik su damlacıklarına dönüşmesi."
+    },
+    {
+     "terim": "Yağış",
+     "anlam": "Bulutlardan yağmur, kar, dolu ya da sulu kar olarak düşen su."
+    },
+    {
+     "terim": "Yeraltı suyu",
+     "anlam": "Toprağa süzülüp yer altında biriken su."
+    },
+    {
+     "terim": "Akifer",
+     "anlam": "Yeraltı suyunu tutan ve ileten yer altı katmanı."
+    }
+   ],
+   "sarkiAdi": "Damlanın Yolculuğu",
+   "tema": "storm",
+   "sureSn": 385.47,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:37",
+     "saniye": 37,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:47",
+     "saniye": 107,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:59",
+     "saniye": 179,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:31",
+     "saniye": 271,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:00",
+     "saniye": 360,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "USGS",
+     "baslik": "Water cycle",
+     "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "Condensation and the Water Cycle",
+     "url": "https://www.usgs.gov/special-topics/water-science-school/science/condensation-and-water-cycle"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "Precipitation and the Water Cycle",
+     "url": "https://www.usgs.gov/special-topics/water-science-school/science/precipitation-and-water-cycle"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "Evaporation and the Water Cycle",
+     "url": "https://www.usgs.gov/special-topics/water-science-school/science/evaporation-and-water-cycle"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "How Much Water is There on Earth?",
+     "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Water Cycle",
+     "url": "https://education.nationalgeographic.org/resource/water-cycle/"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "The water cycle",
+     "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+    }
+   ],
+   "anahtarKelimeler": [
+    "yağmur",
+    "su döngüsü",
+    "hava durumu",
+    "bulut"
+   ],
+   "emoji": "🌧️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 141301933,
+     "sha256": "57dbf4fd74324ca1b1ac954ead9a558ec7825b9830c95a15f1efc0c132c55f67"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "dislerimiz-nasil-calisir",
+   "klasor": "2026-11-12-dislerimiz-nasil-calisir",
+   "tarih": "2026-11-12",
+   "bolumNo": 17,
+   "soru": "Dişlerimiz nasıl çalışır?",
+   "aciklama": "Ağzındaki alet takımı nasıl çalışır? Bu bölümde süt dişlerini ve kalıcı dişleri; minenin vücudun en sert dokusu olduğunu, dentini, özü ve sementi; kesici, köpek ve azı dişlerinin görevlerini keşfediyoruz. Çürük nasıl başlar, ağızdaki halat çekme yarışını nasıl kazanırız? Sonunda şarkılı fırçalama etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Diş; mine, dentin, öz ve sementten oluşur",
+    "Kesici keser, köpek dişi yırtar, azılar öğütür",
+    "Şeker ve bakteriler asit yapar; fırçalama ve florür korur"
+   ],
+   "sozluk": [
+    {
+     "terim": "Mine",
+     "anlam": "Dişin en dış katmanı; vücudun en sert dokusu."
+    },
+    {
+     "terim": "Dentin",
+     "anlam": "Minenin altındaki, kemik kadar sert sarımsı doku."
+    },
+    {
+     "terim": "Öz (pulpa)",
+     "anlam": "Dişin en iç kısmı; sinirler ve kan damarları burada bulunur."
+    },
+    {
+     "terim": "Sement",
+     "anlam": "Kökü örten ve dişi çene kemiğinde tutan doku."
+    },
+    {
+     "terim": "Kron",
+     "anlam": "Dişin diş etinin üstünde görünen kısmı."
+    },
+    {
+     "terim": "Plak",
+     "anlam": "Dişlerin üstünde biriken, bakterilerden oluşan yapışkan tabaka."
+    },
+    {
+     "terim": "Florür",
+     "anlam": "Mineyi güçlendiren ve çürüğü önlemeye yardım eden mineral."
+    },
+    {
+     "terim": "Oyuk (kavite)",
+     "anlam": "Çürüğün dişte açtığı kalıcı delik."
+    }
+   ],
+   "sarkiAdi": "Gülüşün Kalkanı",
+   "tema": "mouth",
+   "sureSn": 370.13,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:36",
+     "saniye": 36,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:37",
+     "saniye": 97,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:31",
+     "saniye": 151,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:09",
+     "saniye": 249,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:46",
+     "saniye": 346,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Mouth & Teeth",
+     "url": "https://kidshealth.org/en/kids/teeth.html"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "The Tooth Decay Process: How to Reverse It and Avoid a Cavity",
+     "url": "https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process"
+    },
+    {
+     "kurum": "NHS",
+     "baslik": "How to keep your teeth clean",
+     "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "diş",
+    "dişler",
+    "diş sağlığı",
+    "vücudumuz"
+   ],
+   "emoji": "🦷",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 141210725,
+     "sha256": "c013e1b7c6dc88a010119272d6c41126836c918b86904b47e74a1515cd5a2fbc"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "miknatislar-nasil-calisir",
+   "klasor": "2026-11-12-miknatislar-nasil-calisir",
+   "tarih": "2026-11-12",
+   "bolumNo": 18,
+   "soru": "Mıknatıslar nasıl çalışır?",
+   "aciklama": "Mıknatıslar nasıl çeker, Dünya nasıl mıknatıs olur? Bu bölümde manyetizmayı, kutupları, elektronların minik mıknatıslar gibi davranmasını ve elektromıknatısı; Dünya'nın sıvı dış çekirdeğindeki dinamoyu, gezgin manyetik kutupları ve manyetosferi keşfediyoruz. Kuzey ışıkları nasıl oluşur, pusula nasıl çalışır? Sonunda ne yapışır deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Zıt kutuplar çeker, aynı kutuplar iter",
+    "Dünya'nın manyetik alanı erimiş demir çekirdekten gelir",
+    "Manyetosfer bizi korur; kuzey ışıklarını oluşturur"
+   ],
+   "sozluk": [
+    {
+     "terim": "Manyetizma",
+     "anlam": "Mıknatısların birbirini çekmesini ya da itmesini sağlayan kuvvet."
+    },
+    {
+     "terim": "Manyetik alan",
+     "anlam": "Mıknatısın çevresinde kuvvetinin etkili olduğu bölge."
+    },
+    {
+     "terim": "Elektron",
+     "anlam": "Atomun çekirdeği çevresinde dolanan eksi yüklü minik parçacık."
+    },
+    {
+     "terim": "Elektromıknatıs",
+     "anlam": "Telden elektrik geçirilerek yapılan, açılıp kapatılabilen mıknatıs."
+    },
+    {
+     "terim": "Dış çekirdek",
+     "anlam": "Dünya'nın merkezine yakın, erimiş demirden oluşan sıvı katman."
+    },
+    {
+     "terim": "Manyetosfer",
+     "anlam": "Dünya'nın manyetik alanının oluşturduğu koruyucu bölge."
+    },
+    {
+     "terim": "Kuzey ışıkları",
+     "anlam": "Güneş'ten gelen parçacıkların atmosferdeki gazlara çarpmasıyla oluşan ışık gösterisi."
+    },
+    {
+     "terim": "Pusula",
+     "anlam": "İğnesi Dünya'nın manyetik kutuplarına dönen yön bulma aracı."
+    }
+   ],
+   "sarkiAdi": "Görünmez Kuvvet",
+   "tema": "aurora",
+   "sureSn": 428.2,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:41",
+     "saniye": 41,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:54",
+     "saniye": 114,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "3:13",
+     "saniye": 193,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "5:11",
+     "saniye": 311,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:43",
+     "saniye": 403,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Magnetism",
+     "url": "https://education.nationalgeographic.org/resource/magnetism/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Earth's Magnetosphere",
+     "url": "https://science.nasa.gov/science-research/earth-science/earths-magnetosphere/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What Is an Aurora?",
+     "url": "https://spaceplace.nasa.gov/aurora/en/"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "Wandering of the Geomagnetic Poles",
+     "url": "https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles"
+    },
+    {
+     "kurum": "Britanya Jeoloji Araştırmaları Kurumu",
+     "baslik": "An Overview of the Earth's Magnetic Field",
+     "url": "https://geomag.bgs.ac.uk/education/earthmag.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "mıknatıs",
+    "manyetizma",
+    "pusula",
+    "fizik"
+   ],
+   "emoji": "🧲",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 160969878,
+     "sha256": "85f717069e6c668c0d50d53f8be26c5a13265f66bdaf4aefa3d819d94f3dbb4a"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "tirtil-nasil-kelebek-olur",
+   "klasor": "2026-11-12-tirtil-nasil-kelebek-olur",
+   "tarih": "2026-11-12",
+   "bolumNo": 19,
+   "soru": "Tırtıl nasıl kelebek olur?",
+   "aciklama": "Bir tırtıl nasıl kanat çıkarır? Bu bölümde monark kelebeğini izleyerek tam başkalaşımın dört evresini; süt otuna bırakılan yumurtaları, büyüyüp deri değiştiren tırtılı, krizaliti ve eklozyonu keşfediyoruz. Monarklar kendilerini nasıl korur, binlerce millik göçlerini nasıl başarır? Sonunda kelebek günlüğü etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Tam başkalaşım: yumurta, tırtıl, krizalit, kelebek",
+    "Süt otu zehri monarkı avcılardan korur",
+    "Monarklar kuşaklar boyunca binlerce mil göç eder"
+   ],
+   "sozluk": [
+    {
+     "terim": "Tam başkalaşım",
+     "anlam": "Yumurta, larva, pupa ve ergin evrelerinden oluşan büyük değişim."
+    },
+    {
+     "terim": "Larva",
+     "anlam": "Böceğin yumurtadan çıktıktan sonraki evresi; kelebekte tırtıl."
+    },
+    {
+     "terim": "Pupa (krizalit)",
+     "anlam": "Tırtılın sert bir kılıf içinde kelebeğe dönüştüğü evre."
+    },
+    {
+     "terim": "İnstar",
+     "anlam": "Tırtılın iki deri değiştirmesi arasındaki evre."
+    },
+    {
+     "terim": "Eklozyon",
+     "anlam": "Kelebeğin krizalitten çıkması."
+    },
+    {
+     "terim": "Nektar",
+     "anlam": "Çiçeklerin ürettiği şekerli sıvı."
+    },
+    {
+     "terim": "Göç",
+     "anlam": "Hayvanların mevsime göre uzak bir yere gidip dönmesi."
+    },
+    {
+     "terim": "Süt otu",
+     "anlam": "Monarkların yumurta bıraktığı zehirli bitki."
+    }
+   ],
+   "sarkiAdi": "Kanatlı Yolculuk",
+   "tema": "meadow",
+   "sureSn": 379.5,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:28",
+     "saniye": 28,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:44",
+     "saniye": 44,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:49",
+     "saniye": 109,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:36",
+     "saniye": 156,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:34",
+     "saniye": 274,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:54",
+     "saniye": 354,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "ABD Orman Servisi",
+     "baslik": "Monarch Butterfly Biology",
+     "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/biology/index.shtml"
+    },
+    {
+     "kurum": "ABD Orman Servisi",
+     "baslik": "Monarch Migration and Overwintering",
+     "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml"
+    },
+    {
+     "kurum": "Ulusal Park Servisi",
+     "baslik": "Pollinators: Monarch butterfly",
+     "url": "https://www.nps.gov/articles/monarch-butterfly.htm"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kelebek",
+    "tırtıl",
+    "başkalaşım",
+    "böcekler"
+   ],
+   "emoji": "🦋",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 146611598,
+     "sha256": "88d5cb687d5e86dac40fafb27386bf673e22c375428872479a9d44c3441fd6ee"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "ucaklar-nasil-ucar",
+   "klasor": "2026-11-12-ucaklar-nasil-ucar",
+   "tarih": "2026-11-12",
+   "bolumNo": 20,
+   "soru": "Uçaklar nasıl uçar?",
+   "aciklama": "Hava gibi hafif bir şey koca bir uçağı nasıl taşır? Bu bölümde uçağa etki eden dört kuvveti, kaldırmanın nasıl oluştuğunu, etki-tepki yasasını, sürüklemeyi ve itmeyi; uçağın nasıl yönlendirildiğini ve Wright kardeşlerin ilk motorlu uçuşunu keşfediyoruz. Sonunda kâğıt uçak yarışı etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Uçağa dört kuvvet etki eder: ağırlık, kaldırma, sürükleme, itme",
+    "Kanat havayı aşağı döndürür, hava kanadı yukarı iter",
+    "İtmeyi motorlar üretir; ilk motorlu uçuş 1903'te oldu"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kuvvet",
+     "anlam": "Bir cisme belirli bir yönde uygulanan itme ya da çekme."
+    },
+    {
+     "terim": "Kaldırma",
+     "anlam": "Kanadın ürettiği, uçağı yukarı doğru iten kuvvet."
+    },
+    {
+     "terim": "Sürükleme",
+     "anlam": "Havanın uçağın ilerlemesine karşı koyması."
+    },
+    {
+     "terim": "İtme",
+     "anlam": "Motorların ürettiği, uçağı ileri götüren kuvvet."
+    },
+    {
+     "terim": "Etki-tepki yasası",
+     "anlam": "Bir cisim başka birini ittiğinde onun da ilk cismi ters yönde itmesi; Newton'un üçüncü yasası."
+    },
+    {
+     "terim": "Ağırlık merkezi",
+     "anlam": "Bir cismin bütün ağırlığının toplandığı düşünülen nokta."
+    },
+    {
+     "terim": "Planör",
+     "anlam": "Motoru olmadan havada süzülen uçak."
+    },
+    {
+     "terim": "Pervane",
+     "anlam": "Dönerek havayı iten ve itme kuvveti üreten kanatlı parça."
+    }
+   ],
+   "sarkiAdi": "Kanatların Sırrı",
+   "tema": "sky",
+   "sureSn": 374.03,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:41",
+     "saniye": 41,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:30",
+     "saniye": 90,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:43",
+     "saniye": 163,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:22",
+     "saniye": 262,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:49",
+     "saniye": 349,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Four Forces on an Airplane",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What is Lift?",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What is Drag?",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-drag/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What is Thrust?",
+     "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-thrust/"
+    },
+    {
+     "kurum": "Smithsonian",
+     "baslik": "How Things Fly",
+     "url": "https://airandspace.si.edu/exhibitions/how-things-fly"
+    },
+    {
+     "kurum": "Smithsonian",
+     "baslik": "1903 Wright Flyer",
+     "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000"
+    }
+   ],
+   "anahtarKelimeler": [
+    "uçak",
+    "uçuş",
+    "havacılık",
+    "fizik"
+   ],
+   "emoji": "✈️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 123026685,
+     "sha256": "13e42dda588b90e322815ce2d6c7166ab69540d7e74ba4e588b6d29354e93070"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "mikroplar-nedir",
+   "klasor": "2026-11-12-mikroplar-nedir",
+   "tarih": "2026-11-12",
+   "bolumNo": 21,
+   "soru": "Mikroplar nedir?",
+   "aciklama": "Ellerimizdeki görünmez canlılar kim? Bu bölümde bakterileri, virüsleri ve öteki mikropları; mikropların nasıl yayıldığını; derinin, akyuvarların, T ve B hücrelerinin ve antikorların bizi nasıl koruduğunu; aşıların nasıl çalıştığını ve antibiyotiklerin neden virüslere etki etmediğini keşfediyoruz. Sonunda el yıkama dedektifliği etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Mikropların çoğu zararsızdır; bakteriler ve virüsler çok farklıdır",
+    "Deri, akyuvarlar ve antikorlar bizi korur; aşılar hafızayı eğitir",
+    "Sabun ve suyla en az 20 saniye el yıkamak en iyi korunmadır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Mikrop",
+     "anlam": "Gözle görülemeyecek kadar küçük canlı; bakteri, virüs, mantar ya da protozoa."
+    },
+    {
+     "terim": "Bakteri",
+     "anlam": "Tek hücreli, minicik canlı; çoğu zararsızdır."
+    },
+    {
+     "terim": "Virüs",
+     "anlam": "Protein kılıf içinde genetik bilgi taşıyan, ancak bir hücrenin içinde çoğalabilen mikrop."
+    },
+    {
+     "terim": "Patojen",
+     "anlam": "Hastalığa yol açan mikrop."
+    },
+    {
+     "terim": "Bağışıklık sistemi",
+     "anlam": "Vücudu enfeksiyonlara karşı koruyan savunma sistemi."
+    },
+    {
+     "terim": "Akyuvar",
+     "anlam": "Bağışıklık sisteminde görevli kan hücresi."
+    },
+    {
+     "terim": "Antikor",
+     "anlam": "Belirli bir mikrobu tanıyan ve onunla savaşan özel protein."
+    },
+    {
+     "terim": "Aşı",
+     "anlam": "Bağışıklık sistemini bir mikroba karşı önceden hazırlayan uygulama."
+    },
+    {
+     "terim": "Antibiyotik",
+     "anlam": "Bakterilere karşı kullanılan ilaç; virüslere etki etmez."
+    }
+   ],
+   "sarkiAdi": "Görünmez Dünya",
+   "tema": "micro",
+   "sureSn": 397.67,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:37",
+     "saniye": 37,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:56",
+     "saniye": 116,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:59",
+     "saniye": 179,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:47",
+     "saniye": 287,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:14",
+     "saniye": 374,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Fighting Germs",
+     "url": "https://kidshealth.org/en/kids/germs.html"
+    },
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Immune System",
+     "url": "https://kidshealth.org/en/kids/immune.html"
+    },
+    {
+     "kurum": "CDC",
+     "baslik": "About Handwashing",
+     "url": "https://www.cdc.gov/clean-hands/about/index.html"
+    },
+    {
+     "kurum": "NHS",
+     "baslik": "How to wash your hands",
+     "url": "https://www.nhs.uk/live-well/healthy-body/best-way-to-wash-your-hands/"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Genetics Glossary: Bacteria",
+     "url": "https://www.genome.gov/genetics-glossary/Bacteria"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Genetics Glossary: Virus",
+     "url": "https://www.genome.gov/genetics-glossary/Virus"
+    },
+    {
+     "kurum": "CDC",
+     "baslik": "About Antimicrobial Resistance",
+     "url": "https://www.cdc.gov/antimicrobial-resistance/about/index.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "mikrop",
+    "bakteri",
+    "virüs",
+    "hijyen"
+   ],
+   "emoji": "🦠",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 153863175,
+     "sha256": "71bb48c70fd0976ba7d27fae0da248d2af8b8108673e815c8bc3f4a73ffb0436"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kar-taneleri-nasil-olusur",
+   "klasor": "2026-11-13-kar-taneleri-nasil-olusur",
+   "tarih": "2026-11-13",
+   "bolumNo": 22,
+   "soru": "Kar taneleri nasıl oluşur?",
+   "aciklama": "Gökten düşen kar taneleri nasıl oluşur, neden hep altı köşelidir? Bu bölümde bulutun içinde bir toz zerresi çevresinde başlayan kristal büyümesini, sıcaklık ve nemin kar tanesinin biçimini nasıl belirlediğini; karın neden beyaz göründüğünü, neden sessiz olduğunu ve nasıl yalıttığını; sulu kar, donan yağmur ve graupeli keşfediyoruz. Sonunda kar tanesi avı etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kar tanesi bir toz zerresi çevresinde donan su ile başlar",
+    "Biçimi sıcaklık ve nem belirler; altıgen yapı hep korunur",
+    "Kar ışığı saçtığı için beyaz görünür, sesi emer ve yalıtır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kristal",
+     "anlam": "Molekülleri düzenli bir desenle dizilmiş katı madde."
+    },
+    {
+     "terim": "Su buharı",
+     "anlam": "Suyun gaz hâli."
+    },
+    {
+     "terim": "Altıgen",
+     "anlam": "Altı kenarı ve altı köşesi olan şekil."
+    },
+    {
+     "terim": "Nem",
+     "anlam": "Havadaki su buharı miktarı."
+    },
+    {
+     "terim": "Yarı saydam",
+     "anlam": "Işığın bir kısmını geçiren madde."
+    },
+    {
+     "terim": "Yalıtkan",
+     "anlam": "Isıyı ya da elektriği kolay geçirmeyen madde."
+    },
+    {
+     "terim": "Sulu kar",
+     "anlam": "Kısmen eriyip yeniden donan kar."
+    },
+    {
+     "terim": "Graupel",
+     "anlam": "Yuvarlaklaşmış, yumuşak kar tanecikleri."
+    }
+   ],
+   "sarkiAdi": "Buzdan Yıldızlar",
+   "tema": "snow",
+   "sureSn": 362.67,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:37",
+     "saniye": 97,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:41",
+     "saniye": 161,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:14",
+     "saniye": 254,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:38",
+     "saniye": 338,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NOAA",
+     "baslik": "How do snowflakes form? Get the science behind snow",
+     "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-get-science-behind-snow"
+    },
+    {
+     "kurum": "NSSL",
+     "baslik": "Severe Weather 101: Winter Weather Types",
+     "url": "https://www.nssl.noaa.gov/education/svrwx101/winter/types/"
+    },
+    {
+     "kurum": "NSIDC",
+     "baslik": "Science of Snow",
+     "url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow"
+    },
+    {
+     "kurum": "NSIDC",
+     "baslik": "Quick Facts About Snow",
+     "url": "https://nsidc.org/learn/parts-cryosphere/snow/quick-facts-about-snow"
+    },
+    {
+     "kurum": "Met Office",
+     "baslik": "Snow",
+     "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kar",
+    "kar tanesi",
+    "kış",
+    "kristal"
+   ],
+   "emoji": "❄️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 127216950,
+     "sha256": "7403e0ed1db35e4bfc77045d3fc815c1d07c1493aa063a8778cd66a73a676a56"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "gunes-sistemi-nde-hangi-gezegenler-var",
+   "klasor": "2026-11-16-gunes-sistemi-nde-hangi-gezegenler-var",
+   "tarih": "2026-11-16",
+   "bolumNo": 23,
+   "soru": "Güneş Sistemi'nde hangi gezegenler var?",
+   "aciklama": "Güneş'in çevresinde hangi dünyalar dönüyor? Bu bölümde Güneş Sistemi'nin nasıl oluştuğunu, bir cisme ne zaman gezegen dendiğini ve Plüton'un neden cüce gezegen olduğunu; Merkür'den Neptün'e sekiz gezegeni, asteroit kuşağını, Jüpiter'in Büyük Kırmızı Lekesi'ni ve Satürn'ün halkalarını keşfediyoruz. Sonunda gezegen sırası etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Güneş Sistemi 4,6 milyar yıl önce bir gaz ve toz bulutundan oluştu",
+    "Dört karasal gezegen, iki gaz devi, iki buz devi var",
+    "Gezegen olmak için üç şart gerekir; Plüton cüce gezegendir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Gezegen",
+     "anlam": "Güneş'in çevresinde dolanan, yuvarlak ve yörüngesini temizlemiş gök cismi."
+    },
+    {
+     "terim": "Cüce gezegen",
+     "anlam": "Yuvarlak ama yörüngesini temizleyememiş gök cismi; örneğin Plüton."
+    },
+    {
+     "terim": "Yörünge",
+     "anlam": "Bir gök cisminin başka birinin çevresinde izlediği yol."
+    },
+    {
+     "terim": "Karasal gezegen",
+     "anlam": "Katı yüzeyi olan gezegen: Merkür, Venüs, Dünya, Mars."
+    },
+    {
+     "terim": "Gaz devi",
+     "anlam": "Çoğunlukla gazdan oluşan dev gezegen: Jüpiter, Satürn."
+    },
+    {
+     "terim": "Atmosfer",
+     "anlam": "Bir gezegeni saran gaz katmanı."
+    },
+    {
+     "terim": "Yoğunluk",
+     "anlam": "Bir maddenin belirli bir hacimdeki kütlesi."
+    },
+    {
+     "terim": "Astronomik birim",
+     "anlam": "Güneş ile Dünya arasındaki uzaklık; yaklaşık 150 milyon kilometre."
+    }
+   ],
+   "sarkiAdi": "Sekiz Dünya",
+   "tema": "space",
+   "sureSn": 362.8,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:41",
+     "saniye": 41,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:41",
+     "saniye": 101,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:45",
+     "saniye": 165,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:11",
+     "saniye": 251,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:42",
+     "saniye": 342,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Solar System Exploration",
+     "url": "https://science.nasa.gov/solar-system/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Solar System: Facts",
+     "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "About the Planets",
+     "url": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "What is a Planet?",
+     "url": "https://science.nasa.gov/solar-system/planets/what-is-a-planet/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Jupiter Facts",
+     "url": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Saturn: Facts",
+     "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Mars: Facts",
+     "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Venus: Facts",
+     "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Pluto: Facts",
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "gezegenler",
+    "güneş sistemi",
+    "uzay",
+    "astronomi"
+   ],
+   "emoji": "🪐",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 111106463,
+     "sha256": "d1a81a7f1466356b8430334f5bd93e7a5cd2f10c1e9d21f991338f4d3891ddd3"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kulagimiz-nasil-duyar",
+   "klasor": "2026-11-16-kulagimiz-nasil-duyar",
+   "tarih": "2026-11-16",
+   "bolumNo": 24,
+   "soru": "Kulağımız nasıl duyar?",
+   "aciklama": "Fısıltıyı bile nasıl duyarız? Bu bölümde sesin dalga olarak nasıl ilerlediğini, frekans ve desibeli; dış kulaktan kulak zarına, çekiç, örs ve üzengiye, oradan kokleaya ve tüy hücrelerine uzanan yolculuğu; işitme sinirinin sinyali beyne taşımasını keşfediyoruz. Tüy hücreleri neden korunmalı, kulaklarımızı nasıl koruruz, denge nasıl sağlanır? Sonunda sesi hisset etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Ses dalgaları kulak zarını ve üç minik kemiği titreştirir",
+    "Koklea'daki tüy hücreleri titreşimi elektrik sinyaline çevirir",
+    "Tüy hücreleri yenilenmez: yüksek sesten korunmak gerekir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Ses dalgası",
+     "anlam": "Havada ya da suda titreşim olarak yayılan ses."
+    },
+    {
+     "terim": "Frekans",
+     "anlam": "Ses dalgasının saniyede kaç kez tekrarlandığı; sesi ince ya da kalın yapar."
+    },
+    {
+     "terim": "Desibel",
+     "anlam": "Sesin yüksekliğini ölçen birim."
+    },
+    {
+     "terim": "Kulak zarı",
+     "anlam": "Ses dalgalarıyla titreşen ince zar."
+    },
+    {
+     "terim": "Koklea",
+     "anlam": "İç kulakta, salyangoz biçimli, sıvı dolu işitme organı."
+    },
+    {
+     "terim": "Tüy hücreleri",
+     "anlam": "Kokleada titreşimi elektrik sinyaline çeviren duyu hücreleri."
+    },
+    {
+     "terim": "İşitme siniri",
+     "anlam": "İşitme sinyallerini beyne taşıyan sinir."
+    },
+    {
+     "terim": "Vestibüler sistem",
+     "anlam": "İç kulakta dengeyi sağlayan bölüm."
+    }
+   ],
+   "sarkiAdi": "Kulaktaki Yolculuk",
+   "tema": "meadow",
+   "sureSn": 345,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:36",
+     "saniye": 36,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:15",
+     "saniye": 75,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:22",
+     "saniye": 142,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:53",
+     "saniye": 233,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:21",
+     "saniye": 321,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NIH",
+     "baslik": "How Do We Hear?",
+     "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+    },
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Ears",
+     "url": "https://kidshealth.org/en/kids/ears.html"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Noise-Induced Hearing Loss",
+     "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Balance Disorders",
+     "url": "https://www.nidcd.nih.gov/health/balance-disorders"
+    },
+    {
+     "kurum": "Ulusal Park Servisi",
+     "baslik": "Understanding Sound",
+     "url": "https://www.nps.gov/subjects/sound/understandingsound.htm"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kulak",
+    "işitme",
+    "ses",
+    "vücudumuz"
+   ],
+   "emoji": "👂",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 114369567,
+     "sha256": "a30c22beda70cecc8e54c13b59a5c35b59a0110056d69b15ada8d93cf24e1de3"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kemiklerimiz-neden-guclu",
+   "klasor": "2026-11-16-kemiklerimiz-neden-guclu",
+   "tarih": "2026-11-16",
+   "bolumNo": 25,
+   "soru": "Kemiklerimiz neden güçlü?",
+   "aciklama": "Koşarken, zıplarken bütün yükü taşıyan iskeletimiz nasıl bu kadar güçlü? Bu bölümde kemiklerin görevlerini, kemik iliğini ve kalsiyum deposunu; kolajen ve kalsiyum fosfattan oluşan yapıyı, kompakt ve süngerimsi kemiği; osteoblast ve osteoklastları, büyüme plakalarını, eklemleri, bağları ve kirişleri keşfediyoruz. Kırık kemik nasıl iyileşir, kemikleri nasıl güçlü tutarız? Sonunda eklem dedektifi etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "İskelet destek olur, organları korur ve kaslarla hareket ettirir",
+    "Kemik canlıdır: osteoblastlar yapar, osteoklastlar yıkar",
+    "Kalsiyum, D vitamini ve hareket kemikleri güçlendirir"
+   ],
+   "sozluk": [
+    {
+     "terim": "İskelet",
+     "anlam": "Vücuttaki bütün kemiklerin oluşturduğu çatı."
+    },
+    {
+     "terim": "Kemik iliği",
+     "anlam": "Kemiklerin içindeki, kan hücrelerinin yapıldığı yumuşak doku."
+    },
+    {
+     "terim": "Kolajen",
+     "anlam": "Kemiğe esneklik veren protein."
+    },
+    {
+     "terim": "Osteoblast",
+     "anlam": "Yeni kemik yapan hücre."
+    },
+    {
+     "terim": "Osteoklast",
+     "anlam": "Eski kemiği yıkıp biçimlendiren hücre."
+    },
+    {
+     "terim": "Büyüme plakası",
+     "anlam": "Çocukların kemiklerinde boy uzamasının olduğu bölge."
+    },
+    {
+     "terim": "Eklem",
+     "anlam": "İki kemiğin buluştuğu yer."
+    },
+    {
+     "terim": "Kallus",
+     "anlam": "Kırık kemiğin uçlarını birleştiren yeni doku."
+    }
+   ],
+   "sarkiAdi": "İçimdeki Çatı",
+   "tema": null,
+   "sureSn": 356.77,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:38",
+     "saniye": 38,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:20",
+     "saniye": 80,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:26",
+     "saniye": 146,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:06",
+     "saniye": 246,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:33",
+     "saniye": 333,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Bones, Muscles & Joints",
+     "url": "https://kidshealth.org/en/kids/bones.html"
+    },
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Broken Bones (Fractures)",
+     "url": "https://kidshealth.org/en/kids/broken-bones.html"
+    },
+    {
+     "kurum": "CDC",
+     "baslik": "Child Activity: An Overview",
+     "url": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html"
+    },
+    {
+     "kurum": "NHS",
+     "baslik": "Calcium",
+     "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/"
+    },
+    {
+     "kurum": "NHS",
+     "baslik": "Vitamin D",
+     "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kemik",
+    "iskelet",
+    "vücudumuz",
+    "sağlıklı büyüme"
+   ],
+   "emoji": "🦴",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 114303735,
+     "sha256": "14941c01b786396c79697fdacc33c1ff6ce5cf5a1c355e8701b0776b039d0754"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "ruzgar-nasil-olusur",
+   "klasor": "2026-11-16-ruzgar-nasil-olusur",
+   "tarih": "2026-11-16",
+   "bolumNo": 26,
+   "soru": "Rüzgâr nasıl oluşur?",
+   "aciklama": "Göremediğimiz rüzgâr nereden gelir? Bu bölümde Güneş'in Dünya'yı eşit ısıtmamasını, ısınan havanın yükselmesini ve basınç farklarını; deniz ve kara meltemlerini, Ekvator'dan kutuplara uzanan dolaşımı, Coriolis etkisini, alize rüzgârlarını ve jet akımlarını keşfediyoruz. Rüzgârı nasıl ölçeriz, Beaufort ölçeği nedir, rüzgârdan nasıl elektrik üretilir? Sonunda rüzgâr gözlemcisi etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Rüzgâr, Güneş'in Dünya'yı eşit ısıtmamasından doğar",
+    "Hava yüksek basınçtan alçak basınca akar; Dünya'nın dönüşü yolunu saptırır",
+    "Rüzgâr anemometreyle ve Beaufort ölçeğiyle ölçülür"
+   ],
+   "sozluk": [
+    {
+     "terim": "Hava basıncı",
+     "anlam": "Havanın bir yüzeye uyguladığı itme."
+    },
+    {
+     "terim": "Yoğunluk",
+     "anlam": "Bir maddenin belirli bir hacimdeki kütlesi; ılık hava daha az yoğundur."
+    },
+    {
+     "terim": "Meltem",
+     "anlam": "Kıyıda kara ile deniz arasında esen hafif rüzgâr."
+    },
+    {
+     "terim": "Coriolis etkisi",
+     "anlam": "Dünya'nın dönmesinin rüzgârların yolunu saptırması."
+    },
+    {
+     "terim": "Alize",
+     "anlam": "Tropiklerde doğudan esen düzenli, güçlü rüzgâr."
+    },
+    {
+     "terim": "Jet akımı",
+     "anlam": "Atmosferin üst kısmında esen çok hızlı rüzgâr."
+    },
+    {
+     "terim": "Anemometre",
+     "anlam": "Rüzgâr hızını ölçen alet."
+    },
+    {
+     "terim": "Beaufort ölçeği",
+     "anlam": "Rüzgârın gücünü 0'dan 12'ye kadar gözle tahmin etmeye yarayan ölçek."
+    }
+   ],
+   "sarkiAdi": "Görünmez Koşucu",
+   "tema": "sky",
+   "sureSn": 340.97,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:38",
+     "saniye": 38,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:36",
+     "saniye": 96,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:30",
+     "saniye": 150,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:54",
+     "saniye": 234,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:20",
+     "saniye": 320,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Wind",
+     "url": "https://education.nationalgeographic.org/resource/wind/"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "Global Atmospheric Circulations",
+     "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "The Sea Breeze",
+     "url": "https://www.noaa.gov/jetstream/ocean/sea-breeze"
+    },
+    {
+     "kurum": "Ulusal Hava Servisi",
+     "baslik": "Beaufort Wind Scale",
+     "url": "https://www.weather.gov/mfl/beaufort"
+    },
+    {
+     "kurum": "ABD Enerji Bakanlığı",
+     "baslik": "Explore a Wind Turbine - Text Version",
+     "url": "https://www.energy.gov/eere/wind/how-wind-turbine-works-text-version"
+    }
+   ],
+   "anahtarKelimeler": [
+    "rüzgar",
+    "hava durumu",
+    "hava basıncı",
+    "atmosfer"
+   ],
+   "emoji": "🌬️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 101117536,
+     "sha256": "759792fc0d05a756e199f42f1fbe27c7d6f0054ae79a0ec1f43d865b21b84597"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "beynimiz-nasil-calisir",
+   "klasor": "2026-11-16-beynimiz-nasil-calisir",
+   "tarih": "2026-11-16",
+   "bolumNo": 27,
+   "soru": "Beynimiz nasıl çalışır?",
+   "aciklama": "Beynimiz düşünmeyi, hatırlamayı ve hareket etmeyi nasıl yönetir? Bu bölümde büyük beynin yarım kürelerini ve dört lobunu, beyinciği ve beyin sapını; nöronları, dendritleri, aksonları, miyelini ve sinapsları keşfediyoruz. Öğrendiğimizde beynimizde ne değişir, uyku neden önemlidir? Sonunda yeni beceri etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Beynin lobları, beyinciği ve beyin sapı farklı işler yapar",
+    "Nöronlar elektrik ve kimyasallarla sinapslarda haberleşir",
+    "Tekrar ve uyku öğrenmeyi güçlendirir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Büyük beyin",
+     "anlam": "Beynin en büyük bölümü; iki yarım küreden ve dört lobdan oluşur."
+    },
+    {
+     "terim": "Lob",
+     "anlam": "Büyük beynin farklı işler yapan bölümlerinden her biri."
+    },
+    {
+     "terim": "Beyincik",
+     "anlam": "Dengeyi ve hareketlerin uyumunu sağlayan beyin bölümü."
+    },
+    {
+     "terim": "Beyin sapı",
+     "anlam": "Nefes alma, kalp atışı gibi otomatik işleri yöneten bölüm."
+    },
+    {
+     "terim": "Nöron",
+     "anlam": "Bilgi ileten sinir hücresi."
+    },
+    {
+     "terim": "Akson",
+     "anlam": "Nöronun mesajı elektrik uyarısı olarak ileten uzun uzantısı."
+    },
+    {
+     "terim": "Miyelin",
+     "anlam": "Aksonu saran ve sinyali hızlandıran kılıf."
+    },
+    {
+     "terim": "Sinaps",
+     "anlam": "İki nöronun haberleştiği temas noktası."
+    }
+   ],
+   "sarkiAdi": "Kafamdaki Ağ",
+   "tema": "micro",
+   "sureSn": 347.5,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:41",
+     "saniye": 41,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:48",
+     "saniye": 108,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:45",
+     "saniye": 165,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:56",
+     "saniye": 236,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:23",
+     "saniye": 323,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "All About the Brain & Nervous System",
+     "url": "https://kidshealth.org/en/kids/brain.html"
+    },
+    {
+     "kurum": "BrainFacts",
+     "baslik": "The Neuron",
+     "url": "https://www.brainfacts.org/brain-anatomy-and-function/anatomy/2012/the-neuron"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "Why Is Sleep Important?",
+     "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important"
+    }
+   ],
+   "anahtarKelimeler": [
+    "beyin",
+    "nöron",
+    "sinir sistemi",
+    "vücudumuz"
+   ],
+   "emoji": "🧠",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 100285537,
+     "sha256": "de3eb336c9d97b46cabf40192d20b75daefd338e3f535ddf518997a16dba90aa"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "midemiz-yemegi-nasil-sindirir",
+   "klasor": "2026-11-16-midemiz-yemegi-nasil-sindirir",
+   "tarih": "2026-11-16",
+   "bolumNo": 28,
+   "soru": "Midemiz yemeği nasıl sindirir?",
+   "aciklama": "Yediğimiz bir lokma vücudumuzda nereye gider? Bu bölümde ağızdaki tükürük ve amilazı, yutarken kapanan epiglotu, yemek borusundaki peristalsisi, midedeki asit ve enzimleri, pilor kapağını, ince bağırsaktaki villusları, karaciğer, safra kesesi ve pankreası, kalın bağırsaktaki bakterileri keşfediyoruz. Sonunda yavaş çiğneme etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Sindirim ağızda başlar: dişler, tükürük ve amilaz",
+    "Mide asit ve enzimlerle besini kimusa çevirir",
+    "İnce bağırsakta villuslar besinleri kana geçirir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Sindirim",
+     "anlam": "Besinlerin vücudun emip kullanabileceği küçük parçalara ayrılması."
+    },
+    {
+     "terim": "Enzim",
+     "anlam": "Besinleri parçalamaya yardım eden özel bir molekül; amilaz bunlardan biridir."
+    },
+    {
+     "terim": "Epiglot",
+     "anlam": "Yutarken soluk borusunun üstüne kapanan küçük doku kapağı."
+    },
+    {
+     "terim": "Peristalsis",
+     "anlam": "Besini ileri iten dalga dalga kas kasılmaları."
+    },
+    {
+     "terim": "Kimus",
+     "anlam": "Midede sindirim sıvılarıyla karışıp koyu bir lapaya dönüşen besin."
+    },
+    {
+     "terim": "Pilor",
+     "anlam": "Midenin çıkışındaki, kimusu midede tutan kas kapak."
+    },
+    {
+     "terim": "Villus",
+     "anlam": "İnce bağırsağın iç duvarındaki, besinleri kana geçiren parmak gibi minik çıkıntılar."
+    },
+    {
+     "terim": "Safra",
+     "anlam": "Karaciğerin yaptığı, yağların sindirimine yardım eden sıvı."
+    }
+   ],
+   "sarkiAdi": "Lokmanın Yolculuğu",
+   "tema": "gut",
+   "sureSn": 399.4,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:40",
+     "saniye": 40,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:38",
+     "saniye": 98,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:53",
+     "saniye": 173,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:45",
+     "saniye": 285,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "6:17",
+     "saniye": 377,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Your Digestive System",
+     "url": "https://kidshealth.org/en/kids/digestive-system.html"
+    },
+    {
+     "kurum": "NIDDK",
+     "baslik": "Your Digestive System & How It Works",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    }
+   ],
+   "anahtarKelimeler": [
+    "mide",
+    "sindirim",
+    "beslenme",
+    "vücudumuz"
+   ],
+   "emoji": "🍎",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 101554358,
+     "sha256": "15dc8ce0e2aafde6e13d2b8bd932fe9543b08a22a5a9ff360dfbf4ba377f812f"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "canlilar-nasil-isik-sacar",
+   "klasor": "2026-11-16-canlilar-nasil-isik-sacar",
+   "tarih": "2026-11-16",
+   "bolumNo": 29,
+   "soru": "Canlılar nasıl ışık saçar?",
+   "aciklama": "Ateşböcekleri, denizanaları, fener balıkları ve mantarlar nasıl ışık saçar? Bu bölümde biyolüminesansı; lusiferin, lusiferaz ve fotoproteinlerle yapılan kimyasal tepkimeyi, soğuk ışığı, ateşböceklerinin yanıp sönme desenlerini, fener balığının av tuzağını ve baltabalığının karşı aydınlatma kamuflajını keşfediyoruz. Sonunda ateşböceği gözlemi etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Canlılar ışığı lusiferinle yapılan kimyasal tepkimelerle üretir",
+    "Bu ışık soğuktur: çok az ısı üretir",
+    "Işık av, korunma ve eş bulma için kullanılır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Biyolüminesans",
+     "anlam": "Canlıların vücutlarındaki kimyasal tepkimelerle ışık saçması."
+    },
+    {
+     "terim": "Lusiferin",
+     "anlam": "Biyolüminesansta ışığı asıl üreten bileşik."
+    },
+    {
+     "terim": "Lusiferaz",
+     "anlam": "Lusiferinin ışık saçan tepkimesine yardım eden enzim."
+    },
+    {
+     "terim": "Fotoprotein",
+     "anlam": "Bazı canlılarda lusiferaz yerine ışık tepkimesinde görev alan protein."
+    },
+    {
+     "terim": "Soğuk ışık",
+     "anlam": "Çok az ısı üreten ışık."
+    },
+    {
+     "terim": "Karşı aydınlatma",
+     "anlam": "Bazı deniz canlılarının alttan ışık saçarak gölgelerini gizlediği kamuflaj."
+    },
+    {
+     "terim": "Kamuflaj",
+     "anlam": "Bir canlının çevresine uyum sağlayarak gizlenmesi."
+    }
+   ],
+   "sarkiAdi": "Gecenin Fenerleri",
+   "tema": "night",
+   "sureSn": 360.63,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:38",
+     "saniye": 38,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:36",
+     "saniye": 96,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:14",
+     "saniye": 134,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "4:04",
+     "saniye": 244,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:37",
+     "saniye": 337,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Bioluminescence",
+     "url": "https://education.nationalgeographic.org/resource/bioluminescence/"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Fireflies",
+     "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+    }
+   ],
+   "anahtarKelimeler": [
+    "biyolüminesans",
+    "ateşböceği",
+    "ışık saçan canlılar",
+    "doğa"
+   ],
+   "emoji": "✨",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 95226388,
+     "sha256": "bb4bb03c73fce034eb058392676a0f8ee0c97848627e22adc1f76e06b6f69d27"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "mevsimler-nasil-olusur",
+   "klasor": "2026-11-17-mevsimler-nasil-olusur",
+   "tarih": "2026-11-17",
+   "bolumNo": 30,
+   "soru": "Mevsimler nasıl oluşur?",
+   "aciklama": "Neden dört mevsim yaşıyoruz? Yazın günler neden uzun, kışın neden kısa? Bu bölümde Dünya'nın eğik eksenini, Güneş çevresindeki yolculuğunu, gündönümlerini ve ekinoksları, iki yarım kürenin ters mevsimlerini ve 'Güneş'e yakınlık' yanılgısını keşfediyoruz. Sonunda el feneriyle güvenli bir deney ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Mevsimlere Dünya'nın eğik ekseni yol açar",
+    "Güneş'e doğru eğik yarım kürede ışınlar doğrudan gelir, günler uzar",
+    "Uzaklık neden değil: Dünya Güneş'e en çok Ocak'ta yaklaşır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Eksen",
+     "anlam": "Dünya'nın kuzey ve güney kutuplarından geçen, çevresinde döndüğü hayali çizgi."
+    },
+    {
+     "terim": "Yörünge",
+     "anlam": "Dünya'nın Güneş'in çevresinde izlediği yol."
+    },
+    {
+     "terim": "Yarım küre",
+     "anlam": "Dünya'nın Ekvator'un kuzeyinde ya da güneyinde kalan yarısı."
+    },
+    {
+     "terim": "Gündönümü",
+     "anlam": "Gündüzün yılın en uzun ya da en kısa olduğu gün."
+    },
+    {
+     "terim": "Ekinoks",
+     "anlam": "Gece ile gündüzün eşit olduğu gün; ilkbahar ve sonbahar bununla başlar."
+    }
+   ],
+   "sarkiAdi": "Eğik Dans",
+   "tema": "space",
+   "sureSn": 344.57,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:38",
+     "saniye": 38,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:22",
+     "saniye": 82,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:13",
+     "saniye": 133,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:43",
+     "saniye": 223,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:21",
+     "saniye": 321,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "What Causes the Seasons?",
+     "url": "https://spaceplace.nasa.gov/seasons/en/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Season",
+     "url": "https://education.nationalgeographic.org/resource/season/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "mevsimler",
+    "dünya",
+    "güneş",
+    "astronomi"
+   ],
+   "emoji": "🍂",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 103663265,
+     "sha256": "dc1dc0a02fcec8d38841b5312905a9626db841039e57bf63e2b894eb7a1476c2"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "gozumuz-nasil-gorur",
+   "klasor": "2026-11-17-gozumuz-nasil-gorur",
+   "tarih": "2026-11-17",
+   "bolumNo": 31,
+   "soru": "Gözümüz nasıl görür?",
+   "aciklama": "Gözümüz ışığı nasıl görüntüye çevirir? Bu bölümde korneayı, irisi ve göz bebeğini, odaklanan merceği, retinadaki çubuk ve koni hücrelerini, görme sinirini ve beynin görüntüyü nasıl kurduğunu keşfediyoruz. Göz kırpmanın ve gözyaşının görevini, renk görme bozukluğunu ve gözlerimizi nasıl koruyacağımızı öğreniyoruz. Sonunda ayna deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kornea ve mercek ışığı retinaya odaklar, iris ışık miktarını ayarlar",
+    "Retinadaki çubuklar karanlıkta, koniler renkte görmemizi sağlar",
+    "Görüntüyü görme sinirinden gelen sinyallerle beyin kurar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kornea",
+     "anlam": "Gözün önündeki, ışığı kıran saydam kubbe."
+    },
+    {
+     "terim": "İris",
+     "anlam": "Gözün renkli bölümü; göz bebeğine giren ışığı ayarlar."
+    },
+    {
+     "terim": "Göz bebeği",
+     "anlam": "İrisin ortasındaki, ışığın girdiği açıklık."
+    },
+    {
+     "terim": "Mercek",
+     "anlam": "Işığı retinaya odaklayan, kalınlığı değişebilen esnek yapı."
+    },
+    {
+     "terim": "Retina",
+     "anlam": "Gözün arka duvarını kaplayan, ışığa duyarlı hücrelerin bulunduğu katman."
+    },
+    {
+     "terim": "Fotoreseptör",
+     "anlam": "Işığı elektrik sinyaline çeviren hücre; çubuklar ve koniler."
+    },
+    {
+     "terim": "Görme siniri",
+     "anlam": "Gözden beyne sinyal taşıyan sinir."
+    }
+   ],
+   "sarkiAdi": "Işık Yolculuğu",
+   "tema": "meadow",
+   "sureSn": 337.6,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:38",
+     "saniye": 38,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:21",
+     "saniye": 81,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:38",
+     "saniye": 158,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:46",
+     "saniye": 226,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:15",
+     "saniye": 315,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Your Eyes",
+     "url": "https://kidshealth.org/en/kids/eyes.html"
+    },
+    {
+     "kurum": "Ulusal Göz Enstitüsü",
+     "baslik": "How the Eyes Work",
+     "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work"
+    },
+    {
+     "kurum": "Ulusal Göz Enstitüsü",
+     "baslik": "Types of Color Vision Deficiency",
+     "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness/types-color-vision-deficiency"
+    }
+   ],
+   "anahtarKelimeler": [
+    "göz",
+    "görme",
+    "ışık",
+    "vücudumuz"
+   ],
+   "emoji": "👁️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 104378927,
+     "sha256": "f05136b407b151a861b1cba6da878396488d5c3459868c597ad9fc7ab7d5bf61"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "akcigerlerimiz-nasil-calisir",
+   "klasor": "2026-11-17-akcigerlerimiz-nasil-calisir",
+   "tarih": "2026-11-17",
+   "bolumNo": 32,
+   "soru": "Akciğerlerimiz nasıl çalışır?",
+   "aciklama": "Nefes aldığımızda hava nereye gider? Bu bölümde burun ve silialarla havanın temizlenmesini, soluk borusunu, bronşları ve bronşiyolleri, yaklaşık yüz elli milyon alveolü, oksijen ve karbondioksit takasını, diyaframı ve sürfaktanı keşfediyoruz. Sonunda karın ve göğüs nefes deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Hava burun, soluk borusu, bronşlar ve bronşiyollerden alveollere gider",
+    "Alveollerde oksijen kana, karbondioksit havaya geçer",
+    "Diyafram aşağı inip yukarı çıkarak nefes almamızı sağlar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Silia",
+     "anlam": "Burunda ve soluk borusunda tozu süzen, süpüren minik tüyler."
+    },
+    {
+     "terim": "Bronş",
+     "anlam": "Soluk borusunun ayrıldığı sağ ve sol hava tüpleri."
+    },
+    {
+     "terim": "Bronşiyol",
+     "anlam": "Bronşların akciğer içinde ayrıldığı çok ince hava tüpleri."
+    },
+    {
+     "terim": "Alveol",
+     "anlam": "Bronşiyollerin ucundaki, gaz takasının olduğu minik hava kesecikleri."
+    },
+    {
+     "terim": "Kılcal damar",
+     "anlam": "Alveolleri saran çok ince kan damarları."
+    },
+    {
+     "terim": "Diyafram",
+     "anlam": "Göğüs ile karın arasında, nefes almayı sağlayan kas."
+    },
+    {
+     "terim": "Sürfaktan",
+     "anlam": "Akciğerlerin kolay şişmesine yardım eden madde."
+    }
+   ],
+   "sarkiAdi": "Nefes Ağacı",
+   "tema": "sky",
+   "sureSn": 323.77,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:28",
+     "saniye": 28,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:44",
+     "saniye": 44,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:31",
+     "saniye": 91,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:14",
+     "saniye": 134,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:27",
+     "saniye": 207,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:00",
+     "saniye": 300,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Lungs & Respiratory System",
+     "url": "https://kidshealth.org/en/kids/lungs.html"
+    },
+    {
+     "kurum": "NIH",
+     "baslik": "How the Lungs Work - The Respiratory System",
+     "url": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system"
+    }
+   ],
+   "anahtarKelimeler": [
+    "akciğer",
+    "solunum",
+    "nefes",
+    "vücudumuz"
+   ],
+   "emoji": "🫁",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 86903368,
+     "sha256": "282a536b70209617c7b9169eb1bf7d5a1cd7d46cdb2c3948f203db1e5ad074a1"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "karincalar-nasil-birlikte-yasar",
+   "klasor": "2026-11-17-karincalar-nasil-birlikte-yasar",
+   "tarih": "2026-11-17",
+   "bolumNo": 33,
+   "soru": "Karıncalar nasıl birlikte yaşar?",
+   "aciklama": "Karıncalar telefonsuz nasıl haberleşir? Bu bölümde feromonları, kolonideki iş bölümünü (kraliçe, işçi, asker, kanatlı karıncalar), yuvaları, karıncaların gücünü ve yardımlaşmasını keşfediyoruz. Sonunda karınca yolu gözlemi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Karıncalar feromon denen koku kimyasallarıyla haberleşir",
+    "Kolonide kraliçe yumurtlar, işçiler besin arar, yavrulara bakar ve yuvayı korur",
+    "Yuvalar yer altında, tümseklerde ya da ağaçlarda olabilir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Feromon",
+     "anlam": "Hayvanların birbirine mesaj vermek için salgıladığı koku kimyasalı."
+    },
+    {
+     "terim": "Koloni",
+     "anlam": "Birlikte yaşayan ve iş bölümü yapan büyük karınca topluluğu."
+    },
+    {
+     "terim": "Kraliçe",
+     "anlam": "Kolonide yumurta bırakan karınca."
+    },
+    {
+     "terim": "İşçi",
+     "anlam": "Besin arayan, yavrulara bakan ve yuvada çalışan, üremeyen dişi karınca."
+    },
+    {
+     "terim": "Larva",
+     "anlam": "Yumurtadan çıkan, henüz yetişkin olmamış böcek evresi."
+    },
+    {
+     "terim": "Pupa",
+     "anlam": "Larva ile yetişkin arasındaki dönüşüm evresi."
+    }
+   ],
+   "sarkiAdi": "Koku Yolu",
+   "tema": "underground",
+   "sureSn": 336.8,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:26",
+     "saniye": 86,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:27",
+     "saniye": 147,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:38",
+     "saniye": 218,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:12",
+     "saniye": 312,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Ants",
+     "url": "https://www.nationalgeographic.com/animals/invertebrates/facts/ants"
+    },
+    {
+     "kurum": "Avustralya Müzesi",
+     "baslik": "Ants: Family Formicidae",
+     "url": "https://australian.museum/learn/animals/insects/ants-family-formicidae/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "karınca",
+    "karıncalar",
+    "böcekler",
+    "doğa"
+   ],
+   "emoji": "🐜",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 93508113,
+     "sha256": "c1dc7bdf500f29b44bdc4637f17add2f6c0b80805aef5643875b02dd41121e7b"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kanimiz-ne-ise-yarar",
+   "klasor": "2026-11-17-kanimiz-ne-ise-yarar",
+   "tarih": "2026-11-17",
+   "bolumNo": 34,
+   "soru": "Kanımız ne işe yarar?",
+   "aciklama": "Kanımız neyden oluşur ve ne işe yarar? Bu bölümde plazmayı, hemoglobinle oksijen taşıyan alyuvarları, mikroplarla savaşan akyuvarları, yarayı kapatan trombositleri, kan hücrelerini üreten kemik iliğini, atardamar ve toplardamarlarla kanın turunu ve kan gruplarını keşfediyoruz. Sonunda nabız bulma etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kan; plazma, alyuvar, akyuvar ve trombositlerden oluşur",
+    "Alyuvarlar hemoglobinle oksijen taşır, akyuvarlar mikroplarla savaşır, trombositler yarayı kapatır",
+    "Kan hücrelerini kemik iliği yapar, kalp kanı vücuda pompalar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Plazma",
+     "anlam": "Kanın sıvı bölümü; besin, protein, hormon ve atık taşır."
+    },
+    {
+     "terim": "Alyuvar",
+     "anlam": "Hemoglobin sayesinde oksijen taşıyan kırmızı kan hücresi."
+    },
+    {
+     "terim": "Hemoglobin",
+     "anlam": "Alyuvarlarda oksijen taşıyan protein."
+    },
+    {
+     "terim": "Akyuvar",
+     "anlam": "Mikroplarla savaşan beyaz kan hücresi."
+    },
+    {
+     "terim": "Trombosit",
+     "anlam": "Yırtılan damarda toplanıp pıhtılaşmaya yardım eden minik hücre."
+    },
+    {
+     "terim": "Kemik iliği",
+     "anlam": "Kemiklerin içindeki, kan hücrelerini üreten süngerimsi madde."
+    },
+    {
+     "terim": "Atardamar",
+     "anlam": "Kanı kalpten vücuda taşıyan damar."
+    },
+    {
+     "terim": "Toplardamar",
+     "anlam": "Kanı vücuttan kalbe geri getiren damar."
+    }
+   ],
+   "sarkiAdi": "Kırmızı Nehir",
+   "tema": "micro",
+   "sureSn": 335.57,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:40",
+     "saniye": 40,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:30",
+     "saniye": 90,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:29",
+     "saniye": 149,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:44",
+     "saniye": 224,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:12",
+     "saniye": 312,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Blood",
+     "url": "https://kidshealth.org/en/kids/blood.html"
+    },
+    {
+     "kurum": "Amerikan Hematoloji Derneği",
+     "baslik": "Blood Basics",
+     "url": "https://www.hematology.org/education/patients/blood-basics"
+    },
+    {
+     "kurum": "MedlinePlus",
+     "baslik": "Blood",
+     "url": "https://medlineplus.gov/blood.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kan",
+    "kan hücreleri",
+    "dolaşım",
+    "vücudumuz"
+   ],
+   "emoji": "🩸",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 79505852,
+     "sha256": "d23d95f57c298152509db4ac3f194b1550706bbbdb11f771bb6465ec56123e73"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "bulutlar-nasil-olusur",
+   "klasor": "2026-11-18-bulutlar-nasil-olusur",
+   "tarih": "2026-11-18",
+   "bolumNo": 35,
+   "soru": "Bulutlar nasıl oluşur?",
+   "aciklama": "Bulutlar neden düşmez, nasıl oluşur? Bu bölümde görünmez su buharını, yükselen ve soğuyan havayı, yoğuşmayı ve yoğuşma çekirdeklerini, stratus, kümülüs, sirrus ve kümülonimbus bulutlarını, bulutların neden beyaz ya da karanlık göründüğünü keşfediyoruz. Sonunda soğuk bardak deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Bulutlar minik su damlacıkları ya da buz kristallerinden oluşur",
+    "Yükselen hava soğur, su buharı toz zerrelerine tutunarak yoğuşur",
+    "Damlacıklar büyüyünce yağış olarak düşer"
+   ],
+   "sozluk": [
+    {
+     "terim": "Su buharı",
+     "anlam": "Suyun gaz hali; görünmezdir."
+    },
+    {
+     "terim": "Doygun hava",
+     "anlam": "Tutabileceği kadar su buharı taşıyan hava."
+    },
+    {
+     "terim": "Yoğuşma",
+     "anlam": "Su buharının soğuyarak sıvı damlacıklara dönüşmesi."
+    },
+    {
+     "terim": "Yoğuşma çekirdeği",
+     "anlam": "Su buharının çevresinde yoğuştuğu minik toz, tuz ya da kil zerresi."
+    },
+    {
+     "terim": "Kümülüs",
+     "anlam": "Büyük, topaklı, pamuk gibi bulut."
+    },
+    {
+     "terim": "Stratus",
+     "anlam": "Gökyüzünü katman halinde örten yatay bulut."
+    },
+    {
+     "terim": "Yağış",
+     "anlam": "Buluttan yere düşen yağmur, kar ya da dolu."
+    }
+   ],
+   "sarkiAdi": "Gökyüzü Pamuğu",
+   "tema": "sky",
+   "sureSn": 309.13,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:23",
+     "saniye": 23,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:37",
+     "saniye": 37,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:26",
+     "saniye": 86,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:06",
+     "saniye": 126,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:16",
+     "saniye": 196,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:44",
+     "saniye": 284,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Cloud",
+     "url": "https://education.nationalgeographic.org/resource/cloud/"
+    },
+    {
+     "kurum": "Met Office",
+     "baslik": "Clouds",
+     "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds"
+    }
+   ],
+   "anahtarKelimeler": [
+    "bulut",
+    "bulutlar",
+    "hava durumu",
+    "su döngüsü"
+   ],
+   "emoji": "☁️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 77776964,
+     "sha256": "281d13a4547d82c83aef0c811b52586ca217e231a808a52083e6602528a1fdec"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "gelgit-nasil-olur",
+   "klasor": "2026-11-18-gelgit-nasil-olur",
+   "tarih": "2026-11-18",
+   "bolumNo": 36,
+   "soru": "Gelgit nasıl olur?",
+   "aciklama": "Deniz neden günde iki kez kabarıp çekilir? Bu bölümde Ay'ın kütle çekimini, Dünya'nın iki yanındaki okyanus kabarıklıklarını, yüksek ve alçak gelgiti, Güneş'in rolünü, bahar ve kocakarı gelgitlerini, gelgit genliğini ve gelgit havuzlarını keşfediyoruz. Sonunda kıyıda güvenli bir gözlem etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Gelgitleri Ay'ın kütle çekimi yönlendirir",
+    "Dünya'nın iki yanında kabarıklık oluşur; çoğu kıyıda günde iki yüksek, iki alçak gelgit olur",
+    "Güneş küçük bir rol oynar: bahar ve kocakarı gelgitleri"
+   ],
+   "sozluk": [
+    {
+     "terim": "Gelgit",
+     "anlam": "Deniz suyunun düzenli olarak kabarıp çekilmesi."
+    },
+    {
+     "terim": "Kütle çekimi",
+     "anlam": "Cisimlerin birbirini kendine çekmesi."
+    },
+    {
+     "terim": "Yüksek gelgit",
+     "anlam": "Suyun kıyıda en uzağa ilerlediği an."
+    },
+    {
+     "terim": "Alçak gelgit",
+     "anlam": "Suyun kıyıdan en uzağa çekildiği an."
+    },
+    {
+     "terim": "Bahar gelgiti",
+     "anlam": "Güneş ile Ay'ın çekimleri birleşince oluşan çok yüksek gelgit."
+    },
+    {
+     "terim": "Kocakarı gelgiti",
+     "anlam": "Güneş Ay'a dik açıdayken oluşan orta düzeyde gelgit."
+    },
+    {
+     "terim": "Gelgit genliği",
+     "anlam": "Yüksek ve alçak gelgit arasındaki yükseklik farkı."
+    }
+   ],
+   "sarkiAdi": "Ay'ın Dansı",
+   "tema": "ocean",
+   "sureSn": 320.03,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:18",
+     "saniye": 78,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:10",
+     "saniye": 130,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:25",
+     "saniye": 205,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:56",
+     "saniye": 296,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Tides",
+     "url": "https://science.nasa.gov/moon/tides/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Tide",
+     "url": "https://education.nationalgeographic.org/resource/tide/"
+    },
+    {
+     "kurum": "NOAA",
+     "baslik": "Tides and Water Levels",
+     "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "gelgit",
+    "deniz",
+    "ay",
+    "okyanus"
+   ],
+   "emoji": "🌊",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 120801632,
+     "sha256": "642925c36a45c87b5abb70102295f96220bae2857c6a70f663df01e7bd65db47"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kaslarimiz-nasil-calisir",
+   "klasor": "2026-11-18-kaslarimiz-nasil-calisir",
+   "tarih": "2026-11-18",
+   "bolumNo": 37,
+   "soru": "Kaslarımız nasıl çalışır?",
+   "aciklama": "Kaslarımız bizi nasıl hareket ettirir? Bu bölümde vücudumuzdaki altı yüzden fazla kası, iskelet, düz ve kalp kasını, istemli ve istemsiz hareketleri, tendonları, kas liflerinin kasılmasını ve biseps ile trisepsin çift olarak çalışmasını keşfediyoruz. Sonunda kolundaki kasları hissetme etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Üç tür kasımız var: iskelet, düz ve kalp kası",
+    "Kas lifleri kasılıp gevşeyerek eklemleri çeker",
+    "Kaslar itemez, çeker; bu yüzden biseps ve triseps gibi çiftler halinde çalışır"
+   ],
+   "sozluk": [
+    {
+     "terim": "İskelet kası",
+     "anlam": "Kemiklere bağlı, isteyerek hareket ettirdiğimiz kas."
+    },
+    {
+     "terim": "Düz kas",
+     "anlam": "Bazı organların içini kaplayan, istemsiz çalışan kas."
+    },
+    {
+     "terim": "Kalp kası",
+     "anlam": "Kalbi oluşturan, kendiliğinden kasılan kas."
+    },
+    {
+     "terim": "Tendon",
+     "anlam": "Kası kemiğe bağlayan kordon gibi bağ."
+    },
+    {
+     "terim": "İstemli",
+     "anlam": "İsteyerek kontrol edebildiğimiz."
+    },
+    {
+     "terim": "İstemsiz",
+     "anlam": "Biz düşünmeden kendiliğinden çalışan."
+    },
+    {
+     "terim": "Kas lifi",
+     "anlam": "Kası oluşturan, kasılabilen ince iplikler."
+    }
+   ],
+   "sarkiAdi": "Çek ve Bırak",
+   "tema": "meadow",
+   "sureSn": 292.17,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:40",
+     "saniye": 40,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:23",
+     "saniye": 83,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "1:59",
+     "saniye": 119,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:01",
+     "saniye": 181,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:28",
+     "saniye": 268,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Bones, Muscles & Joints",
+     "url": "https://kidshealth.org/en/kids/muscles.html"
+    },
+    {
+     "kurum": "Cleveland Clinic",
+     "baslik": "Muscle",
+     "url": "https://my.clevelandclinic.org/health/body/21887-muscle"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kas",
+    "kaslar",
+    "hareket",
+    "vücudumuz"
+   ],
+   "emoji": "💪",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 90900877,
+     "sha256": "448630634094befa4ef51ed3461c9756753d845859108d156f7c933dc4ef0cd6"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "asilar-nasil-calisir",
+   "klasor": "2026-11-18-asilar-nasil-calisir",
+   "tarih": "2026-11-18",
+   "bolumNo": 38,
+   "soru": "Aşılar nasıl çalışır?",
+   "aciklama": "Aşılar vücudumuzu hastalıklara karşı nasıl hazırlar? Bu bölümde patojenleri, antijenleri, antikorları ve hafıza hücrelerini; aşıların içinde ne olduğunu, neden bazen birden çok doz gerektiğini ve sürü bağışıklığını keşfediyoruz. Sonunda domino zinciri etkinliği ve konuyu özetleyen bir şarkı var. Sağlıkla ilgili kararlar için her zaman doktorunuza danışın.",
+   "ogrendiklerimiz": [
+    "Antikorlar antijenleri tanıyıp patojenlerle savaşır, hafıza hücreleri onları hatırlar",
+    "Aşılar zayıflatılmış ya da etkisiz antijenlerle vücudu tehlikesizce eğitir",
+    "Çok kişi aşılanınca sürü bağışıklığı aşılanamayanları da korur"
+   ],
+   "sozluk": [
+    {
+     "terim": "Patojen",
+     "anlam": "Hastalığa yol açabilen bakteri, virüs, parazit ya da mantar."
+    },
+    {
+     "terim": "Antijen",
+     "anlam": "Patojenin, vücudun tanıyıp antikor ürettiği parçası."
+    },
+    {
+     "terim": "Antikor",
+     "anlam": "Belirli bir antijeni tanıyıp onunla savaşan savunma molekülü."
+    },
+    {
+     "terim": "Hafıza hücresi",
+     "anlam": "Bir patojeni hatırlayıp ikinci karşılaşmada hızlı yanıt veren hücre."
+    },
+    {
+     "terim": "Aşı",
+     "anlam": "Vücudu bir hastalığa karşı tehlikesizce eğiten hazırlık."
+    },
+    {
+     "terim": "Doz",
+     "anlam": "Bir kerede verilen aşı ya da ilaç miktarı."
+    },
+    {
+     "terim": "Sürü bağışıklığı",
+     "anlam": "Çok kişi aşılanınca hastalığın yayılamaması ve herkesin korunması."
+    }
+   ],
+   "sarkiAdi": "Savunma Ordusu",
+   "tema": "micro",
+   "sureSn": 324.1,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:28",
+     "saniye": 28,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:44",
+     "saniye": 44,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:27",
+     "saniye": 87,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:28",
+     "saniye": 148,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:30",
+     "saniye": 210,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:01",
+     "saniye": 301,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Dünya Sağlık Örgütü",
+     "baslik": "How do vaccines work?",
+     "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work"
+    },
+    {
+     "kurum": "CDC",
+     "baslik": "Explaining How Vaccines Work",
+     "url": "https://www.cdc.gov/vaccines/basics/explaining-how-vaccines-work.html"
+    }
+   ],
+   "anahtarKelimeler": [
+    "aşı",
+    "bağışıklık",
+    "sağlık",
+    "mikroplar"
+   ],
+   "emoji": "💉",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 89499659,
+     "sha256": "2d53822636561a9814c46ef32eedc75e3c9e5ccae6ea9de07bb0c42d5d1fbcd7"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kuyruklu-yildizlar-neden-kuyruklu",
+   "klasor": "2026-11-18-kuyruklu-yildizlar-neden-kuyruklu",
+   "tarih": "2026-11-18",
+   "bolumNo": 39,
+   "soru": "Kuyruklu yıldızlar neden kuyruklu?",
+   "aciklama": "Kuyruklu yıldızlar neden yapılır, kuyrukları nasıl oluşur? Bu bölümde çekirdeği, komayı, toz ve iyon kuyruklarını, Kuiper Kuşağı ile Oort Bulutu'nu, Halley Kuyruklu Yıldızı'nı ve bıraktığı meteor yağmurlarını, Rosetta ve Stardust görevlerini keşfediyoruz. Sonunda güvenli bir meteor gözlemi etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kuyruklu yıldızlar toz, kaya ve donmuş gazdan oluşan kozmik kartoplarıdır",
+    "Güneş'e yaklaşınca buz gaza döner; koma ve Güneş'in tersine bakan iki kuyruk oluşur",
+    "Kuiper Kuşağı ve Oort Bulutu'ndan gelirler; Halley 2061'de dönecek"
+   ],
+   "sozluk": [
+    {
+     "terim": "Çekirdek",
+     "anlam": "Kuyruklu yıldızın toz ve buzdan oluşan katı merkezi."
+    },
+    {
+     "terim": "Koma",
+     "anlam": "Çekirdeğin çevresinde gaz ve tozdan oluşan bulanık bulut."
+    },
+    {
+     "terim": "İyon kuyruğu",
+     "anlam": "Her zaman Güneş'in tam tersine bakan gaz kuyruğu."
+    },
+    {
+     "terim": "Kuiper Kuşağı",
+     "anlam": "Neptün'ün ötesinde, buzlu cisimlerin bulunduğu geniş disk."
+    },
+    {
+     "terim": "Oort Bulutu",
+     "anlam": "Güneş Sistemi'nin dış kenarındaki küre biçimli buzlu cisimler bölgesi."
+    },
+    {
+     "terim": "Meteor yağmuru",
+     "anlam": "Dünya bir kuyruklu yıldızın döküntüsünden geçerken gökte görülen kayan ışıklar."
+    },
+    {
+     "terim": "Yörünge",
+     "anlam": "Bir cismin başka bir cismin çevresinde izlediği yol."
+    }
+   ],
+   "sarkiAdi": "Buzlu Gezgin",
+   "tema": "space",
+   "sureSn": 334.17,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:26",
+     "saniye": 26,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:09",
+     "saniye": 69,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:02",
+     "saniye": 122,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:39",
+     "saniye": 219,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:11",
+     "saniye": 311,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "What Is a Comet?",
+     "url": "https://spaceplace.nasa.gov/comets/en/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Comets",
+     "url": "https://science.nasa.gov/solar-system/comets/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "1P/Halley",
+     "url": "https://science.nasa.gov/solar-system/comets/1p-halley/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kuyruklu yıldız",
+    "uzay",
+    "astronomi",
+    "meteor"
+   ],
+   "emoji": "☄️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 99176462,
+     "sha256": "e73c226130bf44f4d61d337a852304d705df243a2057b40b74bccc5359124d68"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "yarasalar-karanlikta-nasil-yol-bulur",
+   "klasor": "2026-11-18-yarasalar-karanlikta-nasil-yol-bulur",
+   "tarih": "2026-11-18",
+   "bolumNo": 40,
+   "soru": "Yarasalar karanlıkta nasıl yol bulur?",
+   "aciklama": "Yarasalar zifiri karanlıkta nasıl yol bulur? Bu bölümde ekolokasyonu ve ultrasonu, yarasaların kör olmadığını, el kanat demek olan Chiroptera'yı, mikro ve mega yarasaları, böcek kontrolünü, tozlaşmayı ve tohum yaymayı keşfediyoruz. Sonunda yankı deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Yarasalar ultrason çıkarır ve yankıyla cisimlerin büyüklüğünü ve uzaklığını anlar",
+    "Kanatları parmaklar arasındaki deriden oluşur; uçabilen tek memelilerdir",
+    "Böcek yer, bitkileri tozlaştırır ve tohum yayarlar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Ekolokasyon",
+     "anlam": "Ses çıkarıp yankısını dinleyerek çevredeki cisimleri bulma."
+    },
+    {
+     "terim": "Ultrason",
+     "anlam": "İnsanların duyamayacağı kadar tiz ses."
+    },
+    {
+     "terim": "Yankı",
+     "anlam": "Bir cisme çarpıp geri dönen ses."
+    },
+    {
+     "terim": "Memeli",
+     "anlam": "Yavrularını sütle besleyen hayvan."
+    },
+    {
+     "terim": "Tozlaşma",
+     "anlam": "Polenin çiçekten çiçeğe taşınarak meyve oluşmasını sağlaması."
+    },
+    {
+     "terim": "Kış uykusu",
+     "anlam": "Bazı hayvanların kışı çok az enerji harcayarak uyuyarak geçirmesi."
+    }
+   ],
+   "sarkiAdi": "Sesle Gören",
+   "tema": "night",
+   "sureSn": 324.9,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:41",
+     "saniye": 41,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:31",
+     "saniye": 91,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:13",
+     "saniye": 133,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:28",
+     "saniye": 208,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:02",
+     "saniye": 302,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Echolocation",
+     "url": "https://www.nps.gov/subjects/bats/echolocation.htm"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Bats",
+     "url": "https://www.nationalgeographic.com/animals/mammals/facts/bats"
+    },
+    {
+     "kurum": "USGS",
+     "baslik": "Why are bats important?",
+     "url": "https://www.usgs.gov/faqs/why-are-bats-important"
+    }
+   ],
+   "anahtarKelimeler": [
+    "yarasa",
+    "yarasalar",
+    "ekolokasyon",
+    "hayvanlar"
+   ],
+   "emoji": "🦇",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 79216826,
+     "sha256": "ac8791a2ba365845e6b04a4c01acaf454f0d86f5d8566bd40a5d9cf4f8ceb656"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "magaralar-nasil-olusur",
+   "klasor": "2026-11-18-magaralar-nasil-olusur",
+   "tarih": "2026-11-18",
+   "bolumNo": 41,
+   "soru": "Mağaralar nasıl oluşur?",
+   "aciklama": "Mağaralar nasıl oluşur? Bu bölümde karbonik asidin kireçtaşını nasıl çözdüğünü, düdenleri ve karst bölgelerini, mağaraların ne kadar yavaş büyüdüğünü, sarkıtları, dikitleri ve sütunları, lav tüplerini, deniz ve buzul mağaralarını ve mağara canlılarını keşfediyoruz. Sonunda şeker küpü deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Asidik yağmur suyu kireçtaşını çok yavaş çözerek erime mağaralarını oyar",
+    "Damlayan su sarkıtları, dikitleri ve sütunları oluşturur",
+    "Lav tüpleri, deniz mağaraları ve buzul mağaraları da vardır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Kireçtaşı",
+     "anlam": "Asitli suda yavaşça çözünebilen bir kayaç."
+    },
+    {
+     "terim": "Karbonik asit",
+     "anlam": "Karbondioksitin suda çözünmesiyle oluşan zayıf asit."
+    },
+    {
+     "terim": "Karst",
+     "anlam": "Çözünebilir kayaçların bulunduğu, mağara ve düdenlerle dolu bölge."
+    },
+    {
+     "terim": "Düden",
+     "anlam": "Kayacın çözünmesiyle yerde açılan çukur."
+    },
+    {
+     "terim": "Sarkıt",
+     "anlam": "Mağara tavanından aşağı sarkan taş saçak."
+    },
+    {
+     "terim": "Dikit",
+     "anlam": "Damlayan suyun yerde biriktirdiği, yukarı doğru büyüyen taş."
+    },
+    {
+     "terim": "Lav tüpü",
+     "anlam": "Akan lavın geride bıraktığı boş tünel."
+    }
+   ],
+   "sarkiAdi": "Damla Damla",
+   "tema": "underground",
+   "sureSn": 326.43,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:27",
+     "saniye": 27,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:42",
+     "saniye": 42,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:25",
+     "saniye": 85,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:22",
+     "saniye": 142,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:28",
+     "saniye": 208,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:01",
+     "saniye": 301,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Solution Caves",
+     "url": "https://www.nps.gov/subjects/caves/solution-caves.htm"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Speleothems",
+     "url": "https://www.nps.gov/subjects/caves/speleothems.htm"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Lava Caves or Tubes",
+     "url": "https://www.nps.gov/subjects/caves/lava-caves-or-tubes.htm"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Sea or Littoral Caves",
+     "url": "https://www.nps.gov/subjects/caves/sea-or-littoral-caves.htm"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Glacier Ice Caves",
+     "url": "https://www.nps.gov/articles/000/glacier-ice-caves.htm"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Caves and Karst",
+     "url": "https://www.nps.gov/subjects/caves/index.htm"
+    }
+   ],
+   "anahtarKelimeler": [
+    "mağara",
+    "sarkıt",
+    "dikit",
+    "yer bilimi"
+   ],
+   "emoji": "⛰️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 85583522,
+     "sha256": "6dc833815d6453f949837947317f92f8042a4174dc391ed8247e63081e2b84cc"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "derimiz-ne-ise-yarar",
+   "klasor": "2026-11-18-derimiz-ne-ise-yarar",
+   "tarih": "2026-11-18",
+   "bolumNo": 42,
+   "soru": "Derimiz ne işe yarar?",
+   "aciklama": "Derimiz ne işe yarar? Bu bölümde en büyük organımızın katmanlarını (epidermis, dermis, deri altı), sürekli yenilenen deri hücrelerini, melanini, sinir uçlarını, ter ve yağ bezlerini, derinin sıcaklığı nasıl düzenlediğini ve güneşten nasıl korunacağımızı keşfediyoruz. Sonunda deri dedektifi etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Deri en büyük organımızdır; mikroplara karşı kalkan olur ve sıcaklığı düzenler",
+    "Epidermis sürekli yenilenir, melanin deriye rengini verir; dermiste sinir uçları ve ter bezleri vardır",
+    "Güneş kremi derimizi güneş yanığına karşı korumaya yardım eder"
+   ],
+   "sozluk": [
+    {
+     "terim": "Epidermis",
+     "anlam": "Derinin en üst, sürekli yenilenen katmanı."
+    },
+    {
+     "terim": "Dermis",
+     "anlam": "Kan damarlarının, sinir uçlarının ve bezlerin bulunduğu orta katman."
+    },
+    {
+     "terim": "Melanin",
+     "anlam": "Deriye rengini veren pigment."
+    },
+    {
+     "terim": "Pigment",
+     "anlam": "Renk veren madde."
+    },
+    {
+     "terim": "Sebum",
+     "anlam": "Yağ bezlerinin ürettiği, deriyi yumuşatan yağ."
+    },
+    {
+     "terim": "Ter bezi",
+     "anlam": "Ter üreterek vücudu serinleten bez."
+    },
+    {
+     "terim": "SPF",
+     "anlam": "Güneş kreminin koruma gücünü gösteren değer."
+    }
+   ],
+   "sarkiAdi": "Kalkanım Derim",
+   "tema": "meadow",
+   "sureSn": 297.97,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:19",
+     "saniye": 79,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:10",
+     "saniye": 130,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:00",
+     "saniye": 180,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:34",
+     "saniye": 274,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Your Skin",
+     "url": "https://kidshealth.org/en/kids/skin.html"
+    },
+    {
+     "kurum": "Cleveland Clinic",
+     "baslik": "Skin",
+     "url": "https://my.clevelandclinic.org/health/body/10978-skin"
+    },
+    {
+     "kurum": "Amerikan Dermatoloji Akademisi",
+     "baslik": "How to apply sunscreen",
+     "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+    }
+   ],
+   "anahtarKelimeler": [
+    "deri",
+    "cilt",
+    "güneş koruması",
+    "vücudumuz"
+   ],
+   "emoji": "🧴",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 95930011,
+     "sha256": "76fc23bbdd64c5b834cf8f9defa1b094e4e4c3e67aefa6a0c84441fc019a1e85"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "buzullar-nasil-hareket-eder",
+   "klasor": "2026-11-18-buzullar-nasil-hareket-eder",
+   "tarih": "2026-11-18",
+   "bolumNo": 43,
+   "soru": "Buzullar nasıl hareket eder?",
+   "aciklama": "Buz nasıl akar? Bu bölümde karın firne ve buzul buzuna dönüşmesini, buzul buzunun neden mavi göründüğünü, buzulların kendi ağırlıklarıyla nasıl hareket ettiğini, yarıkları, rekor kıran Kutiah Buzulu'nun ani atılımını, buzulların tatlı su deposu olmasını ve küçülmelerini keşfediyoruz. Sonunda mini buzul deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Buzullar yüzyıllar boyunca sıkışan kardan oluşur; kar önce firne, sonra buza dönüşür",
+    "Kendi ağırlıklarıyla iç deformasyon ve taban kaymasıyla akarlar",
+    "Dünyadaki tatlı suyun büyük kısmını depolarlar ve küçülüyorlar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Buzul",
+     "anlam": "Kara üzerinde yavaşça akan dev buz ve kar kütlesi."
+    },
+    {
+     "terim": "Firn",
+     "anlam": "Kar ile buzul buzu arasındaki ara hal."
+    },
+    {
+     "terim": "İç deformasyon",
+     "anlam": "Buzun kendi içinde yavaşça şekil değiştirerek akması."
+    },
+    {
+     "terim": "Yarık",
+     "anlam": "Buzul buzunda açılan dev çatlak."
+    },
+    {
+     "terim": "Ani atılım",
+     "anlam": "Bir buzulun kısa sürede çok hızlı ilerlemesi."
+    },
+    {
+     "terim": "Buz tabakası",
+     "anlam": "Antarktika ve Grönland'ı örten dev buz kütlesi."
+    }
+   ],
+   "sarkiAdi": "Yavaş Nehir",
+   "tema": "snow",
+   "sureSn": 330.13,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:27",
+     "saniye": 27,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:40",
+     "saniye": 40,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:21",
+     "saniye": 81,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:18",
+     "saniye": 138,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:34",
+     "saniye": 214,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:06",
+     "saniye": 306,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NSIDC",
+     "baslik": "Glaciers",
+     "url": "https://nsidc.org/learn/parts-cryosphere/glaciers"
+    },
+    {
+     "kurum": "NSIDC",
+     "baslik": "Science of Glaciers",
+     "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers"
+    },
+    {
+     "kurum": "NSIDC",
+     "baslik": "Glacier Quick Facts",
+     "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/glacier-quick-facts"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Glacier",
+     "url": "https://education.nationalgeographic.org/resource/glacier/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "buzul",
+    "buzullar",
+    "buz",
+    "yer bilimi"
+   ],
+   "emoji": "🧊",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 85131450,
+     "sha256": "84ce9842246aaddc0ece989f478fd5a79e202cc9fb9c9c35ba0e3d01ca2ba382"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "kutup-ayilari-nasil-isinir",
+   "klasor": "2026-11-18-kutup-ayilari-nasil-isinir",
+   "tarih": "2026-11-18",
+   "bolumNo": 44,
+   "soru": "Kutup ayıları nasıl ısınır?",
+   "aciklama": "Kutup ayıları donmuş Arktik'te nasıl sıcak kalır? Bu bölümde kalın ve yalıtkan kürkü, yağ katmanını, beyaz kürkün altındaki siyah deriyi, kürklü pençeleri, usta yüzücülüğü, fok avını ve kar inlerinde doğan yavruları keşfediyoruz. Sonunda yağ eldiveni deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Kalın, yalıtkan kürk ve altındaki yağ katmanı kutup ayısını sıcak tutar",
+    "Siyah deri güneşi emer, beyaz kürk kamuflaj sağlar, kürklü pençeler buzda tutunur",
+    "Güçlü yüzücülerdir ve genellikle fok avlarlar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Arktik",
+     "anlam": "Dünya'nın kuzey kutbu çevresindeki soğuk bölge."
+    },
+    {
+     "terim": "Yalıtkan",
+     "anlam": "Isının kaçmasını zorlaştıran."
+    },
+    {
+     "terim": "Kamuflaj",
+     "anlam": "Bir canlının çevresine uyum sağlayarak gizlenmesi."
+    },
+    {
+     "terim": "Etçil",
+     "anlam": "Başka hayvanların etiyle beslenen."
+    },
+    {
+     "terim": "Leş",
+     "anlam": "Ölmüş bir hayvanın bedeni."
+    },
+    {
+     "terim": "Hassas tür",
+     "anlam": "Nesli tehlike altına girebilecek durumdaki tür."
+    }
+   ],
+   "sarkiAdi": "Beyaz Dev",
+   "tema": "aurora",
+   "sureSn": 307.47,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:23",
+     "saniye": 83,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:03",
+     "saniye": 123,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:11",
+     "saniye": 191,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:44",
+     "saniye": 284,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Polar Bear",
+     "url": "https://www.nationalgeographic.com/animals/mammals/facts/polar-bear"
+    }
+   ],
+   "anahtarKelimeler": [
+    "kutup ayısı",
+    "kutuplar",
+    "hayvanlar",
+    "doğa"
+   ],
+   "emoji": "🐻‍❄️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 93766021,
+     "sha256": "207827f7ab827841a97a0e2071f6d7c40d78ca9682a876ab9cafc1b64c2984e6"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "gunes-nasil-parlar",
+   "klasor": "2026-11-18-gunes-nasil-parlar",
+   "tarih": "2026-11-18",
+   "bolumNo": 45,
+   "soru": "Güneş nasıl parlar?",
+   "aciklama": "Güneş nasıl parlar? Bu bölümde Güneş'in bir yıldız olduğunu, çekirdekteki nükleer füzyonu, çekirdek, ışınım ve konveksiyon bölgelerini, fotosferi, kromosferi ve koronayı, güneş rüzgârını, güneş lekelerini ve Güneş'in büyüklüğünü ve yaşını keşfediyoruz. Sonunda güvenli bir iğne deliği gözlemi ve konuyu özetleyen bir şarkı var. Güneş'e asla doğrudan bakmayın.",
+   "ogrendiklerimiz": [
+    "Güneş, hidrojen ve helyumdan oluşan bir yıldızdır",
+    "Çekirdekte hidrojen kaynaşıp helyuma dönüşür; bu füzyon ısıyı ve ışığı üretir",
+    "Güneş'in katmanları, lekeleri ve koronası vardır; ışığı bize yaklaşık 8 dakika 20 saniyede ulaşır"
+   ],
+   "sozluk": [
+    {
+     "terim": "Yıldız",
+     "anlam": "Sıcak, parlayan dev bir gaz topu."
+    },
+    {
+     "terim": "Füzyon",
+     "anlam": "Atomların kaynaşarak yeni bir element oluşturması ve enerji açığa çıkarması."
+    },
+    {
+     "terim": "Çekirdek",
+     "anlam": "Güneş'in füzyonun gerçekleştiği en iç bölgesi."
+    },
+    {
+     "terim": "Fotosfer",
+     "anlam": "Güneş'in yüzeyi denen, ışık saçan katmanı."
+    },
+    {
+     "terim": "Korona",
+     "anlam": "Güneş'in yüzeyinin üstündeki çok sıcak dış katman."
+    },
+    {
+     "terim": "Güneş lekesi",
+     "anlam": "Güneş yüzeyindeki daha serin, karanlık bölge."
+    },
+    {
+     "terim": "Plazma",
+     "anlam": "Atomları elektrik yükü kazanmış çok sıcak gaz."
+    }
+   ],
+   "sarkiAdi": "Yıldızımız",
+   "tema": "space",
+   "sureSn": 313.33,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:25",
+     "saniye": 25,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:39",
+     "saniye": 39,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:30",
+     "saniye": 90,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:18",
+     "saniye": 138,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:23",
+     "saniye": 203,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:50",
+     "saniye": 290,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NASA",
+     "baslik": "Sun: Facts",
+     "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "All About the Sun",
+     "url": "https://spaceplace.nasa.gov/all-about-the-sun/en/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Where Does the Sun's Energy Come From?",
+     "url": "https://spaceplace.nasa.gov/sun-heat/en/"
+    },
+    {
+     "kurum": "NASA",
+     "baslik": "Sunspots",
+     "url": "https://science.nasa.gov/sun/sunspots/"
+    }
+   ],
+   "anahtarKelimeler": [
+    "güneş",
+    "yıldız",
+    "uzay",
+    "astronomi"
+   ],
+   "emoji": "☀️",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 93051864,
+     "sha256": "24dbc5ae84600f734b8d203aa2271cb4df03fe0ca9240aaaa27348bfd2abc6da"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "tsunami-nasil-olusur",
+   "klasor": "2026-11-18-tsunami-nasil-olusur",
+   "tarih": "2026-11-18",
+   "bolumNo": 46,
+   "soru": "Tsunami nasıl oluşur?",
+   "aciklama": "Tsunami nasıl oluşur ve nasıl korunuruz? Bu bölümde deniz altı depremlerinin suyu nasıl yerinden oynattığını, tsunaminin derin okyanusta neden fark edilmediğini, kıyıya yaklaşınca neden büyüdüğünü, doğanın uyarı işaretlerini, tehlike anında ne yapılacağını ve DART uyarı şamandıralarını öğreniyoruz. Sonunda tepsi dalgası deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Tsunami, okyanus suyunun aniden yerinden oynamasıyla oluşan uzun dalgalardır; çoğu deniz altı depremlerinden kaynaklanır",
+    "Derin suda hızlı ve alçaktır, kıyıya yaklaşınca yavaşlar ve yükselir",
+    "Deprem, uğultu ya da denizin çekilmesi görülürse hemen yüksek yere gidilir"
+   ],
+   "sozluk": [
+    {
+     "terim": "Tsunami",
+     "anlam": "Okyanus suyunun aniden yerinden oynamasıyla oluşan uzun dalgalar dizisi."
+    },
+    {
+     "terim": "Levha",
+     "anlam": "Yer kabuğunu oluşturan dev kaya parçalarından her biri."
+    },
+    {
+     "terim": "Dalga boyu",
+     "anlam": "Bir dalga tepesinden ötekine olan uzaklık."
+    },
+    {
+     "terim": "Su sütunu",
+     "anlam": "Okyanus tabanından yüzeyine kadar uzanan su kütlesi."
+    },
+    {
+     "terim": "Tahliye",
+     "anlam": "Tehlikeli bir yerden güvenli bir yere hızla uzaklaşma."
+    },
+    {
+     "terim": "Şamandıra",
+     "anlam": "Denizde yüzen, ölçüm yapabilen işaret aracı."
+    }
+   ],
+   "sarkiAdi": "Yüksek Yere",
+   "tema": "ocean",
+   "sureSn": 337.3,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:27",
+     "saniye": 27,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:43",
+     "saniye": 43,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:31",
+     "saniye": 91,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:21",
+     "saniye": 141,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:40",
+     "saniye": 220,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "5:11",
+     "saniye": 311,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "NOAA",
+     "baslik": "Tsunamis",
+     "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis"
+    },
+    {
+     "kurum": "Ulusal Hava Durumu Servisi",
+     "baslik": "Tsunami Safety",
+     "url": "https://www.weather.gov/safety/tsunami"
+    }
+   ],
+   "anahtarKelimeler": [
+    "tsunami",
+    "dalga",
+    "deprem güvenliği",
+    "okyanus"
+   ],
+   "emoji": "🌊",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 123438408,
+     "sha256": "d574b34a6f59fc0cba39170e6af93ec6b630ebcd97c7f4be3b95bf3ca8f74933"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "bobreklerimiz-ne-ise-yarar",
+   "klasor": "2026-11-18-bobreklerimiz-ne-ise-yarar",
+   "tarih": "2026-11-18",
+   "bolumNo": 47,
+   "soru": "Böbreklerimiz ne işe yarar?",
+   "aciklama": "Böbreklerimiz ne işe yarar? Bu bölümde böbreklerin yerini ve biçimini, kanı süzen nefronları, idrarın nasıl oluşup üreterlerden mesaneye ve üretraya gittiğini, böbreklerin su, tuz ve kan basıncı dengesindeki görevini ve yaptıkları hormonları keşfediyoruz. Sonunda su sayacı etkinliği ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Böbrekler omurganın iki yanında, yumruk büyüklüğünde iki organdır",
+    "Her böbrekteki yaklaşık bir milyon nefron kanı süzer; atıklar ve fazla su idrar olur",
+    "Böbrekler su ve tuz dengesini, kan basıncını korur ve hormon yapar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Böbrek",
+     "anlam": "Kanı süzüp idrar yapan, fasulye biçimli organ."
+    },
+    {
+     "terim": "Nefron",
+     "anlam": "Böbrekteki minik süzme birimi."
+    },
+    {
+     "terim": "İdrar",
+     "anlam": "Böbreklerin atıklardan ve fazla sudan yaptığı sıvı."
+    },
+    {
+     "terim": "Üreter",
+     "anlam": "İdrarı böbrekten mesaneye taşıyan ince boru."
+    },
+    {
+     "terim": "Mesane",
+     "anlam": "İdrarı biriktiren kese."
+    },
+    {
+     "terim": "Üretra",
+     "anlam": "İdrarı mesaneden vücut dışına taşıyan boru."
+    },
+    {
+     "terim": "Hormon",
+     "anlam": "Vücutta mesaj taşıyan kimyasal haberci."
+    }
+   ],
+   "sarkiAdi": "Minik Süzgeçler",
+   "tema": "gut",
+   "sureSn": 294.4,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:22",
+     "saniye": 22,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:36",
+     "saniye": 36,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:12",
+     "saniye": 72,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:04",
+     "saniye": 124,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:01",
+     "saniye": 181,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:30",
+     "saniye": 270,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "KidsHealth",
+     "baslik": "Urinary System & Kidneys",
+     "url": "https://kidshealth.org/en/kids/kidneys.html"
+    },
+    {
+     "kurum": "NIDDK",
+     "baslik": "Your Kidneys & How They Work",
+     "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+    }
+   ],
+   "anahtarKelimeler": [
+    "böbrek",
+    "boşaltım",
+    "su içmek",
+    "vücudumuz"
+   ],
+   "emoji": "💧",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 78252811,
+     "sha256": "552d9a3c5ecc13511e25020219abc66c8ca3352987635b7db7ec367fe9af61cb"
+    }
+   },
+   "shorts": {}
+  },
+  {
+   "slug": "col-hayvanlari-nasil-hayatta-kalir",
+   "klasor": "2026-11-18-col-hayvanlari-nasil-hayatta-kalir",
+   "tarih": "2026-11-18",
+   "bolumNo": 48,
+   "soru": "Çöl hayvanları nasıl hayatta kalır?",
+   "aciklama": "Çöl hayvanları sıcağa ve susuzluğa nasıl dayanır? Bu bölümde çölün ne olduğunu, gece ile gündüz arasındaki büyük sıcaklık farkını, gececi hayvanları ve serin yuvaları, suyu besinden alan çöl tilkisini, radyatör gibi kulaklı çöl tavşanını, deve hörgücünün sırrını, su saklayan kaplumbağayı ve kaktüsleri keşfediyoruz. Sonunda buz yarışı deneyi ve konuyu özetleyen bir şarkı var.",
+   "ogrendiklerimiz": [
+    "Çöl, yılda en fazla 25 santimetre yağış alan bölgedir; sıcak da soğuk da olabilir",
+    "Hayvanlar gece çalışır, yuvalarda saklanır, suyu besinden alır ve ısıyı kulaklarından verir",
+    "Deve hörgücü yağ depolar; kaktüsler suyu hücrelerinde saklar"
+   ],
+   "sozluk": [
+    {
+     "terim": "Çöl",
+     "anlam": "Yılda çok az yağış alan bölge."
+    },
+    {
+     "terim": "Kutup çölü",
+     "anlam": "Çok soğuk ve az yağış alan çöl; Antarktika gibi."
+    },
+    {
+     "terim": "Gececi",
+     "anlam": "Gündüz dinlenip gece etkin olan hayvan."
+    },
+    {
+     "terim": "Yuva",
+     "anlam": "Hayvanların toprağa kazdığı korunma yeri."
+    },
+    {
+     "terim": "Hörgüç",
+     "anlam": "Devenin sırtındaki, yağ depolayan tümsek."
+    },
+    {
+     "terim": "Saguaro",
+     "anlam": "Çok büyük boylara ulaşan, su depolayan bir kaktüs türü."
+    }
+   ],
+   "sarkiAdi": "Çöl Ustaları",
+   "tema": "desert",
+   "sureSn": 322.5,
+   "bolumler": [
+    {
+     "zaman": "0:00",
+     "saniye": 0,
+     "baslik": "Açılış"
+    },
+    {
+     "zaman": "0:07",
+     "saniye": 7,
+     "baslik": "Giriş"
+    },
+    {
+     "zaman": "0:24",
+     "saniye": 24,
+     "baslik": "Günün sorusu"
+    },
+    {
+     "zaman": "0:40",
+     "saniye": 40,
+     "baslik": "Nasıl oluyor?"
+    },
+    {
+     "zaman": "1:27",
+     "saniye": 87,
+     "baslik": "İşin sırrı"
+    },
+    {
+     "zaman": "2:19",
+     "saniye": 139,
+     "baslik": "Sen de dene"
+    },
+    {
+     "zaman": "3:32",
+     "saniye": 212,
+     "baslik": "Bunu biliyor muydun?"
+    },
+    {
+     "zaman": "4:59",
+     "saniye": 299,
+     "baslik": "Bugün bunu öğrendik"
+    }
+   ],
+   "kaynaklar": [
+    {
+     "kurum": "National Geographic",
+     "baslik": "Desert",
+     "url": "https://education.nationalgeographic.org/resource/desert/"
+    },
+    {
+     "kurum": "National Geographic",
+     "baslik": "Dromedary Camel",
+     "url": "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel"
+    },
+    {
+     "kurum": "Milli Parklar Servisi",
+     "baslik": "Deserts",
+     "url": "https://www.nps.gov/subjects/deserts/index.htm"
+    }
+   ],
+   "anahtarKelimeler": [
+    "çöl",
+    "çöl hayvanları",
+    "deve",
+    "doğa"
+   ],
+   "emoji": "🐪",
+   "yayinla": true,
+   "dosyalar": {
+    "uzun": {
+     "boyut": 91586893,
+     "sha256": "cb765a145afefef2e519275eba727408bb6db9c46d65d0952eac4462fd4de299"
+    }
+   },
+   "shorts": {}
+  }
+ ]
+}

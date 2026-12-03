@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yayıncı</title>
+<style>
+  :root { --zemin:#FBF8F3; --yazi:#1B2238; --soluk:#6b7185; --kart:#fff; --cizgi:#e6e0d6; --vurgu:#d9622b; --mavi:#2f6fd6; --yesil:#2e8b57; --kirmizi:#c0392b; --sari:#b7791f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--zemin); color:var(--yazi); font-size:15px; }
+  header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:12px 16px; background:var(--kart); border-bottom:1px solid var(--cizgi); position:sticky; top:0; z-index:5; }
+  header h1 { font-size:18px; margin:0 12px 0 0; }
+  nav { display:flex; flex-wrap:wrap; gap:4px; }
+  nav button { background:none; border:1px solid transparent; padding:8px 12px; border-radius:8px; cursor:pointer; font-size:14px; color:var(--yazi); }
+  nav button.aktif { background:var(--zemin); border-color:var(--cizgi); font-weight:600; }
+  main { max-width:1150px; margin:0 auto; padding:16px; }
+  section.sekme { display:none; } section.sekme.aktif { display:block; }
+  .kart { background:var(--kart); border:1px solid var(--cizgi); border-radius:12px; padding:16px; margin-bottom:16px; }
+  .kart h2 { margin:0 0 6px; font-size:17px; }
+  .aciklama { color:var(--soluk); font-size:13.5px; margin:4px 0 10px; line-height:1.45; }
+  label { display:block; margin:10px 0 4px; font-weight:600; font-size:14px; }
+  label.satir { display:flex; gap:8px; align-items:flex-start; font-weight:normal; }
+  input[type=text], input[type=number], input[type=password], input[type=datetime-local], select, textarea { width:100%; padding:8px 10px; border:1px solid var(--cizgi); border-radius:8px; font:inherit; background:#fff; color:var(--yazi); }
+  textarea { min-height:80px; resize:vertical; }
+  .iki { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:720px) { .iki { grid-template-columns:1fr; } table { display:block; overflow-x:auto; } header { position:static; } }
+  code { word-break:break-all; }
+  button.d { background:var(--yazi); color:#fff; border:0; padding:8px 14px; border-radius:8px; cursor:pointer; font:inherit; margin:4px 4px 4px 0; }
+  button.d.ikincil { background:#fff; color:var(--yazi); border:1px solid var(--cizgi); }
+  button.d.vurgu { background:var(--vurgu); }
+  button.d.tehlike { background:#fff; color:var(--kirmizi); border:1px solid var(--kirmizi); }
+  button:disabled { opacity:.5; cursor:default; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--cizgi); vertical-align:top; }
+  th { font-size:12.5px; color:var(--soluk); font-weight:600; }
+  .rozet { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; background:var(--zemin); border:1px solid var(--cizgi); white-space:nowrap; }
+  .rozet.hazir { color:var(--yesil); border-color:var(--yesil); }
+  .rozet.onay_bekliyor { color:var(--sari); border-color:var(--sari); }
+  .rozet.hata, .rozet.kontrol_gerekli { color:var(--kirmizi); border-color:var(--kirmizi); }
+  .rozet.yukleniyor { color:var(--mavi); border-color:var(--mavi); }
+  .cubuk { height:6px; background:var(--cizgi); border-radius:4px; overflow:hidden; margin-top:4px; }
+  .cubuk > div { height:100%; background:var(--mavi); }
+  .bildirim { position:fixed; right:16px; bottom:16px; background:var(--yazi); color:#fff; padding:10px 14px; border-radius:10px; max-width:420px; display:none; z-index:10; }
+  .gunluk { background:#1B2238; color:#e9e6df; font-family: ui-monospace, Menlo, Consolas, monospace; font-size:12.5px; padding:12px; border-radius:10px; max-height:65vh; overflow:auto; white-space:pre-wrap; }
+  .gun-tablo td { padding:4px 6px; } .gun-tablo input { max-width:260px; }
+  .duzenle { background:var(--zemin); padding:12px; border-radius:10px; }
+  .kucuk { font-size:12.5px; color:var(--soluk); }
+  .uyari { color:var(--kirmizi); font-size:13px; }
+  a { color:var(--mavi); }
+  details summary { cursor:pointer; font-weight:600; margin:6px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📺 Yayıncı</h1>
+  <label class="satir" style="margin:0;align-items:center">Profil:
+    <select id="profilSec" style="width:auto"></select>
+  </label>
+  <button class="d ikincil" onclick="yeniProfil()">+ Yeni profil</button>
+  <nav>
+    <button data-sekme="ayarlar" class="aktif">Ayarlar</button>
+    <button data-sekme="kuyruk">Kuyruk / Takvim</button>
+    <button data-sekme="yuklenenler">Yüklenenler</button>
+    <button data-sekme="instagram">Instagram</button>
+    <button data-sekme="gunluk">Günlük (log)</button>
+  </nav>
+</header>
+<main>
+
+<!-- ===================================================== AYARLAR -->
+<section id="ayarlar" class="sekme aktif">
+  <div class="kart">
+    <h2>Profil ve kanal</h2>
+    <p class="aciklama">Her profil ayrı bir kanal/proje içindir: kendi klasörleri, YouTube hesabı, takvimi ve metin üslubu vardır.</p>
+    <div class="iki">
+      <div><label>Profil adı</label><input type="text" data-yol="ad"></div>
+      <div><label>Kanal adı (metinlerde geçer)</label><input type="text" data-yol="kanal.ad"></div>
+    </div>
+    <label>Kanal tanımı / üslup (yapay zekâya verilir)</label>
+    <textarea data-yol="kanal.tanim" placeholder="Örn: 7-14 yaş çocuklar için Türkçe bilim videoları; sıcak, merak uyandıran ama abartısız bir dil."></textarea>
+    <div class="iki">
+      <div><label>Varsayılan etiketler (virgülle)</label><input type="text" data-yol="kanal.varsayilan_etiketler" data-tip="liste"></div>
+      <div><label>Varsayılan hashtag'ler (virgülle, # olmadan)</label><input type="text" data-yol="kanal.varsayilan_hashtagler" data-tip="liste"></div>
+    </div>
+    <label>Abone ol çağrısı</label><input type="text" data-yol="kanal.abone_cagri">
+    <div class="iki">
+      <div><label>Dil kodu</label><input type="text" data-yol="dil"></div>
+      <div><label>Saat dilimi</label><input type="text" data-yol="saat_dilimi"></div>
+    </div>
+    <label class="satir"><input type="checkbox" data-yol="acik"> Bu profil arka planda otomatik çalışsın</label>
+    <label>Bölüm kataloğu (isteğe bağlı)</label>
+    <input type="text" data-yol="meta_kaynagi.katalog_yolu" placeholder="katalog.json">
+    <p class="aciklama" id="katalogBilgi"></p>
+    <label class="satir"><input type="checkbox" data-yol="meta_kaynagi.yan_dosya"> Videonun yanındaki <code>video.json</code> / <code>video.txt</code> dosyasındaki başlık ve açıklamayı kullan (varsa her şeyin önüne geçer)</label>
+  </div>
+
+  <div class="kart">
+    <h2>Klasörler</h2>
+    <p class="aciklama">Klasörün tam yolunu yapıştırın. Windows'ta klasöre sağ tıklayıp “Yol olarak kopyala”, Mac'te Finder'da klasörü seçip ⌥⌘C ile kopyalayabilirsiniz. Tırnak işaretlerini silin.</p>
+    <label>Uzun videolar klasörü</label>
+    <div style="display:flex;gap:8px"><input type="text" data-yol="klasorler.uzun"><button class="d ikincil" onclick="klasorKontrol('klasorler.uzun')">Kontrol et</button></div>
+    <label>Shorts klasörü</label>
+    <div style="display:flex;gap:8px"><input type="text" data-yol="klasorler.shorts"><button class="d ikincil" onclick="klasorKontrol('klasorler.shorts')">Kontrol et</button></div>
+    <label>Yedek klasörü (yüklenen dosyalar buraya gider)</label>
+    <div style="display:flex;gap:8px"><input type="text" data-yol="klasorler.yedek"><button class="d ikincil" onclick="klasorKontrol('klasorler.yedek')">Kontrol et</button></div>
+    <label>Yüklendikten sonra dosya</label>
+    <select data-yol="klasorler.yedek_islem"><option value="tasi">yedek klasörüne TAŞINSIN</option><option value="kopyala">yedek klasörüne KOPYALANSIN (asıl dosya yerinde kalır)</option></select>
+  </div>
+
+  <div class="kart">
+    <h2>YouTube</h2>
+    <label>Google OAuth dosyası (client_secret.json) yolu</label>
+    <input type="text" data-yol="youtube.client_secret" placeholder="C:\Users\...\client_secret.json">
+    <p class="aciklama">Nasıl alınacağı README.md dosyasında adım adım anlatılıyor (Google Cloud → YouTube Data API v3 → “Masaüstü uygulaması” istemcisi).</p>
+    <div id="ytDurum" class="aciklama"></div>
+    <button class="d vurgu" onclick="ytBagla()">YouTube hesabını bağla</button>
+    <button class="d ikincil" onclick="ytKes()">Bağlantıyı kaldır</button>
+
+    <label>Yükleme biçimi</label>
+    <select data-yol="youtube.yukleme_modu">
+      <option value="zamanli">Önceden gizli yükle, YouTube planlanan saatte kendisi yayınlasın (önerilir — bilgisayar kapalı olsa da yayınlanır)</option>
+      <option value="hemen">Saati gelince yükle ve hemen herkese açık yap (bilgisayar o saatte açık olmalı)</option>
+    </select>
+    <div class="iki">
+      <div><label>Zamanlı modda en fazla kaç gün önceden yüklensin</label><input type="number" min="1" max="60" data-yol="youtube.ileri_gun"></div>
+      <div><label>Kategori numarası (27 = Eğitim)</label><input type="text" data-yol="youtube.kategori"></div>
+    </div>
+    <div class="iki">
+      <div><label>Video dili</label><input type="text" data-yol="youtube.dil"></div>
+      <div><label>Ses dili</label><input type="text" data-yol="youtube.ses_dili"></div>
+    </div>
+    <label class="satir"><input type="checkbox" data-yol="youtube.cocuklar_icin"> <span><b>“Çocuklara özel” (made for kids) olarak işaretle</b><br>
+      <span class="kucuk">Varsayılan: KAPALI. Açarsanız YouTube bu videolarda yorumları, kişiselleştirilmiş reklamları, bildirim zilini, mini oynatıcıyı, “sonra izle”ye kaydetmeyi kapatır ve hikâye/topluluk gibi bazı özellikleri devre dışı bırakır; Short'lara ana video yorumu da eklenemez. ABD'deki COPPA kuralları gereği, videolarınız asıl olarak çocuklara yönelikse bunu doğru beyan etmek kanal sahibinin yasal sorumluluğudur — emin değilseniz YouTube'un “çocuklara özel içerik” rehberine bakın.</span></span></label>
+    <label class="satir"><input type="checkbox" data-yol="youtube.yapay_icerik"> <span>“Değiştirilmiş ya da yapay içerik” beyanı (containsSyntheticMedia)<br><span class="kucuk">Gerçekçi görünen yapay içerik için gereklidir; çizgi film/animasyon için genelde gerekmez. Karar sizin.</span></span></label>
+    <label class="satir"><input type="checkbox" data-yol="youtube.short_aciklamada_link"> Short açıklamasının en üstüne ana videonun bağlantısını yaz</label>
+    <label class="satir"><input type="checkbox" data-yol="youtube.short_yorum"> <span>Short yayına çıkınca ana videonun bağlantısını yorum olarak ekle<br><span class="kucuk">Ek izin (youtube.force-ssl) gerektirir; açtıktan sonra hesabı yeniden bağlayın. Yorumu sabitlemek API ile mümkün değil; Studio'dan elle sabitleyebilirsiniz. Short'un “İlgili video” bağlantısı da API ile ayarlanamıyor: Yüklenenler sekmesinde Studio'ya giden bir hatırlatma çıkar.</span></span></label>
+    <label>Short yorum metni ({url} ana videonun adresiyle değişir)</label><input type="text" data-yol="kanal.short_yorum_metni">
+    <label>Short açıklamasındaki ilk satır ({url} ana videonun adresi)</label><input type="text" data-yol="kanal.ana_video_satiri">
+  </div>
+
+  <div class="kart">
+    <h2>Takvim</h2>
+    <p class="aciklama">Varsayılan günlük ritim: her gün <b>1 uzun video</b> (hafta içi 17:00 — okul çıkışı; hafta sonu 10:30) ve uzun videodan <b>2 saat sonra aynı konunun Short'u</b>. Ertesi gün sıradaki konu. Bunlar Türkiye'deki 7–14 yaş için makul <b>başlangıç değerleridir</b>; YouTube Studio → Analytics → “Kitleniz izlerken” grafiğine bakıp değiştirin. Saatleri virgülle yazın (ör. <code>12:30, 19:00</code>); boş bırakılan gün yayın yapılmaz.</p>
+    <div class="iki">
+      <div>
+        <h3>Uzun videolar</h3>
+        <table class="gun-tablo" id="takvim-uzun"></table>
+        <label>Günde en fazla</label><input type="number" min="0" max="10" data-yol="takvim.uzun.gunde_en_fazla">
+      </div>
+      <div>
+        <h3>Shorts</h3>
+        <label>Short saati</label>
+        <select data-yol="takvim.shorts.mod">
+          <option value="uzundan_sonra">Aynı günün uzun videosundan şu kadar saat sonra</option>
+          <option value="sabit_saat">Aşağıdaki sabit saatlerde</option>
+        </select>
+        <label>Gecikme (saat)</label><input type="number" min="0" max="12" step="0.5" data-yol="takvim.shorts.gecikme_saat">
+        <p class="kucuk">Sabit saatler, “sabit saat” seçiliyse ya da o gün uzun video yoksa kullanılır:</p>
+        <table class="gun-tablo" id="takvim-shorts"></table>
+        <label>Günde en fazla Short</label><input type="number" min="0" max="10" data-yol="takvim.shorts.gunde_en_fazla">
+        <label>Bir konunun Short sırası (virgülle)</label><input type="text" data-yol="takvim.shorts.sira" data-tip="liste">
+        <label class="satir"><input type="checkbox" data-yol="takvim.shorts.kalanlari_kullan"> Fazladan Short saatlerinde ve uzun video olmayan günlerde, önceki konuların kalan Short'larını yayınla (en yeni konudan başlayarak)</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="kart">
+    <h2>YouTube kotası</h2>
+    <p class="aciklama">Google'ın güncel belgelerine göre (Aralık 2026) video yükleme artık ayrı bir kota kovasındadır: yükleme başına 1 birim, günlük varsayılan 100 yükleme. Eski projelerde/eski belgelerde günlük 10.000 birim ve yükleme başına ~1.600 birim yazar; Google Cloud Console → “IAM ve Yönetici → Kotalar” sayfasında sizinki ne gösteriyorsa onu yazın. Kota her gün ABD Pasifik saatiyle gece yarısı (Türkiye saatiyle 10:00 / 11:00) sıfırlanır.</p>
+    <div class="iki">
+      <div><label>Günlük yükleme kotası (birim)</label><input type="number" min="1" data-yol="kota.gunluk_yukleme_kotasi"></div>
+      <div><label>Yükleme başına birim</label><input type="number" min="1" data-yol="kota.yukleme_birim"></div>
+      <div><label>Güvenlik sınırı: günde en fazla yükleme</label><input type="number" min="0" data-yol="kota.gunluk_en_fazla_yukleme"></div>
+    </div>
+  </div>
+
+  <div class="kart">
+    <h2>Metin üretimi (yapay zekâ — OpenRouter)</h2>
+    <p class="aciklama">Anahtar yoksa ya da yapay zekâ hata verirse araç internetsiz çalışan hazır şablonla devam eder. Yapay zekâ yalnızca başlık, giriş cümlesi, kısa özet ve ek etiket önerir; bölümler, kaynaklar, sözlük her zaman katalogdan birebir alınır. Katalogda olmayan bir sayı yazarsa çıktısı reddedilir.</p>
+    <label class="satir"><input type="checkbox" data-yol="yz.acik"> Yapay zekâyı kullan</label>
+    <label>OpenRouter API anahtarı</label><input type="password" data-yol="yz.anahtar" autocomplete="off" placeholder="sk-or-...">
+    <div class="iki">
+      <div><label>Model</label><input type="text" data-yol="yz.model" list="modeller"></div>
+      <div><label>Yedek model (ilk model hata verirse)</label><input type="text" data-yol="yz.yedek_model" list="modeller"></div>
+    </div>
+    <datalist id="modeller">
+      <option value="meta-llama/llama-3.3-70b-instruct:free">
+      <option value="openrouter/free">
+      <option value="google/gemma-3-27b-it:free">
+      <option value="mistralai/mistral-small-3.2-24b-instruct:free">
+      <option value="deepseek/deepseek-chat-v3-0324:free">
+    </datalist>
+    <p class="kucuk">Ücretsiz model adları zamanla değişebilir; güncel liste: openrouter.ai/models (“free” filtresi). <code>openrouter/free</code> o an uygun bir ücretsiz modeli kendisi seçer.</p>
+    <label class="satir"><input type="checkbox" data-yol="onay.otomatik"> <span><b>Otomatik onay</b>: üretilen metinler benim onayımı beklemeden yayın kuyruğuna girsin</span></label>
+  </div>
+  <button class="d vurgu" onclick="kaydet()">Ayarları kaydet</button>
+</section>
+
+<!-- ===================================================== KUYRUK -->
+<section id="kuyruk" class="sekme">
+  <div class="kart">
+    <h2>Kuyruk / Takvim</h2>
+    <p class="aciklama"><b>Planla</b>: klasörleri tarar, daha önce yüklenmemiş videoları bulur, başlık/açıklama üretir ve takvimdeki boş saatlere yerleştirir. Onay bekleyenleri inceleyip “Onayla”ya basın. Uygulama açık kaldıkça saati gelenler kendiliğinden yüklenir.</p>
+    <button class="d vurgu" onclick="planla(true)">Planla</button>
+    <button class="d ikincil" onclick="planla(false)">Planla (yapay zekâsız, hızlı)</button>
+    <button class="d ikincil" onclick="hepsiniOnayla()">Hepsini onayla</button>
+    <button class="d ikincil" onclick="simdiCalistir()">Şimdi çalıştır</button>
+    <p class="kucuk" id="kotaBilgi"></p>
+  </div>
+  <div class="kart" id="eslesmeyenKart" style="display:none">
+    <h2>Eşleşmeyen dosyalar</h2>
+    <p class="aciklama">Bu dosyaların hangi konuya ait olduğu kesin değil. Listeden konuyu seçip “Eşleştir”e basın. Öneriler benzer ada ya da aynı süreye göre yapılır.</p>
+    <table id="eslesmeyenTablo"></table>
+  </div>
+  <div class="kart">
+    <table id="kuyrukTablo"></table>
+    <p class="kucuk" id="kuyrukBos"></p>
+  </div>
+  <div class="kart" id="atlananKart" style="display:none">
+    <details><summary>Atlanan dosyalar</summary><table id="atlananTablo"></table></details>
+  </div>
+</section>
+
+<!-- ===================================================== YÜKLENENLER -->
+<section id="yuklenenler" class="sekme">
+  <div class="kart">
+    <h2>YouTube'a yüklenenler</h2>
+    <p class="aciklama">Buradaki her video bir daha yüklenmez. <b>Short'lar için hatırlatma:</b> Short'un altındaki “İlgili video” bağlantısı YouTube API'siyle ayarlanamıyor. “Studio'da aç”a basın → “İlgili video” alanında ana videoyu seçin (ana video adresi yanında, “Kopyala” ile alabilirsiniz).</p>
+    <table id="ytTablo"></table>
+  </div>
+</section>
+
+<!-- ===================================================== INSTAGRAM -->
+<section id="instagram" class="sekme">
+  <div class="kart">
+    <h2>Instagram Reels</h2>
+    <p class="aciklama">Açıkken her Short için Instagram metni (giriş cümlesi + 1–2 cümle + “Tamamı YouTube'da” + 10–20 hashtag) üretilir.
+      <b>Hesap bilgileri girilmemişse</b> araç her Short'un kopyasını ve metnini (<code>.txt</code>) dışa aktarma klasörüne koyar; dosya adının başındaki tarih-saat, paylaşmanız önerilen zamandır. Paylaştıktan sonra aşağıdan “Paylaştım”a basın.
+      <b>Hesap bilgileri girilmişse</b> Reels planlanan saatte otomatik paylaşılır (bunun için bilgisayar o saatte açık olmalı; Instagram API'si ileri tarihli paylaşımı desteklemez).</p>
+    <label class="satir"><input type="checkbox" data-yol="instagram.acik"> Instagram'ı kullan</label>
+    <details>
+      <summary>Otomatik paylaşım için gerekenler (adım adım)</summary>
+      <ol class="aciklama">
+        <li>Instagram hesabınızı <b>Profesyonel hesap</b>a çevirin (Ayarlar → Hesap türü → İşletme ya da İçerik üreticisi). Kişisel hesaplarda API ile paylaşım yapılamaz.</li>
+        <li>Hesabı bir <b>Facebook Sayfası</b>na bağlayın (Instagram → Ayarlar → Hesaplar Merkezi ya da Facebook Sayfası ayarları).</li>
+        <li><b>developers.facebook.com</b> adresinde “Uygulama oluştur” → İşletme türü bir <b>Meta uygulaması</b> açın, “Instagram” ürününü ekleyin.</li>
+        <li>Uygulamada <code>instagram_basic</code>, <code>instagram_content_publish</code>, <code>pages_read_engagement</code> izinleriyle bir <b>erişim anahtarı (token)</b> alın (Graph API Gezgini kullanılabilir), sonra bunu <b>uzun ömürlü</b> (yaklaşık 60 gün) anahtara çevirin. Süre dolunca yenilemeniz gerekir.</li>
+        <li><b>Instagram işletme hesabı kimliğini</b> (IG ID, uzun bir sayı) bulun: Graph API Gezgini'nde <code>me/accounts?fields=instagram_business_account</code>.</li>
+        <li>Bu iki bilgiyi aşağıya yazın. README.md'de ayrıntısı var.</li>
+      </ol>
+    </details>
+    <div class="iki">
+      <div><label>Instagram işletme hesabı kimliği (IG ID)</label><input type="text" data-yol="instagram.hesap_id"></div>
+      <div><label>Uzun ömürlü erişim anahtarı</label><input type="password" data-yol="instagram.erisim_anahtari" autocomplete="off"></div>
+      <div><label>Graph API adresi</label><input type="text" data-yol="instagram.graph_host"></div>
+      <div><label>API sürümü</label><input type="text" data-yol="instagram.api_surumu"></div>
+    </div>
+    <label>Elle paylaşım için dışa aktarma klasörü (boşsa veri/…/instagram_hazir)</label>
+    <input type="text" data-yol="instagram.disa_aktar_klasoru">
+    <h3>Instagram takvimi</h3>
+    <table class="gun-tablo" id="takvim-instagram"></table>
+    <label>Günde en fazla Reels</label><input type="number" min="0" max="10" data-yol="takvim.instagram.gunde_en_fazla">
+    <button class="d vurgu" onclick="kaydet()">Kaydet</button>
+  </div>
+  <div class="kart">
+    <h2>Instagram'a hazırlananlar / paylaşılanlar</h2>
+    <table id="igTablo"></table>
+  </div>
+</section>
+
+<!-- ===================================================== GÜNLÜK -->
+<section id="gunluk" class="sekme">
+  <div class="kart">
+    <h2>Günlük (log)</h2>
+    <button class="d ikincil" onclick="gunlukYukle()">Yenile</button>
+    <div class="gunluk" id="gunlukKutu"></div>
+  </div>
+</section>
+</main>
+<div class="bildirim" id="bildirim"></div>
+
+<script>
+const GUN_ADLARI = ["Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi","Pazar"];
+const DURUMLAR = {onay_bekliyor:"onay bekliyor", hazir:"hazır", yukleniyor:"yükleniyor", kontrol_gerekli:"kontrol ediliyor", hata:"hata"};
+const TURLER = {uzun:"Uzun video", "short-1":"Short 1", "short-2":"Short 2", sarki:"Şarkı Short", short:"Short"};
+let profil = null, PROFIL_ID = null, SECENEKLER = [], acikDuzenleyici = null;
+
+function e(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function bildir(m, sure=4000){ const b=document.getElementById("bildirim"); b.textContent=m; b.style.display="block"; clearTimeout(b._t); b._t=setTimeout(()=>b.style.display="none", sure); }
+async function api(yol, govde){
+  const ayr = yol.includes("?") ? "&" : "?";
+  const url = yol + ayr + "profil=" + encodeURIComponent(PROFIL_ID || "");
+  const r = await fetch(url, govde === undefined ? {} : {method:"POST", headers:{"Content-Type":"application/json","X-Yayinci":"1"}, body: JSON.stringify(govde)});
+  let veri = {}; try { veri = await r.json(); } catch(_) {}
+  if (!r.ok) throw new Error(veri.hata || ("Hata " + r.status));
+  return veri;
+}
+function al(nesne, yol){ return yol.split(".").reduce((o,k)=> o==null? undefined : o[k], nesne); }
+function koy(nesne, yol, deger){ const p=yol.split("."); let o=nesne; p.slice(0,-1).forEach(k=>{ o[k]=o[k]??{}; o=o[k]; }); o[p.at(-1)]=deger; }
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => sekmeAc(b.dataset.sekme));
+function sekmeAc(ad){
+  document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("aktif", x.dataset.sekme===ad));
+  document.querySelectorAll("section.sekme").forEach(x=>x.classList.toggle("aktif", x.id===ad));
+  try { localStorage.setItem("sekme", ad); } catch(_) {}
+  if (ad==="kuyruk") kuyrukYukle(); if (ad==="yuklenenler"||ad==="instagram") yuklenenlerYukle(); if (ad==="gunluk") gunlukYukle();
+}
+
+function takvimTablosu(plan){
+  const t = document.getElementById("takvim-"+plan);
+  t.innerHTML = GUN_ADLARI.map((g,i)=>`<tr><td>${g}</td><td><input type="text" data-yol="takvim.${plan}.gunler.${i}" data-tip="saatler" placeholder="yayın yok"></td></tr>`).join("");
+}
+["uzun","shorts","instagram"].forEach(takvimTablosu);
+
+async function profilleriYukle(){
+  const v = await api("/api/profiller");
+  PROFIL_ID = PROFIL_ID || v.aktif;
+  const s = document.getElementById("profilSec");
+  s.innerHTML = v.profiller.map(p=>`<option value="${e(p.id)}" ${p.id===PROFIL_ID?"selected":""}>${e(p.ad)}</option>`).join("");
+  s.onchange = async () => { PROFIL_ID = s.value; await api("/api/profil/aktif", {}); await ayarlariYukle(); sekmeAc(document.querySelector("nav button.aktif").dataset.sekme); };
+}
+async function yeniProfil(){
+  const ad = prompt("Yeni profilin adı (ör. kanal adı):"); if (!ad) return;
+  const kopya = confirm("Takvim ve metin ayarları şu anki profilden kopyalansın mı? (Klasörler ve YouTube hesabı kopyalanmaz.)");
+  const v = await api("/api/profil", {ad, kopyala: kopya ? PROFIL_ID : null});
+  PROFIL_ID = v.id; await profilleriYukle(); await ayarlariYukle(); bildir("Profil oluşturuldu. Klasörleri ve YouTube hesabını ayarlayın.");
+}
+
+async function ayarlariYukle(){
+  const v = await api("/api/ayarlar");
+  profil = v.profil; SECENEKLER = v.katalog.secenekler;
+  document.querySelectorAll("[data-yol]").forEach(el => {
+    const d = al(profil, el.dataset.yol);
+    if (el.type === "checkbox") el.checked = !!d;
+    else if (el.dataset.tip === "liste" || el.dataset.tip === "saatler") el.value = (d || []).join(", ");
+    else el.value = d ?? "";
+  });
+  document.getElementById("katalogBilgi").textContent = v.katalog.bolum_sayisi
+    ? `Katalog yüklendi: ${v.katalog.bolum_sayisi} bölüm (${v.katalog.yol}). Başlık ve açıklamalar bu bilgilerden üretilir.`
+    : "Katalog yok: başlıklar dosya adından, yan dosyadan ya da kanal tanımına göre yapay zekâdan üretilir.";
+  const yt = v.youtube;
+  let m = yt.bagli ? `✅ YouTube bağlı${yt.hesap && yt.hesap.ad ? ": <b>"+e(yt.hesap.ad)+"</b>" : ""}.` : "⚠️ YouTube hesabı henüz bağlı değil.";
+  if (yt.eksik_kapsam && yt.eksik_kapsam.length) m += ` <span class="uyari">Yeni ayarlar ek izin istiyor (${e(yt.eksik_kapsam.map(k=>k.split("/").pop()).join(", "))}); hesabı yeniden bağlayın.</span>`;
+  document.getElementById("ytDurum").innerHTML = m;
+}
+function topla(){
+  const sonuc = {};
+  document.querySelectorAll("[data-yol]").forEach(el => {
+    let d;
+    if (el.type === "checkbox") d = el.checked;
+    else if (el.type === "number") d = el.value === "" ? 0 : Number(el.value);
+    else if (el.dataset.tip === "liste" || el.dataset.tip === "saatler") d = el.value.split(",").map(x=>x.trim()).filter(Boolean);
+    else d = el.value.trim();
+    koy(sonuc, el.dataset.yol, d);
+  });
+  return sonuc;
+}
+async function kaydet(){
+  try { await api("/api/ayarlar", {ayarlar: topla()}); bildir("Ayarlar kaydedildi ✓"); await profilleriYukle(); await ayarlariYukle(); }
+  catch(err){ bildir("Kaydedilemedi: " + err.message, 8000); }
+}
+async function klasorKontrol(yol){
+  const deger = document.querySelector(`[data-yol="${yol}"]`).value.trim().replace(/^"|"$/g,"");
+  document.querySelector(`[data-yol="${yol}"]`).value = deger;
+  const v = await api("/api/klasor_kontrol?yol=" + encodeURIComponent(deger)); bildir(v.mesaj);
+}
+async function ytBagla(){
+  await kaydet();
+  try {
+    let v = await api("/api/youtube/baglan", {}); bildir(v.mesaj, 10000);
+    for (let i=0; i<300 && v.durum==="bekliyor"; i++){ await new Promise(r=>setTimeout(r,2000)); v = await api("/api/youtube/durum"); }
+    bildir(v.mesaj, 10000); ayarlariYukle();
+  } catch(err){ bildir(err.message, 8000); }
+}
+async function ytKes(){ if (!confirm("YouTube bağlantısı bu bilgisayardan silinsin mi?")) return; await api("/api/youtube/kes", {}); ayarlariYukle(); }
+
+// ----------------------------------------------------- kuyruk
+async function planla(yz){
+  bildir(yz ? "Klasörler taranıyor, metinler üretiliyor… (yapay zekâ ile birkaç dakika sürebilir)" : "Klasörler taranıyor…", 60000);
+  try { const v = await api("/api/planla", {yz}); bildir(`Planlandı: ${v.eklenen} yeni iş, ${v.eslesmeyen} eşleşmeyen dosya` + (v.atanamayan ? `, ${v.atanamayan} iş takvimde yer bulamadı` : "")); }
+  catch(err){ bildir("Planlama hatası: " + err.message, 8000); }
+  kuyrukYukle();
+}
+async function hepsiniOnayla(){ const v = await api("/api/hepsini_onayla", {}); bildir(`${v.onaylanan} iş onaylandı.`); kuyrukYukle(); }
+async function simdiCalistir(){ const v = await api("/api/calistir", {}); bildir(v.mesaj); setTimeout(kuyrukYukle, 1500); }
+
+function secenekListesi(secili){
+  return SECENEKLER.map(s=>`<option value="${e(s.slug)}" ${s.slug===secili?"selected":""}>${e(s.ad)}${s.yayinla?"":" (yayınlanmayacak)"}</option>`).join("");
+}
+async function kuyrukYukle(){
+  let v; try { v = await api("/api/kuyruk"); } catch(err){ return; }
+  SECENEKLER = v.secenekler.length ? v.secenekler : SECENEKLER;
+  document.getElementById("kotaBilgi").textContent = `Bugün daha ${v.kota.kalan_yukleme} yükleme yapılabilir (tahmini). ${v.son_tarama ? "Son tarama: " + v.son_tarama + "." : ""} ${v.mesaj || ""}`;
+  // eşleşmeyenler
+  const ek = document.getElementById("eslesmeyenKart");
+  ek.style.display = v.eslesmeyenler.length ? "block" : "none";
+  document.getElementById("eslesmeyenTablo").innerHTML = "<tr><th>Dosya</th><th>Konu</th><th>Tür</th><th></th></tr>" + v.eslesmeyenler.map((x,n)=>{
+    const oneri = (x.oneriler||[])[0];
+    const not = (x.oneriler||[]).map(o=>`${o.slug} — ${o.neden}`).join("; ");
+    const secenek = SECENEKLER.length ? `<select id="es-k-${n}"><option value="">— konu seçin —</option>${secenekListesi(oneri && oneri.slug)}</select>`
+                                      : `<input type="text" id="es-k-${n}" placeholder="konu anahtarı">`;
+    const tur = (oneri && oneri.tur) || x.tur;
+    return `<tr><td>${e(x.dosya.split(/[\\/]/).pop())}<div class="kucuk">${e(not || "öneri yok")}</div></td>
+      <td>${secenek}</td>
+      <td><select id="es-t-${n}">${Object.entries(TURLER).map(([k,a])=>`<option value="${k}" ${k===tur?"selected":""}>${a}</option>`).join("")}</select></td>
+      <td><label class="satir kucuk"><input type="checkbox" id="es-r-${n}"> dosyayı konu adıyla yeniden adlandır</label>
+          <button class="d" onclick='eslestir(${n}, ${JSON.stringify(x.dosya)})'>Eşleştir</button></td></tr>`;
+  }).join("");
+  // atlananlar
+  document.getElementById("atlananKart").style.display = v.atlananlar.length ? "block" : "none";
+  document.getElementById("atlananTablo").innerHTML = v.atlananlar.map(x=>`<tr><td>${e(x.dosya.split(/[\\/]/).pop())}</td><td>${e(x.neden||"")}</td></tr>`).join("");
+  // işler
+  document.getElementById("kuyrukBos").textContent = v.isler.length ? "" : "Kuyruk boş. “Planla”ya basın.";
+  document.getElementById("kuyrukTablo").innerHTML = v.isler.length ? "<tr><th>Zaman</th><th>Platform</th><th>Konu / tür</th><th>Başlık</th><th>Durum</th><th></th></tr>" + v.isler.map(i=>{
+    const il = i.ilerleme != null ? `<div class="cubuk"><div style="width:${Math.round(i.ilerleme*100)}%"></div></div>` : "";
+    const uyari = (i.meta.uyarilar||[]).length ? `<div class="uyari">⚠️ ${e(i.meta.uyarilar.join("; "))}</div>` : "";
+    const baslik = i.platform === "instagram" ? (i.meta.instagram||"").split("\n")[0] : i.meta.baslik;
+    return `<tr><td>${e(i.slot_yerel || "yer yok")}</td><td>${i.platform==="youtube"?"YouTube":"Instagram"}</td>
+      <td>${e(i.anahtar)}<div class="kucuk">${TURLER[i.tur]||i.tur} · ${e(i.dosya_adi)}${i.eslesme && i.eslesme.guven==="yuksek" ? " · eşleşme: "+e(i.eslesme.yontem) : ""}</div></td>
+      <td>${e(baslik)}<div class="kucuk">metin: ${e(i.meta.kaynak)}</div>${uyari}</td>
+      <td><span class="rozet ${i.durum}">${DURUMLAR[i.durum]||i.durum}</span>${il}${i.hata?`<div class="uyari">${e(i.hata)}</div>`:""}</td>
+      <td><button class="d ikincil" onclick='duzenleAc(${JSON.stringify(i.kimlik)})'>Düzenle</button>
+          ${i.durum==="onay_bekliyor"||i.durum==="hata" ? `<button class="d" onclick='isIslem(${JSON.stringify(i.kimlik)},"onayla")'>Onayla</button>` : ""}</td></tr>
+      <tr id="duz-${CSS.escape(i.kimlik)}" style="display:none"><td colspan="6">${duzenleyici(i)}</td></tr>`;
+  }).join("") : "";
+  if (acikDuzenleyici) { const s = document.getElementById("duz-"+CSS.escape(acikDuzenleyici)); if (s) s.style.display = ""; }
+}
+function duzenleyici(i){
+  const id = CSS.escape(i.kimlik);
+  const yt = i.platform === "youtube";
+  return `<div class="duzenle">
+    ${yt ? `<label>Başlık</label><input type="text" id="b-${id}" value="${e(i.meta.baslik)}">
+    <label>Açıklama</label><textarea id="a-${id}" style="min-height:220px">${e(i.meta.aciklama)}</textarea>
+    <label>Etiketler (virgülle, toplam 500 karakter)</label><input type="text" id="t-${id}" value="${e((i.meta.etiketler||[]).join(", "))}">`
+    : `<label>Instagram metni</label><textarea id="i-${id}" style="min-height:200px">${e(i.meta.instagram)}</textarea>`}
+    <label>Yayın zamanı (${e(profil.saat_dilimi)})</label><input type="datetime-local" id="z-${id}" value="${e(i.slot_giris)}" style="max-width:260px">
+    ${i.tur!=="uzun" && yt ? `<label>Ana video adresi (yalnızca uzun video bu araçla yüklenmediyse)</label>
+      <input type="text" id="u-${id}" value="${e(i.ana_url_elle||"")}" placeholder="https://www.youtube.com/watch?v=...">
+      <p class="kucuk">Yüklenirken açıklamanın en üstüne ana videonun bağlantısı eklenir. Ana video bu araçla yüklendiyse adres kendiliğinden bulunur.</p>` : ""}
+    <div><button class="d" onclick='duzenleKaydet(${JSON.stringify(i.kimlik)}, ${yt}, false)'>Kaydet</button>
+    <button class="d vurgu" onclick='duzenleKaydet(${JSON.stringify(i.kimlik)}, ${yt}, true)'>Kaydet ve onayla</button>
+    <button class="d ikincil" onclick='isIslem(${JSON.stringify(i.kimlik)},"yenile")'>Metni yeniden üret</button>
+    <button class="d ikincil" onclick='isIslem(${JSON.stringify(i.kimlik)},"beklet")'>Beklet</button>
+    <button class="d tehlike" onclick='if(confirm("Bu iş kuyruktan çıkarılsın mı? (Dosya silinmez; bir sonraki planlamada yeniden eklenir.)")) isIslem(${JSON.stringify(i.kimlik)},"sil")'>Kuyruktan çıkar</button></div>
+  </div>`;
+}
+function duzenleAc(k){ const s = document.getElementById("duz-"+CSS.escape(k)); const ac = s.style.display==="none"; s.style.display = ac ? "" : "none"; acikDuzenleyici = ac ? k : null; }
+async function duzenleKaydet(k, yt, onayla){
+  const id = CSS.escape(k), govde = {kimlik:k, islem: onayla ? "onayla" : "kaydet", slot_giris: document.getElementById("z-"+id).value};
+  govde.meta = yt ? {baslik: document.getElementById("b-"+id).value, aciklama: document.getElementById("a-"+id).value, etiketler: document.getElementById("t-"+id).value}
+                  : {instagram: document.getElementById("i-"+id).value};
+  const u = document.getElementById("u-"+id); if (u) govde.ana_url_elle = u.value.trim();
+  try { const v = await api("/api/is", govde); bildir((v.meta.uyarilar||[]).length ? "Kaydedildi, ama uyarı var: " + v.meta.uyarilar.join("; ") : "Kaydedildi ✓", 6000); acikDuzenleyici=null; kuyrukYukle(); }
+  catch(err){ bildir(err.message, 8000); }
+}
+async function isIslem(k, islem){ try { await api("/api/is", {kimlik:k, islem}); kuyrukYukle(); } catch(err){ bildir(err.message, 8000); } }
+async function eslestir(n, dosya){
+  const anahtar = document.getElementById("es-k-"+n).value; if (!anahtar) return bildir("Önce konuyu seçin.");
+  try { await api("/api/eslestir", {dosya, anahtar, tur: document.getElementById("es-t-"+n).value, yeniden_adlandir: document.getElementById("es-r-"+n).checked});
+        bildir("Eşleştirildi. Kuyruğa eklemek için “Planla”ya basın."); kuyrukYukle(); }
+  catch(err){ bildir(err.message, 8000); }
+}
+
+// ----------------------------------------------------- yüklenenler / instagram
+function kopyala(metin){ navigator.clipboard.writeText(metin).then(()=>bildir("Kopyalandı: " + metin)); }
+async function yuklenenlerYukle(){
+  const v = await api("/api/yuklenenler");
+  document.getElementById("ytTablo").innerHTML = "<tr><th>Yayın</th><th>Başlık</th><th>Bağlantılar</th><th>Short notları</th></tr>" + v.youtube.map(k=>{
+    let not = "";
+    if (k.ana_url) not = `Ana video: <a href="${e(k.ana_url)}" target="_blank">${e(k.ana_url)}</a> <button class="d ikincil" onclick='kopyala(${JSON.stringify(k.ana_url)})'>Kopyala</button><br>
+      İlgili video: <a href="${e(k.studio)}" target="_blank">Studio'da aç ve ana videoyu seç</a><br>Yorum: ${e((k.yorum||{}).durum||"")}`;
+    return `<tr><td>${e(k.yayin_yerel)}</td><td>${e(k.baslik)}<div class="kucuk">${e(k.dosya_adi)}</div></td>
+      <td><a href="${e(k.url)}" target="_blank">İzle</a> · <a href="${e(k.studio)}" target="_blank">Studio</a></td><td class="kucuk">${not}</td></tr>`;
+  }).join("");
+  document.getElementById("igTablo").innerHTML = "<tr><th>Önerilen zaman</th><th>Konu</th><th>Yöntem</th><th>Durum</th></tr>" + v.instagram.map(k=>`<tr>
+    <td>${e(k.planlanan_yerel)}</td><td>${e(k.anahtar)} · ${TURLER[k.tur]||k.tur}<div class="kucuk">${e(k.video||k.dosya_adi||"")}</div></td>
+    <td>${k.yontem==="api" ? "otomatik" : "elle paylaşım"}</td>
+    <td>${k.paylasildi ? "✅ paylaşıldı" : `<button class="d" onclick='igPaylasildi(${JSON.stringify(k.anahtar)}, ${JSON.stringify(k.tur)})'>Paylaştım</button>`}</td></tr>`).join("");
+}
+async function igPaylasildi(anahtar, tur){ await api("/api/instagram/paylasildi", {anahtar, tur}); yuklenenlerYukle(); }
+async function gunlukYukle(){
+  const v = await api("/api/gunluk"); const k = document.getElementById("gunlukKutu");
+  k.textContent = v.satirlar.join("\n") || "Henüz kayıt yok."; k.scrollTop = k.scrollHeight;
+}
+
+(async () => {
+  await profilleriYukle(); await ayarlariYukle();
+  let s = "ayarlar"; try { s = localStorage.getItem("sekme") || s; } catch(_) {}
+  sekmeAc(s);
+  setInterval(() => { if (document.getElementById("kuyruk").classList.contains("aktif") && !acikDuzenleyici) kuyrukYukle(); }, 3000);
+})();
+</script>
+</body>
+</html>

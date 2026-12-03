@@ -1,0 +1,7 @@
+# Yerel durum ve gizli bilgiler (OAuth jetonu, API anahtarları, defterler)
+veri/
+client_secret*.json
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
