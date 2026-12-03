@@ -156,6 +156,62 @@ def create_app(motor: Motor | None = None) -> Flask:
     def yt_durum():
         return jsonify(baglanti.get(pid(), {"durum": "yok"}))
 
+    @app.post("/api/baglanti_testi")
+    def baglanti_testi():
+        """Ayarlar sayfasındaki 'test et' düğmeleri: YouTube ve OpenRouter gerçekten çalışıyor mu?"""
+        hedef = (request.get_json(force=True) or {}).get("hedef")
+        p = pid()
+        profil = ayarlar.profil_yukle(p)
+        if hedef == "youtube":
+            if not youtube.bagli_mi(p):
+                return jsonify({"ok": False, "mesaj": "YouTube hesabı bağlı değil. “YouTube hesabını bağla”ya basın."})
+            try:
+                yt = youtube.servis(p)
+                r = yt.channels().list(part="snippet,statistics", mine=True).execute()
+                kanallar = r.get("items") or []
+                if not kanallar:
+                    return jsonify({"ok": False, "mesaj": "Bağlantı var ama bu Google hesabında YouTube kanalı bulunamadı. "
+                                    "Bağlanırken kanalın olduğu hesabı (marka hesabıysa kanalı) seçin."})
+                k = kanallar[0]
+                abone = k.get("statistics", {}).get("subscriberCount")
+                return jsonify({"ok": True, "mesaj": f"YouTube çalışıyor ✓ Kanal: {k['snippet']['title']}"
+                                + (f" ({abone} abone)" if abone else "")})
+            except Exception as e:  # noqa: BLE001
+                return jsonify({"ok": False, "mesaj": "YouTube'a ulaşılamadı: " + ayarlar.sansurle(str(e))[:300]
+                                + " — Hesabı yeniden bağlamayı deneyin."})
+        if hedef == "openrouter":
+            yz = profil.get("yz") or {}
+            anahtar = yz.get("anahtar") or ""
+            if not anahtar:
+                return jsonify({"ok": False, "mesaj": "OpenRouter anahtarı girilmemiş."})
+            ayarlar.gizli_kaydet(anahtar)
+            import requests
+            bas = {"Authorization": f"Bearer {anahtar}"}
+            try:
+                r = requests.get("https://openrouter.ai/api/v1/key", headers=bas, timeout=20)
+                if r.status_code in (401, 403):
+                    return jsonify({"ok": False, "mesaj": "OpenRouter anahtarı geçersiz (reddedildi). Anahtarı yeniden kopyalayıp kaydedin."})
+                sonuc = []
+                for model in [m for m in (yz.get("model"), yz.get("yedek_model")) if m]:
+                    c = requests.post(metadata.OPENROUTER_URL, headers=bas, timeout=60, json={
+                        "model": model, "max_tokens": 10,
+                        "messages": [{"role": "user", "content": "Yalnızca 'tamam' yaz."}]})
+                    if c.status_code == 200:
+                        sonuc.append(f"{model}: çalışıyor ✓")
+                    else:
+                        try:
+                            neden = (c.json().get("error") or {}).get("message", "")
+                        except Exception:  # noqa: BLE001
+                            neden = c.text[:120]
+                        sonuc.append(f"{model}: hata ({c.status_code}) {ayarlar.sansurle(neden)[:160]}")
+                ok = any("çalışıyor" in x for x in sonuc)
+                acik = "" if yz.get("acik") else " ⚠️ “Yapay zekâyı kullan” kutusu işaretli değil, metinler şablondan üretilecek."
+                return jsonify({"ok": ok, "mesaj": ("Anahtar geçerli ✓ " if ok else "Anahtar geçerli ama model çalışmadı. ")
+                                + " · ".join(sonuc) + acik})
+            except Exception as e:  # noqa: BLE001
+                return jsonify({"ok": False, "mesaj": "OpenRouter'a ulaşılamadı: " + ayarlar.sansurle(str(e))[:200]})
+        return jsonify({"ok": False, "mesaj": "Bilinmeyen test."}), 400
+
     @app.post("/api/youtube/kes")
     def yt_kes():
         youtube.baglantiyi_kes(pid())

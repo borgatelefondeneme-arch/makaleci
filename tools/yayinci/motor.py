@@ -291,6 +291,8 @@ class Motor:
                         i["ana_url_elle"] = (alanlar["ana_url_elle"] or "").strip() or None
                     if "slot" in alanlar:
                         i["slot"] = alanlar["slot"] or None
+                        # Elle verilen saat sabittir: araç onu takvime göre yeniden kaydırmaz.
+                        i["elle_zaman"] = bool(i["slot"])
                     self.kuyruk_yaz(pid, k)
                     return i
         raise KeyError(kimlik)
@@ -400,11 +402,13 @@ class Motor:
                     i["hata"] = "Yükleme yarıda kaldı; kanalda var mı diye kontrol edilecek."
             # Zamanlı modda saati kaçmış işleri yeniden planla (konu bütünlüğü için aynı konunun işleri de).
             gecikenler = {i["anahtar"] for i in k["isler"] if i["platform"] == "youtube" and i.get("slot")
+                          and not i.get("elle_zaman")
                           and i["durum"] in ("hazir", "onay_bekliyor", "hata")
                           and zm.gecikti_mi(zm.iso_oku(i["slot"]), mod, simdi)}
             if gecikenler:
                 for i in k["isler"]:
-                    if i["platform"] == "youtube" and i["anahtar"] in gecikenler and i["durum"] != "yukleniyor":
+                    if (i["platform"] == "youtube" and i["anahtar"] in gecikenler and i["durum"] != "yukleniyor"
+                            and not i.get("elle_zaman")):
                         i["slot"] = None
                 gunluk.info("[%s] Saati kaçan işler yeniden planlandı: %s", pid, ", ".join(sorted(gecikenler)))
             if gecikenler or any(not i.get("slot") for i in k["isler"]):
@@ -503,7 +507,11 @@ class Motor:
                         continue
                     if i.get("sonraki_deneme") and zm.iso_oku(i["sonraki_deneme"]) > simdi:
                         continue
-                    if not zm.yukleme_zamani_mi(zm.iso_oku(i["slot"]), mod, simdi, ileri_gun):
+                    slot_i = zm.iso_oku(i["slot"])
+                    # Elle verilen saat geldiyse ya da çok yakınsa: hemen yükle (ve hemen yayınla).
+                    elle_hemen = i.get("elle_zaman") and not zm.yukleme_zamani_mi(slot_i, mod, simdi, ileri_gun) \
+                        and slot_i <= simdi + timedelta(minutes=zm.GEC_KALMA_PAYI_DK)
+                    if not elle_hemen and not zm.yukleme_zamani_mi(slot_i, mod, simdi, ileri_gun):
                         continue
                     bekle, ana = self._ana_video(pid, k, i)
                     if bekle:
@@ -523,7 +531,10 @@ class Motor:
             meta = dict(is_["meta"])
             if ana and profil["youtube"].get("short_aciklamada_link", True):
                 meta["aciklama"] = metadata.ana_link_ekle(meta["aciklama"], ana["url"], profil)
-            publish_at = zm.rfc3339_utc(zm.iso_oku(is_["slot"])) if mod != "hemen" else None
+            slot_t = zm.iso_oku(is_["slot"])
+            # zamanlı modda yayın saati yeterince ilerideyse YouTube kendisi yayınlar; değilse hemen herkese açık
+            publish_at = (zm.rfc3339_utc(slot_t) if mod != "hemen"
+                          and slot_t > simdi + timedelta(minutes=zm.GEC_KALMA_PAYI_DK) else None)
             govde = youtube.govde_olustur(meta, profil, publish_at)
             self.ilerleme[is_["kimlik"]] = 0.0
             gunluk.info("[%s] Yükleniyor: %s (%s)", pid, dosya.name, meta["baslik"])

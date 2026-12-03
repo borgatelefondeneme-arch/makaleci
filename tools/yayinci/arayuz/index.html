@@ -115,6 +115,8 @@
     <div id="ytDurum" class="aciklama"></div>
     <button class="d vurgu" onclick="ytBagla()">YouTube hesabını bağla</button>
     <button class="d ikincil" onclick="ytKes()">Bağlantıyı kaldır</button>
+    <button class="d" onclick="baglantiTest('youtube')">Bağlantıyı test et</button>
+    <div id="test-youtube" class="aciklama"></div>
 
     <label>Yükleme biçimi</label>
     <select data-yol="youtube.yukleme_modu">
@@ -183,6 +185,9 @@
       <div><label>Model</label><input type="text" data-yol="yz.model" list="modeller"></div>
       <div><label>Yedek model (ilk model hata verirse)</label><input type="text" data-yol="yz.yedek_model" list="modeller"></div>
     </div>
+    <button class="d" onclick="baglantiTest('openrouter')">Anahtarı ve modeli test et</button>
+    <p class="kucuk">Önce “Kaydet”e basın; test kaydedilmiş anahtarı kullanır.</p>
+    <div id="test-openrouter" class="aciklama"></div>
     <datalist id="modeller">
       <option value="meta-llama/llama-3.3-70b-instruct:free">
       <option value="openrouter/free">
@@ -342,6 +347,8 @@ async function ayarlariYukle(){
   let m = yt.bagli ? `✅ YouTube bağlı${yt.hesap && yt.hesap.ad ? ": <b>"+e(yt.hesap.ad)+"</b>" : ""}.` : "⚠️ YouTube hesabı henüz bağlı değil.";
   if (yt.eksik_kapsam && yt.eksik_kapsam.length) m += ` <span class="uyari">Yeni ayarlar ek izin istiyor (${e(yt.eksik_kapsam.map(k=>k.split("/").pop()).join(", "))}); hesabı yeniden bağlayın.</span>`;
   document.getElementById("ytDurum").innerHTML = m;
+  if (yt.bagli) baglantiTest("youtube");
+  if ((v.profil && v.profil.yz && v.profil.yz.anahtar) || document.querySelector('[data-yol="yz.anahtar"]').value) baglantiTest("openrouter");
 }
 function topla(){
   const sonuc = {};
@@ -371,6 +378,11 @@ async function ytBagla(){
     for (let i=0; i<300 && v.durum==="bekliyor"; i++){ await new Promise(r=>setTimeout(r,2000)); v = await api("/api/youtube/durum"); }
     bildir(v.mesaj, 10000); ayarlariYukle();
   } catch(err){ bildir(err.message, 8000); }
+}
+async function baglantiTest(hedef){
+  const k = document.getElementById("test-"+hedef); k.innerHTML = "⏳ Test ediliyor...";
+  try { const v = await api("/api/baglanti_testi", {hedef}); k.innerHTML = (v.ok ? "✅ " : "❌ ") + e(v.mesaj); }
+  catch(err){ k.innerHTML = "❌ " + e(err.message); }
 }
 async function ytKes(){ if (!confirm("YouTube bağlantısı bu bilgisayardan silinsin mi?")) return; await api("/api/youtube/kes", {}); ayarlariYukle(); }
 

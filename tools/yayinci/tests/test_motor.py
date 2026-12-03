@@ -264,3 +264,26 @@ def test_elle_ana_video_adresi(kurulum):
     m.bir_tur(PID)
     short = next(g for ad, g in sahte.yuklenenler if ad == "fosil-nedir_short-1.mp4")
     assert short["snippet"]["description"].startswith("▶ Tamamı: https://www.youtube.com/watch?v=ELLE1234567")
+
+
+def test_elle_verilen_saat_kaydirilmaz_ve_hemen_yuklenir(kurulum):
+    """Kullanıcı bir işin saatini elle 'şimdi'ye çekerse araç onu takvime geri kaydırmamalı; hemen yükleyip yayınlamalı."""
+    m, sahte, saat = kurulum["motor"], kurulum["sahte"], kurulum["saat"]
+    m.planla(PID, yz=False)
+    simdi = saat["simdi"]
+    m.is_guncelle(PID, "youtube:deprem-nasil-olur:uzun", {"slot": (simdi + timedelta(minutes=2)).isoformat().replace("+00:00", "Z")})
+    m.bir_tur(PID)
+    yuklenen = dict(sahte.yuklenenler)
+    assert "deprem-nasil-olur.mp4" in yuklenen
+    durum = yuklenen["deprem-nasil-olur.mp4"]["status"]
+    assert durum["privacyStatus"] == "public" and "publishAt" not in durum
+
+
+def test_elle_verilen_ileri_saat_korunur(kurulum):
+    m, sahte, saat = kurulum["motor"], kurulum["sahte"], kurulum["saat"]
+    m.planla(PID, yz=False)
+    hedef = (saat["simdi"] + timedelta(hours=3)).isoformat().replace("+00:00", "Z")
+    m.is_guncelle(PID, "youtube:fosil-nedir:uzun", {"slot": hedef})
+    m.bir_tur(PID)
+    yuklenen = dict(sahte.yuklenenler)
+    assert yuklenen["Fosil nedir.mp4"]["status"]["publishAt"].startswith(hedef[:16])
