@@ -22,7 +22,7 @@ if (typeof flags.url === "string") {
   // 1. fetch + 2. select (tek link doğrudan onaylı sayılır)
   const tmp = mkdtempSync(join(tmpdir(), "gb-"));
   const out = join(tmp, "paper.json"), ft = join(tmp, "fulltext.txt");
-  run("python3", ["-m", "pipeline.fetch.cli", "--url", flags.url, "--out", out, "--fulltext", ft]);
+  run(process.platform === "win32" ? "python" : "python3", ["-m", "pipeline.fetch.cli", "--url", flags.url, "--out", out, "--fulltext", ft]);
   const paper = readJson(out, Paper);
   dir = createEpisode(manualSelection(paper), flags.url, existsSync(ft) ? readFileSync(ft, "utf8") : null);
 } else if (typeof flags.topic === "string") {

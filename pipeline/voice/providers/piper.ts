@@ -18,7 +18,7 @@ export const piper = (): VoiceProvider => ({
     const dir = mkdtempSync(join(tmpdir(), "piper-"));
     const wav = join(dir, "a.wav"), raw = join(dir, "a.raw");
     try {
-      execFileSync("python3", ["-m", "piper", "-m", piperModel(), "-f", wav, "--length-scale", process.env.PIPER_LENGTH_SCALE || "1.1" /* çocuklar için biraz yavaş ve net */, "--sentence-silence", "0.22"], { input: text, stdio: ["pipe", "ignore", "ignore"] });
+      execFileSync(process.platform === "win32" ? "python" : "python3", ["-m", "piper", "-m", piperModel(), "-f", wav, "--length-scale", process.env.PIPER_LENGTH_SCALE || "1.1" /* çocuklar için biraz yavaş ve net */, "--sentence-silence", "0.22"], { input: text, stdio: ["pipe", "ignore", "ignore"] });
       // Ortak biçim: 24 kHz mono 16 bit; baştaki/sondaki sessizlik kırpılır.
       execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", wav, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", "-ar", String(SAMPLE_RATE), "-ac", "1", "-f", "s16le", raw]);
       const buf = readFileSync(raw);
